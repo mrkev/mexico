@@ -17,8 +17,9 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import {
-  AgebProps,
   Ageb,
+  AgebGeometry,
+  AgebProps,
   Column,
   COLUMNS,
   MUNICIPIOS,
@@ -144,13 +145,15 @@ async function fetchCensus(): Promise<Map<string, AgebProps>> {
 
 type Coords = number | Coords[];
 
+type Boundary = { properties: { cvegeo: string }; geometry: AgebGeometry };
+
 /** 5 decimals is ~1 m; INEGI ships 12. */
 const round = (c: Coords): Coords =>
   Array.isArray(c) ? c.map(round) : Math.round(c * 1e5) / 1e5;
 
-async function fetchBoundaries(municipio: string): Promise<GeoJSON.Feature[]> {
+async function fetchBoundaries(municipio: string): Promise<Boundary[]> {
   const data = (await (await get(boundariesUrl(municipio))).json()) as {
-    features: GeoJSON.Feature[];
+    features: Boundary[];
     totalReg: number;
   };
   if (data.features.length !== data.totalReg) {
@@ -172,7 +175,7 @@ const matched = new Set<string>();
 MUNICIPIOS.forEach((m, i) => {
   let missing = 0;
   for (const f of boundaries[i]) {
-    const cvegeo = String(f.properties?.cvegeo);
+    const cvegeo = f.properties.cvegeo;
     const row = census.get(cvegeo);
     // Boundaries are newer than the census, so some AGEBs have no 2020 row.
     if (!row) {
@@ -180,11 +183,11 @@ MUNICIPIOS.forEach((m, i) => {
       continue;
     }
     matched.add(cvegeo);
-    const { type, coordinates } = f.geometry as GeoJSON.MultiPolygon;
+    const { type, coordinates } = f.geometry;
     features.push({
       type: "Feature",
       properties: row,
-      geometry: { type, coordinates: round(coordinates) } as GeoJSON.MultiPolygon,
+      geometry: { type, coordinates: round(coordinates) } as AgebGeometry,
     });
   }
   const unmapped = [...census.keys()].filter(

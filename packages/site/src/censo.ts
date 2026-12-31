@@ -40,11 +40,17 @@ export type AgebProps = {
   cvegeo: string;
 } & Record<Column, number | null>;
 
-export type Ageb = GeoJSON.Feature<
-  GeoJSON.Polygon | GeoJSON.MultiPolygon,
-  AgebProps
->;
-export type CensoData = GeoJSON.FeatureCollection<Ageb["geometry"], AgebProps>;
+// GeoJSON shapes, spelled out because the scripts' tsconfig has no global
+// GeoJSON namespace.
+export type AgebGeometry =
+  | { type: "Polygon"; coordinates: number[][][] }
+  | { type: "MultiPolygon"; coordinates: number[][][][] };
+export type Ageb = {
+  type: "Feature";
+  properties: AgebProps;
+  geometry: AgebGeometry;
+};
+export type CensoData = { type: "FeatureCollection"; features: Ageb[] };
 
 export const municipioCode = (cvegeo: string) => cvegeo.slice(2, 5);
 
