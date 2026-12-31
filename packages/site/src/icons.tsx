@@ -40,12 +40,10 @@ export function iconFor(set: Set<string>) {
 
 export const markers = {
   disaster: {
-    name: "Disasters",
     icon: icon.disaster,
     instances: ["disaster", "conflagration", "structure fire"],
   },
   temple: {
-    name: "Churches",
     icon: icon.temple,
     instances: [
       "temple",
@@ -55,7 +53,6 @@ export const markers = {
     ],
   },
   stadium: {
-    name: "Stadiums",
     icon: icon.stadium,
     instances: [
       "stadium",
@@ -68,12 +65,10 @@ export const markers = {
     ],
   },
   event: {
-    name: "Events",
     icon: svgIcon("calendar-star"),
     instances: ["sports season"],
   },
   school: {
-    name: "Schools",
     icon: icon.school,
     instances: [
       "university",
@@ -103,6 +98,8 @@ export const markers = {
   },
   busStation: { instances: ["bus station"], icon: icon.bus },
 };
+
+export type MarkerKey = keyof typeof markers;
 
 export const categoryOfInstance = new Map(
   Object.entries(markers)

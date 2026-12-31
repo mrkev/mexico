@@ -2,7 +2,10 @@
   "guadalajara": [
     {
       "id": "Q140053223",
-      "label": "Q140053223",
+      "label": {
+        "es": "Xokol",
+        "en": "Xokol"
+      },
       "instanceOf": [
         "restaurant"
       ],
@@ -14,7 +17,10 @@
     },
     {
       "id": "Q25058642",
-      "label": "1998 Junior World Boxing Championships",
+      "label": {
+        "es": "1998 Junior World Boxing Championships",
+        "en": "1998 Junior World Boxing Championships"
+      },
       "instanceOf": [
         "sports season"
       ],
@@ -26,7 +32,10 @@
     },
     {
       "id": "Q109631605",
-      "label": "Plaza Tapatía",
+      "label": {
+        "es": "Plaza Tapatía",
+        "en": "Plaza Tapatía"
+      },
       "instanceOf": [
         "square"
       ],
@@ -38,7 +47,10 @@
     },
     {
       "id": "Q108770245",
-      "label": "Statue of Christopher Columbus",
+      "label": {
+        "es": "Statue of Christopher Columbus",
+        "en": "Statue of Christopher Columbus"
+      },
       "instanceOf": [
         "statue"
       ],
@@ -50,7 +62,10 @@
     },
     {
       "id": "Q108584069",
-      "label": "Statue of José Clemente Orozco",
+      "label": {
+        "es": "Statue of José Clemente Orozco",
+        "en": "Statue of José Clemente Orozco"
+      },
       "instanceOf": [
         "statue"
       ],
@@ -62,7 +77,10 @@
     },
     {
       "id": "Q5485857",
-      "label": "18 de Marzo",
+      "label": {
+        "es": "18 de Marzo",
+        "en": "18 de Marzo"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -75,7 +93,10 @@
     },
     {
       "id": "Q133890839",
-      "label": "Alcalde",
+      "label": {
+        "es": "Alcalde",
+        "en": "Alcalde"
+      },
       "instanceOf": [
         "restaurant"
       ],
@@ -87,7 +108,10 @@
     },
     {
       "id": "Q123246053",
-      "label": "Antimonumenta",
+      "label": {
+        "es": "Antimonumenta",
+        "en": "Antimonumenta"
+      },
       "instanceOf": [
         "bench",
         "sculpture",
@@ -102,7 +126,10 @@
     },
     {
       "id": "Q109658365",
-      "label": "Antimonumenta",
+      "label": {
+        "es": "Antimonumenta",
+        "en": "Antimonumenta"
+      },
       "instanceOf": [
         "sculpture",
         "memorial"
@@ -116,7 +143,10 @@
     },
     {
       "id": "Q119260365",
-      "label": "Antimonumento 5J",
+      "label": {
+        "es": "Antimonumento 5J",
+        "en": "Antimonumento 5J"
+      },
       "instanceOf": [
         "sculpture",
         "memorial"
@@ -130,7 +160,10 @@
     },
     {
       "id": "Q1577816",
-      "label": "Arcos de Guadalajara",
+      "label": {
+        "es": "Arcos de Guadalajara",
+        "en": "Arcos de Guadalajara"
+      },
       "instanceOf": [
         "monument"
       ],
@@ -143,7 +176,10 @@
     },
     {
       "id": "Q4788916",
-      "label": "Arena VFG",
+      "label": {
+        "es": "Arena VFG",
+        "en": "Arena VFG"
+      },
       "instanceOf": [
         "arena"
       ],
@@ -156,7 +192,10 @@
     },
     {
       "id": "Q113020360",
-      "label": "Avenida Chapultepec",
+      "label": {
+        "es": "Avenida Chapultepec",
+        "en": "Avenida Chapultepec"
+      },
       "instanceOf": [
         "street"
       ],
@@ -168,7 +207,10 @@
     },
     {
       "id": "Q5713684",
-      "label": "Avenida Gobernador Luis Gonzalo Curiel",
+      "label": {
+        "es": "Avenida Gobernador Luis Gonzalo Curiel",
+        "en": "Avenida Gobernador Luis Gonzalo Curiel"
+      },
       "instanceOf": [
         "street"
       ],
@@ -180,7 +222,10 @@
     },
     {
       "id": "Q5720875",
-      "label": "Barrio San Juan de Dios",
+      "label": {
+        "es": "Barrio San Juan de Dios",
+        "en": "Barrio San Juan de Dios"
+      },
       "instanceOf": [
         "neighborhood"
       ],
@@ -192,7 +237,10 @@
     },
     {
       "id": "Q112867720",
-      "label": "Basílica de San Felipe Neri",
+      "label": {
+        "es": "Basílica de San Felipe Neri",
+        "en": "Basílica de San Felipe Neri"
+      },
       "instanceOf": [
         "minor basilica"
       ],
@@ -204,7 +252,10 @@
     },
     {
       "id": "Q97932798",
-      "label": "Biblioteca Iberoamericana Octavio Paz",
+      "label": {
+        "es": "Biblioteca Iberoamericana Octavio Paz",
+        "en": "Biblioteca Iberoamericana Octavio Paz"
+      },
       "instanceOf": [
         "library"
       ],
@@ -216,7 +267,10 @@
     },
     {
       "id": "Q123289906",
-      "label": "Café Treve",
+      "label": {
+        "es": "Café Treve",
+        "en": "Café Treve"
+      },
       "instanceOf": [
         "café",
         "business"
@@ -229,7 +283,10 @@
     },
     {
       "id": "Q5741609",
-      "label": "Calzada Independencia",
+      "label": {
+        "es": "Calzada Independencia",
+        "en": "Calzada Independencia"
+      },
       "instanceOf": [
         "street"
       ],
@@ -241,7 +298,10 @@
     },
     {
       "id": "Q111721632",
-      "label": "Casa Museo López Portillo",
+      "label": {
+        "es": "Casa Museo López Portillo",
+        "en": "Casa Museo López Portillo"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -253,7 +313,10 @@
     },
     {
       "id": "Q5643720",
-      "label": "Centro Histórico de Guadalajara",
+      "label": {
+        "es": "Centro Histórico de Guadalajara",
+        "en": "Centro, Guadalajara"
+      },
       "instanceOf": [
         "neighborhood"
       ],
@@ -266,7 +329,10 @@
     },
     {
       "id": "Q5761365",
-      "label": "Centro Magno",
+      "label": {
+        "es": "Centro Magno",
+        "en": "Centro Magno"
+      },
       "instanceOf": [
         "shopping center"
       ],
@@ -278,7 +344,10 @@
     },
     {
       "id": "Q109424202",
-      "label": "Centro Médico Nacional de Occidente",
+      "label": {
+        "es": "Centro Médico Nacional de Occidente",
+        "en": "Centro Médico Nacional de Occidente"
+      },
       "instanceOf": [
         "hospital"
       ],
@@ -290,7 +359,10 @@
     },
     {
       "id": "Q6156702",
-      "label": "Centro Universitario UTEG",
+      "label": {
+        "es": "Centro Universitario UTEG",
+        "en": "Centro Universitario UTEG"
+      },
       "instanceOf": [
         "academic institution"
       ],
@@ -302,7 +374,10 @@
     },
     {
       "id": "Q5014672",
-      "label": "Centro Universitario de Arte Arquitectura y Diseño",
+      "label": {
+        "es": "Centro Universitario de Arte Arquitectura y Diseño",
+        "en": "CUAAD"
+      },
       "instanceOf": [
         "academic department"
       ],
@@ -315,7 +390,10 @@
     },
     {
       "id": "Q5014677",
-      "label": "Centro Universitario de Ciencias Exactas e Ingenierías",
+      "label": {
+        "es": "Centro Universitario de Ciencias Exactas e Ingenierías",
+        "en": "CUCEI"
+      },
       "instanceOf": [
         "academic institution"
       ],
@@ -328,7 +406,10 @@
     },
     {
       "id": "Q5782578",
-      "label": "Condominio Guadalajara",
+      "label": {
+        "es": "Condominio Guadalajara",
+        "en": "Condominio Guadalajara"
+      },
       "instanceOf": [
         "building"
       ],
@@ -340,7 +421,10 @@
     },
     {
       "id": "Q5791935",
-      "label": "Cristóbal de Oñate (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Cristóbal de Oñate (estación del Tren Ligero de Guadalajara)",
+        "en": "Cristóbal de Oñate"
+      },
       "instanceOf": [
         "railway station",
         "underground railway station",
@@ -354,7 +438,10 @@
     },
     {
       "id": "Q5811807",
-      "label": "División del Norte (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "División del Norte (estación del Tren Ligero de Guadalajara)",
+        "en": "División del Norte"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -367,7 +454,10 @@
     },
     {
       "id": "Q115798817",
-      "label": "Edificio Camarena",
+      "label": {
+        "es": "Edificio Camarena",
+        "en": "Edificio Camarena"
+      },
       "instanceOf": [
         "judiciary"
       ],
@@ -379,7 +469,10 @@
     },
     {
       "id": "Q7240625",
-      "label": "Escuela Preparatoria de Jalisco",
+      "label": {
+        "es": "Escuela Preparatoria de Jalisco",
+        "en": "Preparatoria Jalisco"
+      },
       "instanceOf": [
         "university-preparatory school",
         "school building"
@@ -393,7 +486,10 @@
     },
     {
       "id": "Q5839902",
-      "label": "España",
+      "label": {
+        "es": "España",
+        "en": "España"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -406,7 +502,10 @@
     },
     {
       "id": "Q6395329",
-      "label": "Estación Belisario Domínguez",
+      "label": {
+        "es": "Estación Belisario Domínguez",
+        "en": "Belisario Domínguez railway station"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -419,7 +518,10 @@
     },
     {
       "id": "Q28173779",
-      "label": "Estación CUCEI",
+      "label": {
+        "es": "Estación CUCEI",
+        "en": "CUCEI railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -433,7 +535,10 @@
     },
     {
       "id": "Q25412415",
-      "label": "Estación Circunvalación Country",
+      "label": {
+        "es": "Estación Circunvalación Country",
+        "en": "Circunvalación Country railway station"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -446,7 +551,10 @@
     },
     {
       "id": "Q28155506",
-      "label": "Estación Guadalajara Centro",
+      "label": {
+        "es": "Estación Guadalajara Centro",
+        "en": "Guadalajara Centro railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop",
@@ -461,7 +569,10 @@
     },
     {
       "id": "Q28171375",
-      "label": "Estación Independencia",
+      "label": {
+        "es": "Estación Independencia",
+        "en": "Independencia metro station"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -475,7 +586,10 @@
     },
     {
       "id": "Q5816925",
-      "label": "Estación Juárez",
+      "label": {
+        "es": "Estación Juárez",
+        "en": "Juárez railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop",
@@ -490,7 +604,10 @@
     },
     {
       "id": "Q28147653",
-      "label": "Estación La Normal (CETRAM)",
+      "label": {
+        "es": "Estación La Normal (CETRAM)",
+        "en": "La Normal metro station"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -504,7 +621,10 @@
     },
     {
       "id": "Q6066397",
-      "label": "Estación Patria",
+      "label": {
+        "es": "Estación Patria",
+        "en": "Patria railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -517,7 +637,10 @@
     },
     {
       "id": "Q25412410",
-      "label": "Estación Plaza Patria",
+      "label": {
+        "es": "Estación Plaza Patria",
+        "en": "Plaza Patria metro station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -531,7 +654,10 @@
     },
     {
       "id": "Q28173256",
-      "label": "Estación Plaza de la Bandera",
+      "label": {
+        "es": "Estación Plaza de la Bandera",
+        "en": "Plaza de la Bandera metro station"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -545,7 +671,10 @@
     },
     {
       "id": "Q28174107",
-      "label": "Estación Revolución",
+      "label": {
+        "es": "Estación Revolución",
+        "en": "Revolución railway station"
+      },
       "instanceOf": [
         "railway station"
       ],
@@ -558,7 +687,10 @@
     },
     {
       "id": "Q28174665",
-      "label": "Estación Río Nilo",
+      "label": {
+        "es": "Estación Río Nilo",
+        "en": "Río Nilo railway station"
+      },
       "instanceOf": [
         "railway station"
       ],
@@ -571,7 +703,10 @@
     },
     {
       "id": "Q28154960",
-      "label": "Estación Santuario",
+      "label": {
+        "es": "Estación Santuario",
+        "en": "Santuario metro station"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -585,7 +720,10 @@
     },
     {
       "id": "Q6157387",
-      "label": "Estación Urdaneta",
+      "label": {
+        "es": "Estación Urdaneta",
+        "en": "Urdaneta railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -598,7 +736,10 @@
     },
     {
       "id": "Q112617746",
-      "label": "Estación de Ferrocarriles de Guadalajara",
+      "label": {
+        "es": "Estación de Ferrocarriles de Guadalajara",
+        "en": "Estación de Ferrocarriles de Guadalajara"
+      },
       "instanceOf": [
         "station building"
       ],
@@ -611,7 +752,10 @@
     },
     {
       "id": "Q6174151",
-      "label": "Estación Ávila Camacho",
+      "label": {
+        "es": "Estación Ávila Camacho",
+        "en": "Ávila Camacho"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -625,7 +769,10 @@
     },
     {
       "id": "Q1163984",
-      "label": "Estadio Felipe Martínez Sandoval",
+      "label": {
+        "es": "Estadio Felipe Martínez Sandoval",
+        "en": "Estadio Felipe Martínez Sandoval"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -638,7 +785,10 @@
     },
     {
       "id": "Q1346716",
-      "label": "Estadio Jalisco",
+      "label": {
+        "es": "Estadio Jalisco",
+        "en": "Jalisco Stadium"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -651,7 +801,10 @@
     },
     {
       "id": "Q106489845",
-      "label": "Estadio Municipal de Guadalajara",
+      "label": {
+        "es": "Estadio Municipal de Guadalajara",
+        "en": "Estadio Municipal de Guadalajara"
+      },
       "instanceOf": [
         "stadium",
         "sports venue",
@@ -666,7 +819,10 @@
     },
     {
       "id": "Q377665",
-      "label": "Explosiones de Guadalajara de 1992",
+      "label": {
+        "es": "Explosiones de Guadalajara de 1992",
+        "en": "1992 Guadalajara explosions"
+      },
       "instanceOf": [
         "disaster",
         "gas explosion"
@@ -680,7 +836,10 @@
     },
     {
       "id": "Q108583763",
-      "label": "Fuente La alegría de los niños",
+      "label": {
+        "es": "Fuente La alegría de los niños",
+        "en": "Fuente de los Niños Miones"
+      },
       "instanceOf": [
         "sculpture",
         "fountain"
@@ -693,7 +852,10 @@
     },
     {
       "id": "Q110123519",
-      "label": "Glorieta de las y los desaparecidos",
+      "label": {
+        "es": "Glorieta de las y los desaparecidos",
+        "en": "Roundabout of the disappeared"
+      },
       "instanceOf": [
         "sculpture",
         "monument",
@@ -708,7 +870,10 @@
     },
     {
       "id": "Q9022",
-      "label": "Guadalajara",
+      "label": {
+        "es": "Guadalajara",
+        "en": "Guadalajara"
+      },
       "instanceOf": [
         "global city",
         "metropolis",
@@ -725,7 +890,10 @@
     },
     {
       "id": "Q28416",
-      "label": "Hospicio Cabañas",
+      "label": {
+        "es": "Hospicio Cabañas",
+        "en": "Hospicio Cabañas"
+      },
       "instanceOf": [
         "hospice",
         "former hospital"
@@ -739,7 +907,10 @@
     },
     {
       "id": "Q5903456",
-      "label": "Hotel Riu Plaza Guadalajara",
+      "label": {
+        "es": "Hotel Riu Plaza Guadalajara",
+        "en": "Hotel Riu Plaza Guadalajara"
+      },
       "instanceOf": [
         "hotel"
       ],
@@ -752,7 +923,10 @@
     },
     {
       "id": "Q131157129",
-      "label": "Impronta Casa Editora",
+      "label": {
+        "es": "Impronta Casa Editora",
+        "en": "Impronta Casa Editora"
+      },
       "instanceOf": [
         "small press",
         "printing company"
@@ -765,7 +939,10 @@
     },
     {
       "id": "Q107966210",
-      "label": "Incendio del Teatro Cine Montes en Guadalajara",
+      "label": {
+        "es": "Incendio del Teatro Cine Montes en Guadalajara",
+        "en": "Montes Movie Theater fire"
+      },
       "instanceOf": [
         "conflagration",
         "structure fire"
@@ -779,7 +956,10 @@
     },
     {
       "id": "Q123757524",
-      "label": "Instituto Jalisciense de Antropología e Historia",
+      "label": {
+        "es": "Instituto Jalisciense de Antropología e Historia",
+        "en": "Instituto Jalisciense de Antropología e Historia"
+      },
       "instanceOf": [
         "government agency"
       ],
@@ -791,7 +971,10 @@
     },
     {
       "id": "Q5921876",
-      "label": "Isla Raza (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Isla Raza (estación del Tren Ligero de Guadalajara)",
+        "en": "Isla Raza"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -804,7 +987,10 @@
     },
     {
       "id": "Q5962074",
-      "label": "La Aurora (estación del Tren Ligero de Guadalajara) SITEUR",
+      "label": {
+        "es": "La Aurora (estación del Tren Ligero de Guadalajara) SITEUR",
+        "en": "La Aurora"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -817,7 +1003,10 @@
     },
     {
       "id": "Q5964364",
-      "label": "La Minerva",
+      "label": {
+        "es": "La Minerva",
+        "en": "The Minerva"
+      },
       "instanceOf": [
         "statue"
       ],
@@ -830,7 +1019,10 @@
     },
     {
       "id": "Q5979585",
-      "label": "Los Colomos",
+      "label": {
+        "es": "Los Colomos",
+        "en": "Bosque Los Colomos"
+      },
       "instanceOf": [
         "urban park"
       ],
@@ -842,7 +1034,10 @@
     },
     {
       "id": "Q5985920",
-      "label": "Línea 1 del Tren Eléctrico Urbano de Guadalajara",
+      "label": {
+        "es": "Línea 1 del Tren Eléctrico Urbano de Guadalajara",
+        "en": "Line 1 of the Guadalajara urban rail system"
+      },
       "instanceOf": [
         "light rail system line"
       ],
@@ -855,7 +1050,10 @@
     },
     {
       "id": "Q5986178",
-      "label": "Línea 2 del Tren Eléctrico Urbano de Guadalajara",
+      "label": {
+        "es": "Línea 2 del Tren Eléctrico Urbano de Guadalajara",
+        "en": "Line 2 of the Guadalajara urban rail system"
+      },
       "instanceOf": [
         "light rail system line"
       ],
@@ -868,7 +1066,10 @@
     },
     {
       "id": "Q25408631",
-      "label": "Mercado Corona",
+      "label": {
+        "es": "Mercado Corona",
+        "en": "Mercado Corona"
+      },
       "instanceOf": [
         "market",
         "built structure"
@@ -881,7 +1082,10 @@
     },
     {
       "id": "Q7414633",
-      "label": "Mercado San Juan de Dios",
+      "label": {
+        "es": "Mercado San Juan de Dios",
+        "en": "San Juan de Dios Market"
+      },
       "instanceOf": [
         "market",
         "marketplace",
@@ -896,7 +1100,10 @@
     },
     {
       "id": "Q9032125",
-      "label": "Mexicaltzingo (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Mexicaltzingo (estación del Tren Ligero de Guadalajara)",
+        "en": "Mexicaltzingo"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -910,7 +1117,10 @@
     },
     {
       "id": "Q6012282",
-      "label": "Mezquitán (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Mezquitán (estación del Tren Ligero de Guadalajara)",
+        "en": "Mezquitán"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -923,7 +1133,10 @@
     },
     {
       "id": "Q42908056",
-      "label": "Museo Cabañas",
+      "label": {
+        "es": "Museo Cabañas",
+        "en": "Hospicio Cabañas in Guadalajara, México"
+      },
       "instanceOf": [
         "museum",
         "art museum"
@@ -936,7 +1149,10 @@
     },
     {
       "id": "Q583726",
-      "label": "Museo Guggenheim de Guadalajara",
+      "label": {
+        "es": "Museo Guggenheim de Guadalajara",
+        "en": "Guggenheim Guadalajara"
+      },
       "instanceOf": [
         "museum",
         "building"
@@ -950,7 +1166,10 @@
     },
     {
       "id": "Q2917489",
-      "label": "Museo Regional de Guadalajara",
+      "label": {
+        "es": "Museo Regional de Guadalajara",
+        "en": "Museo Regional de Guadalajara"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -962,7 +1181,10 @@
     },
     {
       "id": "Q25415046",
-      "label": "Museo de Cera",
+      "label": {
+        "es": "Museo de Cera",
+        "en": "Museo de Cera"
+      },
       "instanceOf": [
         "museum",
         "wax museum"
@@ -975,7 +1197,10 @@
     },
     {
       "id": "Q24579036",
-      "label": "Museo de Paleontología de Guadalajara",
+      "label": {
+        "es": "Museo de Paleontología de Guadalajara",
+        "en": "Museum of Paleontology of Guadalajara"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -987,7 +1212,10 @@
     },
     {
       "id": "Q25414980",
-      "label": "Museo de la Ciudad",
+      "label": {
+        "es": "Museo de la Ciudad",
+        "en": "Guadalajara city museum"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -999,7 +1227,10 @@
     },
     {
       "id": "Q111407666",
-      "label": "Museo de las Artes Populares de Jalisco",
+      "label": {
+        "es": "Museo de las Artes Populares de Jalisco",
+        "en": "Museo de las Artes Populares de Jalisco"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -1011,7 +1242,10 @@
     },
     {
       "id": "Q24532749",
-      "label": "Museo de las Artes Universidad de Guadalajara",
+      "label": {
+        "es": "Museo de las Artes Universidad de Guadalajara",
+        "en": "Universidad de Guadalajara. Museo de las Artes"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -1023,7 +1257,10 @@
     },
     {
       "id": "Q24511075",
-      "label": "Museo del Periodismo y las Artes Gráficas",
+      "label": {
+        "es": "Museo del Periodismo y las Artes Gráficas",
+        "en": "Museo del Periodismo y las Artes Gráficas"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -1035,7 +1272,10 @@
     },
     {
       "id": "Q18596023",
-      "label": "Nueva Central Camionera",
+      "label": {
+        "es": "Nueva Central Camionera",
+        "en": "New Guadalajara Bus Station"
+      },
       "instanceOf": [
         "bus station"
       ],
@@ -1047,7 +1287,10 @@
     },
     {
       "id": "Q6048020",
-      "label": "Oblatos (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Oblatos (estación del Tren Ligero de Guadalajara)",
+        "en": "Oblatos"
+      },
       "instanceOf": [
         "railway station",
         "underground railway station",
@@ -1061,7 +1304,10 @@
     },
     {
       "id": "Q13404246",
-      "label": "Orquesta Filarmónica de Jalisco",
+      "label": {
+        "es": "Orquesta Filarmónica de Jalisco",
+        "en": "Jalisco Philarmonic Orchestra"
+      },
       "instanceOf": [
         "orchestra"
       ],
@@ -1074,7 +1320,10 @@
     },
     {
       "id": "Q16615133",
-      "label": "Palacio Municipal de Guadalajara",
+      "label": {
+        "es": "Palacio Municipal de Guadalajara",
+        "en": "Municipal Hall of Guadalajara"
+      },
       "instanceOf": [
         "building",
         "city hall"
@@ -1087,7 +1336,10 @@
     },
     {
       "id": "Q110284122",
-      "label": "Palacio de Gobierno de Jalisco",
+      "label": {
+        "es": "Palacio de Gobierno de Jalisco",
+        "en": "Palacio de Gobierno de Jalisco"
+      },
       "instanceOf": [
         "building"
       ],
@@ -1100,7 +1352,10 @@
     },
     {
       "id": "Q60825592",
-      "label": "Palacio de Velasco",
+      "label": {
+        "es": "Palacio de Velasco",
+        "en": "Palacio de Velasco"
+      },
       "instanceOf": [
         "palace"
       ],
@@ -1112,7 +1367,10 @@
     },
     {
       "id": "Q3936203",
-      "label": "Panteón de Belén",
+      "label": {
+        "es": "Panteón de Belén",
+        "en": "Panteón de Belén"
+      },
       "instanceOf": [
         "museum",
         "cemetery"
@@ -1126,7 +1384,10 @@
     },
     {
       "id": "Q115798982",
-      "label": "Panteón de Mezquitán",
+      "label": {
+        "es": "Panteón de Mezquitán",
+        "en": "Panteón de Mezquitán"
+      },
       "instanceOf": [
         "cemetery"
       ],
@@ -1138,7 +1399,10 @@
     },
     {
       "id": "Q5660214",
-      "label": "Parque Agua Azul",
+      "label": {
+        "es": "Parque Agua Azul",
+        "en": "Agua Azul"
+      },
       "instanceOf": [
         "park"
       ],
@@ -1150,7 +1414,10 @@
     },
     {
       "id": "Q109941421",
-      "label": "Parque Alcalde",
+      "label": {
+        "es": "Parque Alcalde",
+        "en": "Parque Alcalde"
+      },
       "instanceOf": [
         "park"
       ],
@@ -1163,7 +1430,10 @@
     },
     {
       "id": "Q115799292",
-      "label": "Parque González Gallo",
+      "label": {
+        "es": "Parque González Gallo",
+        "en": "Parque González Gallo"
+      },
       "instanceOf": [
         "park"
       ],
@@ -1175,7 +1445,10 @@
     },
     {
       "id": "Q6062388",
-      "label": "Parque Mirador Independencia",
+      "label": {
+        "es": "Parque Mirador Independencia",
+        "en": "Mirador Independencia Park"
+      },
       "instanceOf": [
         "scenic viewpoint"
       ],
@@ -1187,7 +1460,10 @@
     },
     {
       "id": "Q110094684",
-      "label": "Parque Morelos (Guadalajara)",
+      "label": {
+        "es": "Parque Morelos (Guadalajara)",
+        "en": "Parque Morelos"
+      },
       "instanceOf": [
         "urban park"
       ],
@@ -1200,7 +1476,10 @@
     },
     {
       "id": "Q109875355",
-      "label": "Parque Revolución",
+      "label": {
+        "es": "Parque Revolución",
+        "en": "Parque Revolución"
+      },
       "instanceOf": [
         "park"
       ],
@@ -1213,7 +1492,10 @@
     },
     {
       "id": "Q110010493",
-      "label": "Plaza Fundadores (Guadalajara)",
+      "label": {
+        "es": "Plaza Fundadores (Guadalajara)",
+        "en": "Plaza Fundadores"
+      },
       "instanceOf": [
         "square"
       ],
@@ -1226,7 +1508,10 @@
     },
     {
       "id": "Q6079833",
-      "label": "Plaza Universidad (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Plaza Universidad (estación del Tren Ligero de Guadalajara)",
+        "en": "Plaza Universidad"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1240,7 +1525,10 @@
     },
     {
       "id": "Q109591802",
-      "label": "Plaza de Armas de Guadalajara",
+      "label": {
+        "es": "Plaza de Armas de Guadalajara",
+        "en": "Plaza de Armas"
+      },
       "instanceOf": [
         "square"
       ],
@@ -1253,7 +1541,10 @@
     },
     {
       "id": "Q124052148",
-      "label": "Plaza de las 9 Esquinas",
+      "label": {
+        "es": "Plaza de las 9 Esquinas",
+        "en": "Plaza de las 9 Esquinas"
+      },
       "instanceOf": [
         "square"
       ],
@@ -1265,7 +1556,10 @@
     },
     {
       "id": "Q115575531",
-      "label": "Plaza de toros El Progreso",
+      "label": {
+        "es": "Plaza de toros El Progreso",
+        "en": "Plaza de toros El Progreso"
+      },
       "instanceOf": [
         "bullring",
         "destroyed building or structure"
@@ -1279,7 +1573,10 @@
     },
     {
       "id": "Q7203633",
-      "label": "Plaza de toros Nuevo Progreso",
+      "label": {
+        "es": "Plaza de toros Nuevo Progreso",
+        "en": "Plaza Nuevo Progreso"
+      },
       "instanceOf": [
         "bullring",
         "first class bullring"
@@ -1293,7 +1590,10 @@
     },
     {
       "id": "Q7203715",
-      "label": "Plaza del Sol",
+      "label": {
+        "es": "Plaza del Sol",
+        "en": "Plaza del Sol"
+      },
       "instanceOf": [
         "shopping center"
       ],
@@ -1306,7 +1606,10 @@
     },
     {
       "id": "Q123768058",
-      "label": "Rectoría General",
+      "label": {
+        "es": "Rectoría General",
+        "en": "Rectoría General"
+      },
       "instanceOf": [
         "university"
       ],
@@ -1318,7 +1621,10 @@
     },
     {
       "id": "Q6103592",
-      "label": "Refugio",
+      "label": {
+        "es": "Refugio",
+        "en": "Refugio"
+      },
       "instanceOf": [
         "railway station",
         "underground railway station",
@@ -1334,7 +1640,10 @@
     },
     {
       "id": "Q108770399",
-      "label": "Reminiscencia",
+      "label": {
+        "es": "Reminiscencia",
+        "en": "Reminiscencia"
+      },
       "instanceOf": [
         "sculpture"
       ],
@@ -1347,7 +1656,10 @@
     },
     {
       "id": "Q7370578",
-      "label": "Rotonda de los Jaliscienses Ilustres",
+      "label": {
+        "es": "Rotonda de los Jaliscienses Ilustres",
+        "en": "Rotonda de los Jaliscienses Ilustres"
+      },
       "instanceOf": [
         "monument"
       ],
@@ -1360,7 +1672,10 @@
     },
     {
       "id": "Q115662538",
-      "label": "Sagrario Metropolitano de Guadalajara",
+      "label": {
+        "es": "Sagrario Metropolitano de Guadalajara",
+        "en": "Sagrario Metropolitano, Guadalajara"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1372,7 +1687,10 @@
     },
     {
       "id": "Q6118294",
-      "label": "San Andrés (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "San Andrés (estación del Tren Ligero de Guadalajara)",
+        "en": "San Andrés"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1385,7 +1703,10 @@
     },
     {
       "id": "Q5562258",
-      "label": "San Jacinto",
+      "label": {
+        "es": "San Jacinto",
+        "en": "San Jacinto"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1398,7 +1719,10 @@
     },
     {
       "id": "Q6119146",
-      "label": "San Juan de Dios (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "San Juan de Dios (estación del Tren Ligero de Guadalajara)",
+        "en": "San Juan de Dios"
+      },
       "instanceOf": [
         "railway station",
         "underground railway station",
@@ -1412,7 +1736,10 @@
     },
     {
       "id": "Q6120432",
-      "label": "Santa Filomena",
+      "label": {
+        "es": "Santa Filomena",
+        "en": "Santa Filomena"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -1425,7 +1752,10 @@
     },
     {
       "id": "Q6121478",
-      "label": "Santuario Mártires de Cristo Rey (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Santuario Mártires de Cristo Rey (estación del Tren Ligero de Guadalajara)",
+        "en": "Santuario Mártires de Cristo Rey"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -1439,7 +1769,10 @@
     },
     {
       "id": "Q6121508",
-      "label": "Santuario de Nuestra Señora de Guadalupe (Guadalajara, Jalisco)",
+      "label": {
+        "es": "Santuario de Nuestra Señora de Guadalupe (Guadalajara, Jalisco)",
+        "en": "Santuario de Nuestra Señora de Guadalupe"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -1451,7 +1784,10 @@
     },
     {
       "id": "Q113799426",
-      "label": "Santuario de San José de Gracia",
+      "label": {
+        "es": "Santuario de San José de Gracia",
+        "en": "Santuario de San José de Gracia"
+      },
       "instanceOf": [
         "temple",
         "sanctuary"
@@ -1464,7 +1800,10 @@
     },
     {
       "id": "Q6124403",
-      "label": "Selva Mágica",
+      "label": {
+        "es": "Selva Mágica",
+        "en": "Selva Mágica"
+      },
       "instanceOf": [
         "amusement park"
       ],
@@ -1476,7 +1815,10 @@
     },
     {
       "id": "Q2309232",
-      "label": "Sistema de Tren Eléctrico Urbano",
+      "label": {
+        "es": "Sistema de Tren Eléctrico Urbano",
+        "en": "Sistema de Tren Eléctrico Urbano"
+      },
       "instanceOf": [
         "light rail",
         "urban rail transit"
@@ -1490,7 +1832,10 @@
     },
     {
       "id": "Q2398791",
-      "label": "Teatro Degollado",
+      "label": {
+        "es": "Teatro Degollado",
+        "en": "Teatro Degollado"
+      },
       "instanceOf": [
         "theatre building",
         "opera house"
@@ -1504,7 +1849,10 @@
     },
     {
       "id": "Q5401636",
-      "label": "Teatro Diana",
+      "label": {
+        "es": "Teatro Diana",
+        "en": "Teatro Diana"
+      },
       "instanceOf": [
         "theatre building",
         "venue"
@@ -1518,7 +1866,10 @@
     },
     {
       "id": "Q7698848",
-      "label": "Templo Expiatorio del Santísimo Sacramento",
+      "label": {
+        "es": "Templo Expiatorio del Santísimo Sacramento",
+        "en": "Templo Expiatorio del Santísimo Sacramento"
+      },
       "instanceOf": [
         "temple",
         "expiatory temple"
@@ -1532,7 +1883,10 @@
     },
     {
       "id": "Q115662550",
-      "label": "Templo de Capuchinas (Guadalajara, Jalisco)",
+      "label": {
+        "es": "Templo de Capuchinas (Guadalajara, Jalisco)",
+        "en": "Templo de Capuchinas (Guadalajara, Jalisco)"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1544,7 +1898,10 @@
     },
     {
       "id": "Q110307298",
-      "label": "Templo de Jesús María",
+      "label": {
+        "es": "Templo de Jesús María",
+        "en": "Templo de Jesús María"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -1557,7 +1914,10 @@
     },
     {
       "id": "Q109941534",
-      "label": "Templo de Nuestra Señora de Aranzazú",
+      "label": {
+        "es": "Templo de Nuestra Señora de Aranzazú",
+        "en": "Templo de Nuestra Señora de Aranzazú"
+      },
       "instanceOf": [
         "religious building"
       ],
@@ -1570,7 +1930,10 @@
     },
     {
       "id": "Q113799457",
-      "label": "Templo de Nuestra Señora de la Merced",
+      "label": {
+        "es": "Templo de Nuestra Señora de la Merced",
+        "en": "Templo de Nuestra Señora de la Merced"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -1582,7 +1945,10 @@
     },
     {
       "id": "Q110373047",
-      "label": "Templo de Nuestra Señora del Carmen (Guadalajara, Jalisco)",
+      "label": {
+        "es": "Templo de Nuestra Señora del Carmen (Guadalajara, Jalisco)",
+        "en": "Templo de Nuestra Señora del Carmen"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1595,7 +1961,10 @@
     },
     {
       "id": "Q115662572",
-      "label": "Templo de Nuestra Señora del Pilar",
+      "label": {
+        "es": "Templo de Nuestra Señora del Pilar",
+        "en": "Templo de Nuestra Señora del Pilar"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1607,7 +1976,10 @@
     },
     {
       "id": "Q110782943",
-      "label": "Templo de San Agustín (Guadalajara)",
+      "label": {
+        "es": "Templo de San Agustín (Guadalajara)",
+        "en": "Templo de San Agustín, Guadalajara"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1620,7 +1992,10 @@
     },
     {
       "id": "Q7698850",
-      "label": "Templo de San Francisco de Asís",
+      "label": {
+        "es": "Templo de San Francisco de Asís",
+        "en": "Templo de San Francisco de Asís"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1633,7 +2008,10 @@
     },
     {
       "id": "Q110466119",
-      "label": "Templo de Santa María de Gracia",
+      "label": {
+        "es": "Templo de Santa María de Gracia",
+        "en": "Templo de Santa María de Gracia"
+      },
       "instanceOf": [
         "religious building"
       ],
@@ -1646,7 +2024,10 @@
     },
     {
       "id": "Q115662574",
-      "label": "Templo de Santa Mónica",
+      "label": {
+        "es": "Templo de Santa Mónica",
+        "en": "Templo de Santa Mónica, Guadalajara"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -1658,7 +2039,10 @@
     },
     {
       "id": "Q110307266",
-      "label": "Templo de Santa Teresa de Jesús",
+      "label": {
+        "es": "Templo de Santa Teresa de Jesús",
+        "en": "Templo de Santa Teresa de Jesús"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -1671,7 +2055,10 @@
     },
     {
       "id": "Q6143608",
-      "label": "Tetlán (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Tetlán (estación del Tren Ligero de Guadalajara)",
+        "en": "Tetlán"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1684,7 +2071,10 @@
     },
     {
       "id": "Q61062132",
-      "label": "Torneo de Guadalajara",
+      "label": {
+        "es": "Torneo de Guadalajara",
+        "en": "Abierto Zapopan"
+      },
       "instanceOf": [
         "recurring tennis tournament"
       ],
@@ -1697,7 +2087,10 @@
     },
     {
       "id": "Q115597936",
-      "label": "Tragedia de la Plaza de toros El Progreso",
+      "label": {
+        "es": "Tragedia de la Plaza de toros El Progreso",
+        "en": "Plaza de toros El Progreso disaster"
+      },
       "instanceOf": [
         "occurrence",
         "disaster"
@@ -1711,7 +2104,10 @@
     },
     {
       "id": "Q123600546",
-      "label": "UDGVirtual",
+      "label": {
+        "es": "UDGVirtual",
+        "en": "UDGVirtual"
+      },
       "instanceOf": [
         "academic institution"
       ],
@@ -1723,7 +2119,10 @@
     },
     {
       "id": "Q6156077",
-      "label": "Unidad Deportiva (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Unidad Deportiva (estación del Tren Ligero de Guadalajara)",
+        "en": "Unidad Deportiva"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -1736,7 +2135,10 @@
     },
     {
       "id": "Q1464480",
-      "label": "Universidad Autónoma de Guadalajara",
+      "label": {
+        "es": "Universidad Autónoma de Guadalajara",
+        "en": "Universidad Autónoma de Guadalajara"
+      },
       "instanceOf": [
         "university"
       ],
@@ -1749,7 +2151,10 @@
     },
     {
       "id": "Q164028",
-      "label": "Universidad de Guadalajara",
+      "label": {
+        "es": "Universidad de Guadalajara",
+        "en": "University of Guadalajara"
+      },
       "instanceOf": [
         "public university",
         "open-access publisher"
@@ -1763,7 +2168,10 @@
     },
     {
       "id": "Q85879095",
-      "label": "Universidad de Tecnologías Avanzadas",
+      "label": {
+        "es": "Universidad de Tecnologías Avanzadas",
+        "en": "University of Advanced Technologies"
+      },
       "instanceOf": [
         "university"
       ],
@@ -1775,7 +2183,10 @@
     },
     {
       "id": "Q6166478",
-      "label": "Washington (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Washington (estación del Tren Ligero de Guadalajara)",
+        "en": "Washington"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1788,7 +2199,10 @@
     },
     {
       "id": "Q6166480",
-      "label": "Washington (estación del trolebús de Guadalajara 1976 y 1988)",
+      "label": {
+        "es": "Washington (estación del trolebús de Guadalajara 1976 y 1988)",
+        "en": "Washington (estación del trolebús de Guadalajara 1976 y 1988)"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -1800,7 +2214,10 @@
     },
     {
       "id": "Q2357258",
-      "label": "Zona Metropolitana de Guadalajara",
+      "label": {
+        "es": "Zona Metropolitana de Guadalajara",
+        "en": "Guadalajara metropolitan area"
+      },
       "instanceOf": [
         "metropolitan area of Mexico"
       ],
@@ -1813,7 +2230,10 @@
     },
     {
       "id": "Q3576044",
-      "label": "Zoológico Guadalajara",
+      "label": {
+        "es": "Zoológico Guadalajara",
+        "en": "Guadalajara Zoo"
+      },
       "instanceOf": [
         "zoo"
       ],
@@ -1828,7 +2248,10 @@
   "zapopan": [
     {
       "id": "Q114676749",
-      "label": "Guadalajara Open Akron",
+      "label": {
+        "es": "Guadalajara Open Akron",
+        "en": "Guadalajara Open Akron"
+      },
       "instanceOf": [
         "recurring tennis tournament"
       ],
@@ -1840,7 +2263,10 @@
     },
     {
       "id": "Q6905378",
-      "label": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+      "label": {
+        "es": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+        "en": "Monterrey Institute of Technology and Higher Education, Guadalajara"
+      },
       "instanceOf": [
         "university",
         "high school"
@@ -1853,7 +2279,10 @@
     },
     {
       "id": "Q109847114",
-      "label": "Panteón Zapopan Centro",
+      "label": {
+        "es": "Panteón Zapopan Centro",
+        "en": "Panteón Zapopan Centro"
+      },
       "instanceOf": [
         "cemetery"
       ],
@@ -1865,7 +2294,10 @@
     },
     {
       "id": "Q5710516",
-      "label": "Atemajac (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Atemajac (estación del Tren Ligero de Guadalajara)",
+        "en": "Atemajac"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1878,7 +2310,10 @@
     },
     {
       "id": "Q37066612",
-      "label": "Auditorio",
+      "label": {
+        "es": "Auditorio",
+        "en": "Auditorio"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -1892,7 +2327,10 @@
     },
     {
       "id": "Q119269177",
-      "label": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+      "label": {
+        "es": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+        "en": "Public Library of the State of Jalisco \"Juan José Arreola\""
+      },
       "instanceOf": [
         "public library",
         "library network"
@@ -1906,7 +2344,10 @@
     },
     {
       "id": "Q5156398",
-      "label": "Centro Panamericano de Tenis",
+      "label": {
+        "es": "Centro Panamericano de Tenis",
+        "en": "Panamerican Tennis Center"
+      },
       "instanceOf": [
         "sports venue"
       ],
@@ -1918,7 +2359,10 @@
     },
     {
       "id": "Q110269468",
-      "label": "Ciudad Bugambilias",
+      "label": {
+        "es": "Ciudad Bugambilias",
+        "en": "Ciudad Bugambilias"
+      },
       "instanceOf": [],
       "coord": [
         20.601944444,
@@ -1929,7 +2373,10 @@
     },
     {
       "id": "Q5411610",
-      "label": "Dermatológico",
+      "label": {
+        "es": "Dermatológico",
+        "en": "Dermatológico"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1942,7 +2389,10 @@
     },
     {
       "id": "Q28133472",
-      "label": "Estación Arcos de Zapopan",
+      "label": {
+        "es": "Estación Arcos de Zapopan",
+        "en": "Arcos de Zapopan railway station"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1956,7 +2406,10 @@
     },
     {
       "id": "Q28131698",
-      "label": "Estación Mercado del Mar",
+      "label": {
+        "es": "Estación Mercado del Mar",
+        "en": "Mercado del Mar railway station"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1970,7 +2423,10 @@
     },
     {
       "id": "Q28132056",
-      "label": "Estación Periférico Belenes",
+      "label": {
+        "es": "Estación Periférico Belenes",
+        "en": "Periférico Belenes railway station"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1984,7 +2440,10 @@
     },
     {
       "id": "Q28131447",
-      "label": "Estación Zapopan Centro",
+      "label": {
+        "es": "Estación Zapopan Centro",
+        "en": "Zapopan Centro railway station"
+      },
       "instanceOf": [
         "tram stop",
         "railway station"
@@ -1998,7 +2457,10 @@
     },
     {
       "id": "Q666183",
-      "label": "Estadio Akron",
+      "label": {
+        "es": "Estadio Akron",
+        "en": "Estadio Akron"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -2011,7 +2473,10 @@
     },
     {
       "id": "Q5400500",
-      "label": "Estadio Telmex de Atletismo",
+      "label": {
+        "es": "Estadio Telmex de Atletismo",
+        "en": "Estadio Panamericano de Béisbol"
+      },
       "instanceOf": [
         "stadium"
       ],
@@ -2024,7 +2489,10 @@
     },
     {
       "id": "Q579997",
-      "label": "Estadio Tres de Marzo",
+      "label": {
+        "es": "Estadio Tres de Marzo",
+        "en": "Estadio Tres de Marzo"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -2037,7 +2505,10 @@
     },
     {
       "id": "Q5874753",
-      "label": "Galerías Guadalajara",
+      "label": {
+        "es": "Galerías Guadalajara",
+        "en": "Galerías Guadalajara"
+      },
       "instanceOf": [
         "shopping center"
       ],
@@ -2050,7 +2521,10 @@
     },
     {
       "id": "Q111079811",
-      "label": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+      "label": {
+        "es": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+        "en": "Museo Etnográfico Huichol Wixxarika"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -2062,7 +2536,10 @@
     },
     {
       "id": "Q25409659",
-      "label": "Museo de Arte de Zapopan",
+      "label": {
+        "es": "Museo de Arte de Zapopan",
+        "en": "Museo de Arte de Zapopan"
+      },
       "instanceOf": [
         "museum",
         "art museum"
@@ -2075,7 +2552,10 @@
     },
     {
       "id": "Q119432909",
-      "label": "Museo de Ciencias Ambientales",
+      "label": {
+        "es": "Museo de Ciencias Ambientales",
+        "en": "Museo de Ciencias Ambientales"
+      },
       "instanceOf": [
         "natural history museum"
       ],
@@ -2087,7 +2567,10 @@
     },
     {
       "id": "Q6046357",
-      "label": "Nuestra Señora de Zapopan",
+      "label": {
+        "es": "Nuestra Señora de Zapopan",
+        "en": "Our lady of zapopan"
+      },
       "instanceOf": [
         "title of Mary, mother of Jesus"
       ],
@@ -2099,7 +2582,10 @@
     },
     {
       "id": "Q109854098",
-      "label": "Palacio Municipal de Zapopan",
+      "label": {
+        "es": "Palacio Municipal de Zapopan",
+        "en": "Palacio Municipal de Zapopan"
+      },
       "instanceOf": [
         "building"
       ],
@@ -2112,7 +2598,10 @@
     },
     {
       "id": "Q6062380",
-      "label": "Parque Metropolitano de Guadalajara",
+      "label": {
+        "es": "Parque Metropolitano de Guadalajara",
+        "en": "Parque Metropolitano de Guadalajara"
+      },
       "instanceOf": [
         "park"
       ],
@@ -2125,7 +2614,10 @@
     },
     {
       "id": "Q6072486",
-      "label": "Periférico Norte",
+      "label": {
+        "es": "Periférico Norte",
+        "en": "Periférico Norte"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -2139,7 +2631,10 @@
     },
     {
       "id": "Q6139731",
-      "label": "Teatro Galerías",
+      "label": {
+        "es": "Teatro Galerías",
+        "en": "Teatro Galerías"
+      },
       "instanceOf": [
         "building"
       ],
@@ -2151,7 +2646,10 @@
     },
     {
       "id": "Q5613189",
-      "label": "Templo de Guadalajara (México)",
+      "label": {
+        "es": "Templo de Guadalajara (México)",
+        "en": "Guadalajara México Temple"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -2164,7 +2662,10 @@
     },
     {
       "id": "Q7826975",
-      "label": "Torre Titanium",
+      "label": {
+        "es": "Torre Titanium",
+        "en": "Torre Titanium"
+      },
       "instanceOf": [
         "skyscraper"
       ],
@@ -2176,7 +2677,10 @@
     },
     {
       "id": "Q21574087",
-      "label": "Trompo Mágico",
+      "label": {
+        "es": "Trompo Mágico",
+        "en": "Trompo Mágico"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -2188,7 +2692,10 @@
     },
     {
       "id": "Q7894351",
-      "label": "Universidad del Valle de Atemajac",
+      "label": {
+        "es": "Universidad del Valle de Atemajac",
+        "en": "Atemajac Valley University"
+      },
       "instanceOf": [
         "university"
       ],
@@ -2201,7 +2708,10 @@
     },
     {
       "id": "Q147402",
-      "label": "Zapopan",
+      "label": {
+        "es": "Zapopan",
+        "en": "Zapopan"
+      },
       "instanceOf": [
         "city",
         "metropolis",
@@ -2217,7 +2727,10 @@
     },
     {
       "id": "Q4867367",
-      "label": "basílica de Zapopan",
+      "label": {
+        "es": "basílica de Zapopan",
+        "en": "Basilica of Our Lady of Zapopan"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -2232,7 +2745,10 @@
   "zapopan2": [
     {
       "id": "Q114676749",
-      "label": "Guadalajara Open Akron",
+      "label": {
+        "es": "Guadalajara Open Akron",
+        "en": "Guadalajara Open Akron"
+      },
       "instanceOf": [
         "recurring tennis tournament"
       ],
@@ -2244,7 +2760,10 @@
     },
     {
       "id": "Q6905378",
-      "label": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+      "label": {
+        "es": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+        "en": "Monterrey Institute of Technology and Higher Education, Guadalajara"
+      },
       "instanceOf": [
         "university",
         "high school"
@@ -2257,7 +2776,10 @@
     },
     {
       "id": "Q109847114",
-      "label": "Panteón Zapopan Centro",
+      "label": {
+        "es": "Panteón Zapopan Centro",
+        "en": "Panteón Zapopan Centro"
+      },
       "instanceOf": [
         "cemetery"
       ],
@@ -2269,7 +2791,10 @@
     },
     {
       "id": "Q135006307",
-      "label": "Amaranto Residencial",
+      "label": {
+        "es": "Amaranto Residencial",
+        "en": "Amaranto Residencial"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2281,7 +2806,10 @@
     },
     {
       "id": "Q5710516",
-      "label": "Atemajac (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Atemajac (estación del Tren Ligero de Guadalajara)",
+        "en": "Atemajac"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2294,7 +2822,10 @@
     },
     {
       "id": "Q37066612",
-      "label": "Auditorio",
+      "label": {
+        "es": "Auditorio",
+        "en": "Auditorio"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -2308,7 +2839,10 @@
     },
     {
       "id": "Q3302696",
-      "label": "Auditorio Telmex",
+      "label": {
+        "es": "Auditorio Telmex",
+        "en": "Telmex Auditorium"
+      },
       "instanceOf": [
         "theatre building"
       ],
@@ -2321,7 +2855,10 @@
     },
     {
       "id": "Q119269177",
-      "label": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+      "label": {
+        "es": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+        "en": "Public Library of the State of Jalisco \"Juan José Arreola\""
+      },
       "instanceOf": [
         "public library",
         "library network"
@@ -2335,7 +2872,10 @@
     },
     {
       "id": "Q20275048",
-      "label": "Campestre las Palomas",
+      "label": {
+        "es": "Campestre las Palomas",
+        "en": "Campestre las Palomas"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2347,7 +2887,10 @@
     },
     {
       "id": "Q20149487",
-      "label": "Campo Real",
+      "label": {
+        "es": "Campo Real",
+        "en": "Campo Real"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2359,7 +2902,10 @@
     },
     {
       "id": "Q5156398",
-      "label": "Centro Panamericano de Tenis",
+      "label": {
+        "es": "Centro Panamericano de Tenis",
+        "en": "Panamerican Tennis Center"
+      },
       "instanceOf": [
         "sports venue"
       ],
@@ -2371,7 +2917,10 @@
     },
     {
       "id": "Q110269468",
-      "label": "Ciudad Bugambilias",
+      "label": {
+        "es": "Ciudad Bugambilias",
+        "en": "Ciudad Bugambilias"
+      },
       "instanceOf": [],
       "coord": [
         20.601944444,
@@ -2382,7 +2931,10 @@
     },
     {
       "id": "Q5773961",
-      "label": "Club Deportivo Occidente",
+      "label": {
+        "es": "Club Deportivo Occidente",
+        "en": "Club Deportivo Occidente"
+      },
       "instanceOf": [
         "association football club"
       ],
@@ -2394,7 +2946,10 @@
     },
     {
       "id": "Q5411610",
-      "label": "Dermatológico",
+      "label": {
+        "es": "Dermatológico",
+        "en": "Dermatológico"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2407,7 +2962,10 @@
     },
     {
       "id": "Q61241841",
-      "label": "Ejido Copalita",
+      "label": {
+        "es": "Ejido Copalita",
+        "en": "Ejido Copalita"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2419,7 +2977,10 @@
     },
     {
       "id": "Q135006310",
-      "label": "El Campestre",
+      "label": {
+        "es": "El Campestre",
+        "en": "El Campestre"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2431,7 +2992,10 @@
     },
     {
       "id": "Q28133472",
-      "label": "Estación Arcos de Zapopan",
+      "label": {
+        "es": "Estación Arcos de Zapopan",
+        "en": "Arcos de Zapopan railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2445,7 +3009,10 @@
     },
     {
       "id": "Q28131698",
-      "label": "Estación Mercado del Mar",
+      "label": {
+        "es": "Estación Mercado del Mar",
+        "en": "Mercado del Mar railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2459,7 +3026,10 @@
     },
     {
       "id": "Q28132056",
-      "label": "Estación Periférico Belenes",
+      "label": {
+        "es": "Estación Periférico Belenes",
+        "en": "Periférico Belenes railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2473,7 +3043,10 @@
     },
     {
       "id": "Q28131447",
-      "label": "Estación Zapopan Centro",
+      "label": {
+        "es": "Estación Zapopan Centro",
+        "en": "Zapopan Centro railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -2487,7 +3060,10 @@
     },
     {
       "id": "Q666183",
-      "label": "Estadio Akron",
+      "label": {
+        "es": "Estadio Akron",
+        "en": "Estadio Akron"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -2500,7 +3076,10 @@
     },
     {
       "id": "Q5400500",
-      "label": "Estadio Telmex de Atletismo",
+      "label": {
+        "es": "Estadio Telmex de Atletismo",
+        "en": "Estadio Panamericano de Béisbol"
+      },
       "instanceOf": [
         "stadium"
       ],
@@ -2513,7 +3092,10 @@
     },
     {
       "id": "Q579997",
-      "label": "Estadio Tres de Marzo",
+      "label": {
+        "es": "Estadio Tres de Marzo",
+        "en": "Estadio Tres de Marzo"
+      },
       "instanceOf": [
         "association football venue"
       ],
@@ -2526,7 +3108,10 @@
     },
     {
       "id": "Q5874753",
-      "label": "Galerías Guadalajara",
+      "label": {
+        "es": "Galerías Guadalajara",
+        "en": "Galerías Guadalajara"
+      },
       "instanceOf": [
         "shopping center"
       ],
@@ -2539,7 +3124,10 @@
     },
     {
       "id": "Q135006311",
-      "label": "Hacienda Copala",
+      "label": {
+        "es": "Hacienda Copala",
+        "en": "Hacienda Copala"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2551,7 +3139,10 @@
     },
     {
       "id": "Q20244719",
-      "label": "La Cuchilla",
+      "label": {
+        "es": "La Cuchilla",
+        "en": "La Cuchilla"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2563,7 +3154,10 @@
     },
     {
       "id": "Q135006309",
-      "label": "La Moraleja",
+      "label": {
+        "es": "La Moraleja",
+        "en": "La Moraleja"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2575,7 +3169,10 @@
     },
     {
       "id": "Q61242233",
-      "label": "La Primavera",
+      "label": {
+        "es": "La Primavera",
+        "en": "La Primavera"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2587,7 +3184,10 @@
     },
     {
       "id": "Q20294418",
-      "label": "La Venta del Astillero",
+      "label": {
+        "es": "La Venta del Astillero",
+        "en": "La Venta del Astillero"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2599,7 +3199,10 @@
     },
     {
       "id": "Q135006308",
-      "label": "Mirador del Bosque",
+      "label": {
+        "es": "Mirador del Bosque",
+        "en": "Mirador del Bosque"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2611,7 +3214,10 @@
     },
     {
       "id": "Q2143868",
-      "label": "Municipio de Zapopan",
+      "label": {
+        "es": "Municipio de Zapopan",
+        "en": "Zapopan Municipality"
+      },
       "instanceOf": [
         "municipality of Mexico"
       ],
@@ -2623,7 +3229,10 @@
     },
     {
       "id": "Q111079811",
-      "label": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+      "label": {
+        "es": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+        "en": "Museo Etnográfico Huichol Wixxarika"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -2635,7 +3244,10 @@
     },
     {
       "id": "Q25409659",
-      "label": "Museo de Arte de Zapopan",
+      "label": {
+        "es": "Museo de Arte de Zapopan",
+        "en": "Museo de Arte de Zapopan"
+      },
       "instanceOf": [
         "museum",
         "art museum"
@@ -2648,7 +3260,10 @@
     },
     {
       "id": "Q119432909",
-      "label": "Museo de Ciencias Ambientales",
+      "label": {
+        "es": "Museo de Ciencias Ambientales",
+        "en": "Museo de Ciencias Ambientales"
+      },
       "instanceOf": [
         "natural history museum"
       ],
@@ -2660,7 +3275,10 @@
     },
     {
       "id": "Q61242327",
-      "label": "Nextipac",
+      "label": {
+        "es": "Nextipac",
+        "en": "Nextipac"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2672,7 +3290,10 @@
     },
     {
       "id": "Q6046357",
-      "label": "Nuestra Señora de Zapopan",
+      "label": {
+        "es": "Nuestra Señora de Zapopan",
+        "en": "Our lady of zapopan"
+      },
       "instanceOf": [
         "title of Mary, mother of Jesus"
       ],
@@ -2684,7 +3305,10 @@
     },
     {
       "id": "Q2022378",
-      "label": "Nuevo México",
+      "label": {
+        "es": "Nuevo México",
+        "en": "Nuevo México"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2697,7 +3321,10 @@
     },
     {
       "id": "Q109854098",
-      "label": "Palacio Municipal de Zapopan",
+      "label": {
+        "es": "Palacio Municipal de Zapopan",
+        "en": "Palacio Municipal de Zapopan"
+      },
       "instanceOf": [
         "building"
       ],
@@ -2710,7 +3337,10 @@
     },
     {
       "id": "Q20247422",
-      "label": "Palermo",
+      "label": {
+        "es": "Palermo",
+        "en": "Palermo"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2722,7 +3352,10 @@
     },
     {
       "id": "Q6062380",
-      "label": "Parque Metropolitano de Guadalajara",
+      "label": {
+        "es": "Parque Metropolitano de Guadalajara",
+        "en": "Parque Metropolitano de Guadalajara"
+      },
       "instanceOf": [
         "park"
       ],
@@ -2735,7 +3368,10 @@
     },
     {
       "id": "Q6072486",
-      "label": "Periférico Norte",
+      "label": {
+        "es": "Periférico Norte",
+        "en": "Periférico Norte"
+      },
       "instanceOf": [
         "tram stop",
         "underground station"
@@ -2749,7 +3385,10 @@
     },
     {
       "id": "Q20295249",
-      "label": "Pinar de la Venta",
+      "label": {
+        "es": "Pinar de la Venta",
+        "en": "Pinar de la Venta"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2761,7 +3400,10 @@
     },
     {
       "id": "Q7258534",
-      "label": "Puerta de Hierro (Guadalajara)",
+      "label": {
+        "es": "Puerta de Hierro (Guadalajara)",
+        "en": "Puerta de Hierro"
+      },
       "instanceOf": [
         "colonia of Mexico"
       ],
@@ -2774,7 +3416,10 @@
     },
     {
       "id": "Q20247877",
-      "label": "Puerta del Llano",
+      "label": {
+        "es": "Puerta del Llano",
+        "en": "Puerta del Llano"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2786,7 +3431,10 @@
     },
     {
       "id": "Q20285086",
-      "label": "Residencial Albaterra",
+      "label": {
+        "es": "Residencial Albaterra",
+        "en": "Residencial Albaterra"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2798,7 +3446,10 @@
     },
     {
       "id": "Q20248456",
-      "label": "San Esteban",
+      "label": {
+        "es": "San Esteban",
+        "en": "San Esteban"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2810,7 +3461,10 @@
     },
     {
       "id": "Q16628333",
-      "label": "San Francisco Tesistán",
+      "label": {
+        "es": "San Francisco Tesistán",
+        "en": "San Francisco Tesistán"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2822,7 +3476,10 @@
     },
     {
       "id": "Q6119150",
-      "label": "San Juan de Ocotán",
+      "label": {
+        "es": "San Juan de Ocotán",
+        "en": "San Juan de Ocotán"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2834,7 +3491,10 @@
     },
     {
       "id": "Q6139731",
-      "label": "Teatro Galerías",
+      "label": {
+        "es": "Teatro Galerías",
+        "en": "Teatro Galerías"
+      },
       "instanceOf": [
         "building"
       ],
@@ -2846,7 +3506,10 @@
     },
     {
       "id": "Q5613189",
-      "label": "Templo de Guadalajara (México)",
+      "label": {
+        "es": "Templo de Guadalajara (México)",
+        "en": "Guadalajara México Temple"
+      },
       "instanceOf": [
         "temple"
       ],
@@ -2859,7 +3522,10 @@
     },
     {
       "id": "Q7826975",
-      "label": "Torre Titanium",
+      "label": {
+        "es": "Torre Titanium",
+        "en": "Torre Titanium"
+      },
       "instanceOf": [
         "skyscraper"
       ],
@@ -2871,7 +3537,10 @@
     },
     {
       "id": "Q21574087",
-      "label": "Trompo Mágico",
+      "label": {
+        "es": "Trompo Mágico",
+        "en": "Trompo Mágico"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -2883,7 +3552,10 @@
     },
     {
       "id": "Q7894351",
-      "label": "Universidad del Valle de Atemajac",
+      "label": {
+        "es": "Universidad del Valle de Atemajac",
+        "en": "Atemajac Valley University"
+      },
       "instanceOf": [
         "university"
       ],
@@ -2896,7 +3568,10 @@
     },
     {
       "id": "Q117818004",
-      "label": "Valle de los Molinos",
+      "label": {
+        "es": "Valle de los Molinos",
+        "en": "Valle de los Molinos"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -2908,7 +3583,10 @@
     },
     {
       "id": "Q147402",
-      "label": "Zapopan",
+      "label": {
+        "es": "Zapopan",
+        "en": "Zapopan"
+      },
       "instanceOf": [
         "city",
         "metropolis",
@@ -2924,7 +3602,10 @@
     },
     {
       "id": "Q4867367",
-      "label": "basílica de Zapopan",
+      "label": {
+        "es": "basílica de Zapopan",
+        "en": "Basilica of Our Lady of Zapopan"
+      },
       "instanceOf": [
         "church building"
       ],
@@ -2939,7 +3620,10 @@
   "tlaquepaque": [
     {
       "id": "Q25058642",
-      "label": "1998 Junior World Boxing Championships",
+      "label": {
+        "es": "1998 Junior World Boxing Championships",
+        "en": "1998 Junior World Boxing Championships"
+      },
       "instanceOf": [
         "sports season"
       ],
@@ -2951,7 +3635,10 @@
     },
     {
       "id": "Q109875334",
-      "label": "Puente Artesanal",
+      "label": {
+        "es": "Puente Artesanal",
+        "en": "Puente Artesanal"
+      },
       "instanceOf": [
         "bridge"
       ],
@@ -2963,7 +3650,10 @@
     },
     {
       "id": "Q18168493",
-      "label": "XEJB-FM",
+      "label": {
+        "es": "XEJB-FM",
+        "en": "XEJB-FM"
+      },
       "instanceOf": [
         "radio station"
       ],
@@ -2975,7 +3665,10 @@
     },
     {
       "id": "Q109310997",
-      "label": "Bosque Urbano Tlaquepaque",
+      "label": {
+        "es": "Bosque Urbano Tlaquepaque",
+        "en": "Bosque Urbano Tlaquepaque"
+      },
       "instanceOf": [
         "park"
       ],
@@ -2987,7 +3680,10 @@
     },
     {
       "id": "Q6427175",
-      "label": "El Ixtépete",
+      "label": {
+        "es": "El Ixtépete",
+        "en": "El Ixtépete"
+      },
       "instanceOf": [
         "archaeological site"
       ],
@@ -2999,7 +3695,10 @@
     },
     {
       "id": "Q28175695",
-      "label": "Estación Central de Autobuses",
+      "label": {
+        "es": "Estación Central de Autobuses",
+        "en": "Central de Autobuses railway station"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -3013,7 +3712,10 @@
     },
     {
       "id": "Q137384802",
-      "label": "Estación Jalisco 200 Años",
+      "label": {
+        "es": "Estación Jalisco 200 Años",
+        "en": "Jalisco 200 Años"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3025,7 +3727,10 @@
     },
     {
       "id": "Q137384798",
-      "label": "Estación Las Juntas",
+      "label": {
+        "es": "Estación Las Juntas",
+        "en": "Las Juntas"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3037,7 +3742,10 @@
     },
     {
       "id": "Q28175300",
-      "label": "Estación Lázaro Cárdenas",
+      "label": {
+        "es": "Estación Lázaro Cárdenas",
+        "en": "Lázaro Cárdenas railway station"
+      },
       "instanceOf": [
         "railway station"
       ],
@@ -3050,7 +3758,10 @@
     },
     {
       "id": "Q28175042",
-      "label": "Estación Tlaquepaque Centro",
+      "label": {
+        "es": "Estación Tlaquepaque Centro",
+        "en": "Tlaquepaque Centro railway station"
+      },
       "instanceOf": [
         "railway station"
       ],
@@ -3063,7 +3774,10 @@
     },
     {
       "id": "Q5400512",
-      "label": "Estadio Tlaquepaque",
+      "label": {
+        "es": "Estadio Tlaquepaque",
+        "en": "Estadio Tlaquepaque"
+      },
       "instanceOf": [
         "sports venue"
       ],
@@ -3076,7 +3790,10 @@
     },
     {
       "id": "Q1665244",
-      "label": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+      "label": {
+        "es": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+        "en": "Instituto Tecnológico y de Estudios Superiores de Occidente"
+      },
       "instanceOf": [
         "nonprofit organization",
         "Catholic university",
@@ -3091,7 +3808,10 @@
     },
     {
       "id": "Q24532857",
-      "label": "Museo Regional de la Cerámica",
+      "label": {
+        "es": "Museo Regional de la Cerámica",
+        "en": "Museo Regional de la Cerámica"
+      },
       "instanceOf": [
         "museum"
       ],
@@ -3103,7 +3823,10 @@
     },
     {
       "id": "Q6072491",
-      "label": "Periférico Sur (estación del Tren Ligero de Guadalajara)",
+      "label": {
+        "es": "Periférico Sur (estación del Tren Ligero de Guadalajara)",
+        "en": "Periférico Sur"
+      },
       "instanceOf": [
         "railway station",
         "tram stop"
@@ -3116,7 +3839,10 @@
     },
     {
       "id": "Q155277",
-      "label": "Tlaquepaque",
+      "label": {
+        "es": "Tlaquepaque",
+        "en": "Tlaquepaque"
+      },
       "instanceOf": [
         "city",
         "metropolis",
@@ -3132,7 +3858,10 @@
     },
     {
       "id": "Q7919450",
-      "label": "Velódromo Panamericano",
+      "label": {
+        "es": "Velódromo Panamericano",
+        "en": "Velódromo Panamericano"
+      },
       "instanceOf": [
         "velodrome"
       ],
@@ -3147,7 +3876,10 @@
   "tonala": [
     {
       "id": "Q134997110",
-      "label": "Colinas de Tonalá",
+      "label": {
+        "es": "Colinas de Tonalá",
+        "en": "Colinas de Tonalá"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3159,7 +3891,10 @@
     },
     {
       "id": "Q20129282",
-      "label": "Colonia Guadalupana",
+      "label": {
+        "es": "Colonia Guadalupana",
+        "en": "Colonia Guadalupana"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3171,7 +3906,10 @@
     },
     {
       "id": "Q20276636",
-      "label": "Coyula",
+      "label": {
+        "es": "Coyula",
+        "en": "Coyula"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3184,7 +3922,10 @@
     },
     {
       "id": "Q61243540",
-      "label": "El Moral",
+      "label": {
+        "es": "El Moral",
+        "en": "El Moral"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3196,7 +3937,10 @@
     },
     {
       "id": "Q61243537",
-      "label": "El Vado",
+      "label": {
+        "es": "El Vado",
+        "en": "El Vado"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3208,7 +3952,10 @@
     },
     {
       "id": "Q61243504",
-      "label": "La Punta",
+      "label": {
+        "es": "La Punta",
+        "en": "La Punta"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3220,7 +3967,10 @@
     },
     {
       "id": "Q27825543",
-      "label": "Mismaloya",
+      "label": {
+        "es": "Mismaloya",
+        "en": "Mismaloya"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3232,7 +3982,10 @@
     },
     {
       "id": "Q2677554",
-      "label": "Municipio de Tonalá",
+      "label": {
+        "es": "Municipio de Tonalá",
+        "en": "Tonalá Municipality"
+      },
       "instanceOf": [
         "municipality of Mexico"
       ],
@@ -3244,7 +3997,10 @@
     },
     {
       "id": "Q20247524",
-      "label": "Paseo Puente Viejo",
+      "label": {
+        "es": "Paseo Puente Viejo",
+        "en": "Paseo Puente Viejo"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3256,7 +4012,10 @@
     },
     {
       "id": "Q20293102",
-      "label": "Paseo de las Cañadas",
+      "label": {
+        "es": "Paseo de las Cañadas",
+        "en": "Paseo de las Cañadas"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3268,7 +4027,10 @@
     },
     {
       "id": "Q20297446",
-      "label": "Puente Grande",
+      "label": {
+        "es": "Puente Grande",
+        "en": "Puente Grande"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3280,7 +4042,10 @@
     },
     {
       "id": "Q61243607",
-      "label": "Residencias el Prado",
+      "label": {
+        "es": "Residencias el Prado",
+        "en": "Residencias el Prado"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3292,7 +4057,10 @@
     },
     {
       "id": "Q61243622",
-      "label": "San Francisco de la Soledad",
+      "label": {
+        "es": "San Francisco de la Soledad",
+        "en": "San Francisco de la Soledad"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3304,7 +4072,10 @@
     },
     {
       "id": "Q1798559",
-      "label": "Tonalá",
+      "label": {
+        "es": "Tonalá",
+        "en": "Tonalá"
+      },
       "instanceOf": [
         "city",
         "metropolis",
@@ -3322,7 +4093,10 @@
   "tlajomulco": [
     {
       "id": "Q20135196",
-      "label": "Altus Bosques",
+      "label": {
+        "es": "Altus Bosques",
+        "en": "Altus Bosques"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3334,7 +4108,10 @@
     },
     {
       "id": "Q134986871",
-      "label": "Belcanto",
+      "label": {
+        "es": "Belcanto",
+        "en": "Belcanto"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3346,7 +4123,10 @@
     },
     {
       "id": "Q61244206",
-      "label": "Bosque Real",
+      "label": {
+        "es": "Bosque Real",
+        "en": "Bosque Real"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3358,7 +4138,10 @@
     },
     {
       "id": "Q61244209",
-      "label": "Bosques Santa Anita",
+      "label": {
+        "es": "Bosques Santa Anita",
+        "en": "Bosques Santa Anita"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3370,7 +4153,10 @@
     },
     {
       "id": "Q49867698",
-      "label": "Buenavista",
+      "label": {
+        "es": "Buenavista",
+        "en": "Buenavista"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3382,7 +4168,10 @@
     },
     {
       "id": "Q20241361",
-      "label": "Cajititlán",
+      "label": {
+        "es": "Cajititlán",
+        "en": "Cajititlán"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3394,7 +4183,10 @@
     },
     {
       "id": "Q61244088",
-      "label": "Cima del Sol",
+      "label": {
+        "es": "Cima del Sol",
+        "en": "Cima del Sol"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3406,7 +4198,10 @@
     },
     {
       "id": "Q61242890",
-      "label": "Cofradía",
+      "label": {
+        "es": "Cofradía",
+        "en": "Cofradía"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3418,7 +4213,10 @@
     },
     {
       "id": "Q20241322",
-      "label": "Colina Real",
+      "label": {
+        "es": "Colina Real",
+        "en": "Colina Real"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3430,7 +4228,10 @@
     },
     {
       "id": "Q20218631",
-      "label": "Colinas del Roble",
+      "label": {
+        "es": "Colinas del Roble",
+        "en": "Colinas del Roble"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3442,7 +4243,10 @@
     },
     {
       "id": "Q20138135",
-      "label": "Cuexcomatitlán",
+      "label": {
+        "es": "Cuexcomatitlán",
+        "en": "Cuexcomatitlán"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3454,7 +4258,10 @@
     },
     {
       "id": "Q61242805",
-      "label": "El Capulín",
+      "label": {
+        "es": "El Capulín",
+        "en": "El Capulín"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3466,7 +4273,10 @@
     },
     {
       "id": "Q20242170",
-      "label": "El Cortijo",
+      "label": {
+        "es": "El Cortijo",
+        "en": "El Cortijo"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3478,7 +4288,10 @@
     },
     {
       "id": "Q61242795",
-      "label": "El Guaje",
+      "label": {
+        "es": "El Guaje",
+        "en": "El Guaje"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3490,7 +4303,10 @@
     },
     {
       "id": "Q20243721",
-      "label": "El Refugio",
+      "label": {
+        "es": "El Refugio",
+        "en": "El Refugio"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3502,7 +4318,10 @@
     },
     {
       "id": "Q119290914",
-      "label": "Estación Centro Universitario",
+      "label": {
+        "es": "Estación Centro Universitario",
+        "en": "Centro Universitario light rail station"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3514,7 +4333,10 @@
     },
     {
       "id": "Q137384804",
-      "label": "Estación Concepción del Valle",
+      "label": {
+        "es": "Estación Concepción del Valle",
+        "en": "Concepción del Valle"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3526,7 +4348,10 @@
     },
     {
       "id": "Q137384805",
-      "label": "Estación El Cuervo",
+      "label": {
+        "es": "Estación El Cuervo",
+        "en": "El Cuervo"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3538,7 +4363,10 @@
     },
     {
       "id": "Q137384807",
-      "label": "Estación Lomas del Sur",
+      "label": {
+        "es": "Estación Lomas del Sur",
+        "en": "Lomas del Sur"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3550,7 +4378,10 @@
     },
     {
       "id": "Q117289343",
-      "label": "Estación Real del Valle",
+      "label": {
+        "es": "Estación Real del Valle",
+        "en": "Real del Valle light rail station"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3562,7 +4393,10 @@
     },
     {
       "id": "Q137384809",
-      "label": "Estación Tlajomulco Centro",
+      "label": {
+        "es": "Estación Tlajomulco Centro",
+        "en": "Tlajomulco Centro"
+      },
       "instanceOf": [
         "tram stop"
       ],
@@ -3574,7 +4408,10 @@
     },
     {
       "id": "Q20244216",
-      "label": "Galaxia la Noria",
+      "label": {
+        "es": "Galaxia la Noria",
+        "en": "Galaxia la Noria"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3586,7 +4423,10 @@
     },
     {
       "id": "Q932025",
-      "label": "Guadalajara-M. Hidalgo y Costilla",
+      "label": {
+        "es": "Guadalajara-M. Hidalgo y Costilla",
+        "en": "Guadalajara International Airport"
+      },
       "instanceOf": [
         "international airport",
         "airport",
@@ -3601,7 +4441,10 @@
     },
     {
       "id": "Q134986874",
-      "label": "Hacienda San Miguel",
+      "label": {
+        "es": "Hacienda San Miguel",
+        "en": "Hacienda San Miguel"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3613,7 +4456,10 @@
     },
     {
       "id": "Q18481888",
-      "label": "Hacienda Santa Fe",
+      "label": {
+        "es": "Hacienda Santa Fe",
+        "en": "Hacienda Santa Fe"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3626,7 +4472,10 @@
     },
     {
       "id": "Q20144293",
-      "label": "Hacienda los Fresnos",
+      "label": {
+        "es": "Hacienda los Fresnos",
+        "en": "Hacienda los Fresnos"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3638,7 +4487,10 @@
     },
     {
       "id": "Q20244350",
-      "label": "Jardines de San Sebastián",
+      "label": {
+        "es": "Jardines de San Sebastián",
+        "en": "Jardines de San Sebastián"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3650,7 +4502,10 @@
     },
     {
       "id": "Q61244165",
-      "label": "Jardines de la Calera",
+      "label": {
+        "es": "Jardines de la Calera",
+        "en": "Jardines de la Calera"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3662,7 +4517,10 @@
     },
     {
       "id": "Q20148700",
-      "label": "Jardines del Edén",
+      "label": {
+        "es": "Jardines del Edén",
+        "en": "Jardines del Edén"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3674,7 +4532,10 @@
     },
     {
       "id": "Q20285556",
-      "label": "La Alameda",
+      "label": {
+        "es": "La Alameda",
+        "en": "La Alameda"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3686,7 +4547,10 @@
     },
     {
       "id": "Q20244444",
-      "label": "La Arbolada Plus",
+      "label": {
+        "es": "La Arbolada Plus",
+        "en": "La Arbolada Plus"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3698,7 +4562,10 @@
     },
     {
       "id": "Q61242823",
-      "label": "La Calera",
+      "label": {
+        "es": "La Calera",
+        "en": "La Calera"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3710,7 +4577,10 @@
     },
     {
       "id": "Q61244223",
-      "label": "La Fortuna",
+      "label": {
+        "es": "La Fortuna",
+        "en": "La Fortuna"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3722,7 +4592,10 @@
     },
     {
       "id": "Q20245566",
-      "label": "La Nueva Esperanza II",
+      "label": {
+        "es": "La Nueva Esperanza II",
+        "en": "La Nueva Esperanza II"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3734,7 +4607,10 @@
     },
     {
       "id": "Q61244220",
-      "label": "La Purísima",
+      "label": {
+        "es": "La Purísima",
+        "en": "La Purísima"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3746,7 +4622,10 @@
     },
     {
       "id": "Q20245773",
-      "label": "La Roca",
+      "label": {
+        "es": "La Roca",
+        "en": "La Roca"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3758,7 +4637,10 @@
     },
     {
       "id": "Q20137211",
-      "label": "La Tijera",
+      "label": {
+        "es": "La Tijera",
+        "en": "La Tijera"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3770,7 +4652,10 @@
     },
     {
       "id": "Q61242642",
-      "label": "La Unión del Cuatro",
+      "label": {
+        "es": "La Unión del Cuatro",
+        "en": "La Unión del Cuatro"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3782,7 +4667,10 @@
     },
     {
       "id": "Q20128947",
-      "label": "Lomas de San Agustín",
+      "label": {
+        "es": "Lomas de San Agustín",
+        "en": "Lomas de San Agustín"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3794,7 +4682,10 @@
     },
     {
       "id": "Q20246549",
-      "label": "Lomas de Santa Anita",
+      "label": {
+        "es": "Lomas de Santa Anita",
+        "en": "Lomas de Santa Anita"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3806,7 +4697,10 @@
     },
     {
       "id": "Q61242605",
-      "label": "Lomas de Tejeda",
+      "label": {
+        "es": "Lomas de Tejeda",
+        "en": "Lomas de Tejeda"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3818,7 +4712,10 @@
     },
     {
       "id": "Q20283292",
-      "label": "Lomas del Sur",
+      "label": {
+        "es": "Lomas del Sur",
+        "en": "Lomas del Sur"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3830,7 +4727,10 @@
     },
     {
       "id": "Q134986873",
-      "label": "Los Abedules",
+      "label": {
+        "es": "Los Abedules",
+        "en": "Los Abedules"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3842,7 +4742,10 @@
     },
     {
       "id": "Q61242611",
-      "label": "Los Gavilanes",
+      "label": {
+        "es": "Los Gavilanes",
+        "en": "Los Gavilanes"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3854,7 +4757,10 @@
     },
     {
       "id": "Q20286056",
-      "label": "Los Ranchitos",
+      "label": {
+        "es": "Los Ranchitos",
+        "en": "Los Ranchitos"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3866,7 +4772,10 @@
     },
     {
       "id": "Q20249211",
-      "label": "Municipio de Tlajomulco de Zúñiga",
+      "label": {
+        "es": "Municipio de Tlajomulco de Zúñiga",
+        "en": "Tlajomulco de Zúñiga Municipality"
+      },
       "instanceOf": [
         "municipality of Mexico"
       ],
@@ -3878,7 +4787,10 @@
     },
     {
       "id": "Q20292273",
-      "label": "Palomar",
+      "label": {
+        "es": "Palomar",
+        "en": "Palomar"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3890,7 +4802,10 @@
     },
     {
       "id": "Q61244236",
-      "label": "Paseos del Valle",
+      "label": {
+        "es": "Paseos del Valle",
+        "en": "Paseos del Valle"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3902,7 +4817,10 @@
     },
     {
       "id": "Q61242875",
-      "label": "Quinta Jesu",
+      "label": {
+        "es": "Quinta Jesu",
+        "en": "Quinta Jesu"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3914,7 +4832,10 @@
     },
     {
       "id": "Q61244241",
-      "label": "Rancho Alegre",
+      "label": {
+        "es": "Rancho Alegre",
+        "en": "Rancho Alegre"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3926,7 +4847,10 @@
     },
     {
       "id": "Q20284713",
-      "label": "Real del Valle",
+      "label": {
+        "es": "Real del Valle",
+        "en": "Real del Valle"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3938,7 +4862,10 @@
     },
     {
       "id": "Q134986876",
-      "label": "Renaceres",
+      "label": {
+        "es": "Renaceres",
+        "en": "Renaceres"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3950,7 +4877,10 @@
     },
     {
       "id": "Q61244247",
-      "label": "Rinconada Santa Anita",
+      "label": {
+        "es": "Rinconada Santa Anita",
+        "en": "Rinconada Santa Anita"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3962,7 +4892,10 @@
     },
     {
       "id": "Q4407227",
-      "label": "San Agustín",
+      "label": {
+        "es": "San Agustín",
+        "en": "San Agustín"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3974,7 +4907,10 @@
     },
     {
       "id": "Q61244149",
-      "label": "San Juan Evangelista",
+      "label": {
+        "es": "San Juan Evangelista",
+        "en": "San Juan Evangelista"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3986,7 +4922,10 @@
     },
     {
       "id": "Q20024655",
-      "label": "San Lucas Evangelista",
+      "label": {
+        "es": "San Lucas Evangelista",
+        "en": "San Lucas Evangelista"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -3998,7 +4937,10 @@
     },
     {
       "id": "Q20248637",
-      "label": "San Miguel Cuyutlán",
+      "label": {
+        "es": "San Miguel Cuyutlán",
+        "en": "San Miguel Cuyutlán"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4010,7 +4952,10 @@
     },
     {
       "id": "Q20295420",
-      "label": "San Sebastián el Grande",
+      "label": {
+        "es": "San Sebastián el Grande",
+        "en": "San Sebastián el Grande"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4022,7 +4967,10 @@
     },
     {
       "id": "Q61244154",
-      "label": "Santa Anita",
+      "label": {
+        "es": "Santa Anita",
+        "en": "Santa Anita"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4034,7 +4982,10 @@
     },
     {
       "id": "Q20296625",
-      "label": "Santa Cruz de la Loma",
+      "label": {
+        "es": "Santa Cruz de la Loma",
+        "en": "Santa Cruz de la Loma"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4046,7 +4997,10 @@
     },
     {
       "id": "Q6120379",
-      "label": "Santa Cruz de las Flores",
+      "label": {
+        "es": "Santa Cruz de las Flores",
+        "en": "Santa Cruz de las Flores"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4059,7 +5013,10 @@
     },
     {
       "id": "Q20296665",
-      "label": "Santa Cruz del Valle",
+      "label": {
+        "es": "Santa Cruz del Valle",
+        "en": "Santa Cruz del Valle"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4071,7 +5028,10 @@
     },
     {
       "id": "Q20284813",
-      "label": "Sendero Real",
+      "label": {
+        "es": "Sendero Real",
+        "en": "Sendero Real"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4083,7 +5043,10 @@
     },
     {
       "id": "Q20248965",
-      "label": "Senderos de Monte Verde",
+      "label": {
+        "es": "Senderos de Monte Verde",
+        "en": "Senderos de Monte Verde"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4095,7 +5058,10 @@
     },
     {
       "id": "Q61244092",
-      "label": "Tierra de la Esperanza",
+      "label": {
+        "es": "Tierra de la Esperanza",
+        "en": "Tierra de la Esperanza"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4107,7 +5073,10 @@
     },
     {
       "id": "Q1962285",
-      "label": "Tlajomulco de Zúñiga",
+      "label": {
+        "es": "Tlajomulco de Zúñiga",
+        "en": "Tlajomulco de Zuñiga"
+      },
       "instanceOf": [
         "city",
         "locality of Mexico"
@@ -4121,7 +5090,10 @@
     },
     {
       "id": "Q7844738",
-      "label": "Trióvalo Internacional de Cajititlán",
+      "label": {
+        "es": "Trióvalo Internacional de Cajititlán",
+        "en": "Trióvalo Bernardo Obregón"
+      },
       "instanceOf": [
         "motorsport racing track"
       ],
@@ -4134,7 +5106,10 @@
     },
     {
       "id": "Q20249297",
-      "label": "Valle Dorado Inn",
+      "label": {
+        "es": "Valle Dorado Inn",
+        "en": "Valle Dorado Inn"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4146,7 +5121,10 @@
     },
     {
       "id": "Q134986875",
-      "label": "Villalta",
+      "label": {
+        "es": "Villalta",
+        "en": "Villalta"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4158,7 +5136,10 @@
     },
     {
       "id": "Q20292949",
-      "label": "Villas de la Hacienda",
+      "label": {
+        "es": "Villas de la Hacienda",
+        "en": "Villas de la Hacienda"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],
@@ -4170,7 +5151,10 @@
     },
     {
       "id": "Q61242862",
-      "label": "Zapote del Valle",
+      "label": {
+        "es": "Zapote del Valle",
+        "en": "Zapote del Valle"
+      },
       "instanceOf": [
         "locality of Mexico"
       ],

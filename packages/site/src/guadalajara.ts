@@ -2,6 +2,8 @@
 // The Wikidata query lives in guadalajara.sparql.ts and is run offline by
 // scripts/fetch-guadalajara.ts; the client only reads src/data/guadalajara.json.
 
+import type { Label } from "./lang";
+
 /** Municipalities of the Guadalajara metro area we pull places from. */
 export const CITIES = [
   { key: "guadalajara", qid: "Q9022" },
@@ -18,7 +20,7 @@ export type CityKey = (typeof CITIES)[number]["key"];
 export type PlaceData = {
   /** Wikidata QID */
   id: string;
-  label: string;
+  label: Label;
   /** English labels of the item's P31 (instance of) classes */
   instanceOf: string[];
   /** [lat, lng] */

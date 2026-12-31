@@ -1,7 +1,10 @@
 [
   {
     "id": "Q29470850",
-    "label": "El Temblor",
+    "label": {
+      "es": "El Temblor",
+      "en": "El Temblor"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -10,7 +13,10 @@
   },
   {
     "id": "Q5741508",
-    "label": "Calotmul (sitio arqueológico)",
+    "label": {
+      "es": "Calotmul (sitio arqueológico)",
+      "en": "Calotmul (sitio arqueológico)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -19,7 +25,10 @@
   },
   {
     "id": "Q24024799",
-    "label": "Acrópolis Central, Tikal",
+    "label": {
+      "es": "Acrópolis Central, Tikal",
+      "en": "Central Acropolis, Tikal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -28,7 +37,10 @@
   },
   {
     "id": "Q7692767",
-    "label": "Tecoaque",
+    "label": {
+      "es": "Tecoaque",
+      "en": "Tecoaque"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -37,7 +49,10 @@
   },
   {
     "id": "Q14623034",
-    "label": "Zona Arqueológica de Tlatelolco",
+    "label": {
+      "es": "Zona Arqueológica de Tlatelolco",
+      "en": "Tlatelolco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -46,7 +61,10 @@
   },
   {
     "id": "Q2574289",
-    "label": "Tepetlaoxtoc",
+    "label": {
+      "es": "Tepetlaoxtoc",
+      "en": "Tepetlaoztoc"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -55,7 +73,10 @@
   },
   {
     "id": "Q753895",
-    "label": "El Tajín",
+    "label": {
+      "es": "El Tajín",
+      "en": "El Tajín"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -64,7 +85,10 @@
   },
   {
     "id": "Q7698757",
-    "label": "Temple of the Cross Complex",
+    "label": {
+      "es": "Temple of the Cross Complex",
+      "en": "Temple of the Cross Complex"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -73,7 +97,10 @@
   },
   {
     "id": "Q1094421",
-    "label": "Cival",
+    "label": {
+      "es": "Cival",
+      "en": "Cival"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -83,7 +110,10 @@
   },
   {
     "id": "Q24051755",
-    "label": "Señorío de Tlaxcala (Huey Altepetl Tlaxcallān)",
+    "label": {
+      "es": "Tlaxcallan",
+      "en": "Señorío de Tlaxcala (Huey Altepetl Tlaxcallān)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -92,7 +122,10 @@
   },
   {
     "id": "Q602376",
-    "label": "Pomoná",
+    "label": {
+      "es": "Pomoná",
+      "en": "Pomoná"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -101,7 +134,10 @@
   },
   {
     "id": "Q3733804",
-    "label": "Etlatongo",
+    "label": {
+      "es": "Etlatongo",
+      "en": "Etlatongo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -110,7 +146,10 @@
   },
   {
     "id": "Q1104936",
-    "label": "Cobá",
+    "label": {
+      "es": "Cobá",
+      "en": "Coba"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -119,7 +158,10 @@
   },
   {
     "id": "Q5761051",
-    "label": "Centro Ceremonial Otomí",
+    "label": {
+      "es": "Centro Ceremonial Otomí",
+      "en": "Otomí Ceremonial Center"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -129,7 +171,10 @@
   },
   {
     "id": "Q5859",
-    "label": "Chichén Itzá",
+    "label": {
+      "es": "Chichén Itzá",
+      "en": "Chichen Itza"
+    },
     "start": 455,
     "end": 1178,
     "instanceOf": [
@@ -140,7 +185,10 @@
   },
   {
     "id": "Q5763357",
-    "label": "Cerro de Trincheras",
+    "label": {
+      "es": "Cerro de Trincheras",
+      "en": "Trincheras Hill"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -150,7 +198,10 @@
   },
   {
     "id": "Q977738",
-    "label": "Uaxactún",
+    "label": {
+      "es": "Uaxactún",
+      "en": "Uaxactún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -159,7 +210,10 @@
   },
   {
     "id": "Q5769252",
-    "label": "Cihuatán",
+    "label": {
+      "es": "Cihuatán",
+      "en": "Cihuatán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -168,7 +222,10 @@
   },
   {
     "id": "Q2920817",
-    "label": "Chupícuaro",
+    "label": {
+      "es": "Chupícuaro",
+      "en": "Chupícuaro"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -178,7 +235,10 @@
   },
   {
     "id": "Q21503942",
-    "label": "Zona Arqueológica de Malinalco",
+    "label": {
+      "es": "Zona Arqueológica de Malinalco",
+      "en": "Archeological site of Malinalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -187,7 +247,10 @@
   },
   {
     "id": "Q2334607",
-    "label": "Izapa",
+    "label": {
+      "es": "Izapa",
+      "en": "Izapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -196,7 +259,10 @@
   },
   {
     "id": "Q5788425",
-    "label": "San Jerónimo de los Corazones",
+    "label": {
+      "es": "San Jerónimo de los Corazones",
+      "en": "San Jerónimo de los Corazones"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -205,7 +271,10 @@
   },
   {
     "id": "Q569227",
-    "label": "Ocotelulco",
+    "label": {
+      "es": "Ocotelulco",
+      "en": "Ocotelolco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -216,7 +285,10 @@
   },
   {
     "id": "Q1455172",
-    "label": "Xcalumkín",
+    "label": {
+      "es": "Xcalumkín",
+      "en": "Xcalumkin"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -225,7 +297,10 @@
   },
   {
     "id": "Q7261873",
-    "label": "Pusilha",
+    "label": {
+      "es": "Pusilha",
+      "en": "Pusilha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -234,7 +309,10 @@
   },
   {
     "id": "Q532534",
-    "label": "El Perú",
+    "label": {
+      "es": "El Perú",
+      "en": "El Perú"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -244,7 +322,10 @@
   },
   {
     "id": "Q129546887",
-    "label": "Bakná",
+    "label": {
+      "es": "Bakná",
+      "en": "Bakna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -253,7 +334,10 @@
   },
   {
     "id": "Q1024995",
-    "label": "Cacaxtla",
+    "label": {
+      "es": "Cacaxtla",
+      "en": "Cacaxtla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -262,7 +346,10 @@
   },
   {
     "id": "Q137259713",
-    "label": "Caracol Caana",
+    "label": {
+      "es": "Caracol Caana",
+      "en": "Caracol Caana"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -271,7 +358,10 @@
   },
   {
     "id": "Q464899",
-    "label": "Monte Albán",
+    "label": {
+      "es": "Monte Albán",
+      "en": "Monte Albán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -280,7 +370,10 @@
   },
   {
     "id": "Q1027061",
-    "label": "Calixtlahuaca",
+    "label": {
+      "es": "Calixtlahuaca",
+      "en": "Calixtlahuaca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -289,7 +382,10 @@
   },
   {
     "id": "Q5821162",
-    "label": "El Cambio (sitio arqueológico)",
+    "label": {
+      "es": "El Cambio (sitio arqueológico)",
+      "en": "El Cambio (sitio arqueológico)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -298,7 +394,10 @@
   },
   {
     "id": "Q116030417",
-    "label": "Santa Rosa (sitio mesoamericano)",
+    "label": {
+      "es": "Santa Rosa (sitio mesoamericano)",
+      "en": "Santa Rosa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -307,7 +406,10 @@
   },
   {
     "id": "Q5822709",
-    "label": "El Palmar (sitio arqueológico)",
+    "label": {
+      "es": "El Palmar (sitio arqueológico)",
+      "en": "El Palmar (Maya site)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -317,7 +419,10 @@
   },
   {
     "id": "Q49165512",
-    "label": "Angamuco",
+    "label": {
+      "es": "Angamuco",
+      "en": "Angamuco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -326,7 +431,10 @@
   },
   {
     "id": "Q605455",
-    "label": "Bonampak",
+    "label": {
+      "es": "Bonampak",
+      "en": "Bonampak"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -335,7 +443,10 @@
   },
   {
     "id": "Q1030434",
-    "label": "Castillo de Teayo",
+    "label": {
+      "es": "Castillo de Teayo",
+      "en": "Castillo de Teayo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -345,7 +456,10 @@
   },
   {
     "id": "Q2352495",
-    "label": "El Tepozteco",
+    "label": {
+      "es": "El Tepozteco",
+      "en": "El Tepozteco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -354,7 +468,10 @@
   },
   {
     "id": "Q615284",
-    "label": "Xochipala",
+    "label": {
+      "es": "La Organera-Xochipala",
+      "en": "La Organera-Xochipala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -363,7 +480,10 @@
   },
   {
     "id": "Q27055355",
-    "label": "Teotón",
+    "label": {
+      "es": "Teotón",
+      "en": "Teotón"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -373,7 +493,10 @@
   },
   {
     "id": "Q508251",
-    "label": "Tres Zapotes",
+    "label": {
+      "es": "Tres Zapotes",
+      "en": "Tres Zapotes"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -382,7 +505,10 @@
   },
   {
     "id": "Q504904",
-    "label": "El Mirador",
+    "label": {
+      "es": "El Mirador",
+      "en": "El Mirador"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -392,7 +518,10 @@
   },
   {
     "id": "Q5055568",
-    "label": "Cañada de la Virgen",
+    "label": {
+      "es": "Cañada de la Virgen",
+      "en": "Cañada de la Virgen"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -401,7 +530,10 @@
   },
   {
     "id": "Q1035271",
-    "label": "Cara Sucia",
+    "label": {
+      "es": "Cara Sucia",
+      "en": "Cara Sucia"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -410,7 +542,10 @@
   },
   {
     "id": "Q1035336",
-    "label": "El Caracol",
+    "label": {
+      "es": "El Caracol",
+      "en": "Caracol"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -421,7 +556,10 @@
   },
   {
     "id": "Q125849002",
-    "label": "Lacanhá",
+    "label": {
+      "es": "Lacanhá",
+      "en": "Lacanhá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -431,7 +569,10 @@
   },
   {
     "id": "Q5862655",
-    "label": "Flor de Mayo (sitio arqueológico)",
+    "label": {
+      "es": "Flor de Mayo (sitio arqueológico)",
+      "en": "Flor de Mayo (sitio arqueológico)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -440,7 +581,10 @@
   },
   {
     "id": "Q106513175",
-    "label": "Zona Arqueológica de Atzompa",
+    "label": {
+      "es": "Zona Arqueológica de Atzompa",
+      "en": "Archaeological Zone of Atzompa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -449,7 +593,10 @@
   },
   {
     "id": "Q9024025",
-    "label": "Los Horcones",
+    "label": {
+      "es": "Los Horcones",
+      "en": "Los Horcones"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -458,7 +605,10 @@
   },
   {
     "id": "Q140048525",
-    "label": "Sitio Arqueológico de Teocaltitán",
+    "label": {
+      "es": "Sitio Arqueológico de Teocaltitán",
+      "en": "Teocaltitan Archaeological Site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -467,7 +617,10 @@
   },
   {
     "id": "Q5887429",
-    "label": "Guaspaltepec",
+    "label": {
+      "es": "Guaspaltepec",
+      "en": "Guaspaltepec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -476,7 +629,10 @@
   },
   {
     "id": "Q2367575",
-    "label": "La Ciudad Blanca",
+    "label": {
+      "es": "La Ciudad Blanca",
+      "en": "La Ciudad Blanca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -485,7 +641,10 @@
   },
   {
     "id": "Q4850276",
-    "label": "Balcón de Montezuma (sitio arqueológico)",
+    "label": {
+      "es": "Balcón de Montezuma (sitio arqueológico)",
+      "en": "Balcón de Montezuma"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -494,7 +653,10 @@
   },
   {
     "id": "Q3665160",
-    "label": "Cerro de las Minas",
+    "label": {
+      "es": "Cerro de las Minas",
+      "en": "Cerro de las Minas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -503,7 +665,10 @@
   },
   {
     "id": "Q4858218",
-    "label": "Barajas (sitio arqueológico)",
+    "label": {
+      "es": "Barajas (sitio arqueológico)",
+      "en": "Barajas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -512,7 +677,10 @@
   },
   {
     "id": "Q4736203",
-    "label": "Altavista",
+    "label": {
+      "es": "Altavista",
+      "en": "Altavista"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -521,7 +689,10 @@
   },
   {
     "id": "Q4865613",
-    "label": "Barton Creek Cave",
+    "label": {
+      "es": "Barton Creek Cave",
+      "en": "Barton Creek Cave"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -532,7 +703,10 @@
   },
   {
     "id": "Q5908062",
-    "label": "Ichkabal",
+    "label": {
+      "es": "Ichkabal",
+      "en": "Ichkabal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -541,7 +715,10 @@
   },
   {
     "id": "Q133255351",
-    "label": "Xlahpak",
+    "label": {
+      "es": "Xlahpak",
+      "en": "Xlahpak"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -550,7 +727,10 @@
   },
   {
     "id": "Q1479363",
-    "label": "Yagul",
+    "label": {
+      "es": "Yagul",
+      "en": "Yagul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -560,7 +740,10 @@
   },
   {
     "id": "Q5192627",
-    "label": "Cueva Ahumada",
+    "label": {
+      "es": "Cueva Ahumada",
+      "en": "Cueva Ahumada"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -569,7 +752,10 @@
   },
   {
     "id": "Q125989657",
-    "label": "Yaxún",
+    "label": {
+      "es": "Yaxún",
+      "en": "Yaxún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -578,7 +764,10 @@
   },
   {
     "id": "Q1324550",
-    "label": "El Rey",
+    "label": {
+      "es": "El Rey",
+      "en": "El Rey archaeological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -587,7 +776,10 @@
   },
   {
     "id": "Q2031261",
-    "label": "Piedras Negras",
+    "label": {
+      "es": "Piedras Negras",
+      "en": "Piedras Negras"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -596,7 +788,10 @@
   },
   {
     "id": "Q1042074",
-    "label": "Toniná",
+    "label": {
+      "es": "Toniná",
+      "en": "Toniná"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -605,7 +800,10 @@
   },
   {
     "id": "Q133286165",
-    "label": "Chancalá",
+    "label": {
+      "es": "Chancalá",
+      "en": "Chancalá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -614,7 +812,10 @@
   },
   {
     "id": "Q5925328",
-    "label": "Huamelulpan",
+    "label": {
+      "es": "Huamelulpan",
+      "en": "Huamelulpan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -623,7 +824,10 @@
   },
   {
     "id": "Q5926105",
-    "label": "Huapalcalco",
+    "label": {
+      "es": "Huapalcalco",
+      "en": "Huapalcalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -632,7 +836,10 @@
   },
   {
     "id": "Q988570",
-    "label": "Ek Balam",
+    "label": {
+      "es": "Ek Balam",
+      "en": "Ek' Balam"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -641,7 +848,10 @@
   },
   {
     "id": "Q5352323",
-    "label": "El Vallecito",
+    "label": {
+      "es": "El Vallecito",
+      "en": "El Vallecito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -650,7 +860,10 @@
   },
   {
     "id": "Q133308098",
-    "label": "Tzendales",
+    "label": {
+      "es": "Tzendales",
+      "en": "Tzendales"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -659,7 +872,10 @@
   },
   {
     "id": "Q129884655",
-    "label": "Natentsun",
+    "label": {
+      "es": "Natentsun",
+      "en": "Natentsun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -668,7 +884,10 @@
   },
   {
     "id": "Q6757562",
-    "label": "Marco Gonzalez",
+    "label": {
+      "es": "Marco Gonzalez",
+      "en": "Marco Gonzalez"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -678,7 +897,10 @@
   },
   {
     "id": "Q2659127",
-    "label": "Cultura de Capacha",
+    "label": {
+      "es": "Cultura de Capacha",
+      "en": "Capacha"
+    },
     "start": -2500,
     "end": 1500,
     "instanceOf": [
@@ -687,7 +909,10 @@
   },
   {
     "id": "Q813784",
-    "label": "Becán",
+    "label": {
+      "es": "Becán",
+      "en": "Becan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -696,7 +921,10 @@
   },
   {
     "id": "Q797120",
-    "label": "Xochicalco",
+    "label": {
+      "es": "Xochicalco",
+      "en": "Xochicalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -705,7 +933,10 @@
   },
   {
     "id": "Q1133169",
-    "label": "Tezcutzingo",
+    "label": {
+      "es": "Tezcutzingo",
+      "en": "Texcotzingo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -715,7 +946,10 @@
   },
   {
     "id": "Q785823",
-    "label": "Kohunlich",
+    "label": {
+      "es": "Kohunlich",
+      "en": "Kohunlich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -725,7 +959,10 @@
   },
   {
     "id": "Q18154059",
-    "label": "Kiuic",
+    "label": {
+      "es": "Kiuic",
+      "en": "Kiuic"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -734,7 +971,10 @@
   },
   {
     "id": "Q907731",
-    "label": "El Manatí",
+    "label": {
+      "es": "El Manatí",
+      "en": "El Manatí"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -743,7 +983,10 @@
   },
   {
     "id": "Q690372",
-    "label": "Tazumal",
+    "label": {
+      "es": "Tazumal",
+      "en": "Tazumal"
+    },
     "start": 100,
     "end": null,
     "instanceOf": [
@@ -752,7 +995,10 @@
   },
   {
     "id": "Q2989048",
-    "label": "Guachimontones",
+    "label": {
+      "es": "Guachimontones",
+      "en": "Guachimontones"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -761,7 +1007,10 @@
   },
   {
     "id": "Q1189077",
-    "label": "Tututepec",
+    "label": {
+      "es": "Tututepec",
+      "en": "Tututepec"
+    },
     "start": 1063,
     "end": 1522,
     "instanceOf": [
@@ -770,7 +1019,10 @@
   },
   {
     "id": "Q109285479",
-    "label": "Rio Amarillo",
+    "label": {
+      "es": "Rio Amarillo",
+      "en": "Rio Amarillo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -779,7 +1031,10 @@
   },
   {
     "id": "Q5351103",
-    "label": "El Cóporo",
+    "label": {
+      "es": "El Cóporo",
+      "en": "El Cóporo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -788,7 +1043,10 @@
   },
   {
     "id": "Q3330387",
-    "label": "Museo del Templo Mayor",
+    "label": {
+      "es": "Museo del Templo Mayor",
+      "en": "Templo Mayor Museum"
+    },
     "start": 1987,
     "end": null,
     "instanceOf": [
@@ -798,7 +1056,10 @@
   },
   {
     "id": "Q2000719",
-    "label": "San Andrés",
+    "label": {
+      "es": "San Andrés",
+      "en": "San Andrés, El Salvador"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -807,7 +1068,10 @@
   },
   {
     "id": "Q5960381",
-    "label": "Komchén (sitio arqueológico)",
+    "label": {
+      "es": "Komchén (sitio arqueológico)",
+      "en": "Komchén archaeological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -816,7 +1080,10 @@
   },
   {
     "id": "Q5960865",
-    "label": "Kukab",
+    "label": {
+      "es": "Kukab",
+      "en": "Kukab"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -825,7 +1092,10 @@
   },
   {
     "id": "Q2400405",
-    "label": "Tehuacalco",
+    "label": {
+      "es": "Tehuacalco",
+      "en": "Tehuacalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -834,7 +1104,10 @@
   },
   {
     "id": "Q2400413",
-    "label": "Tehuacán (El Salvador)",
+    "label": {
+      "es": "Tehuacán (El Salvador)",
+      "en": "Tehuacán (El Salvador)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -843,7 +1116,10 @@
   },
   {
     "id": "Q126122537",
-    "label": "Chinikihá",
+    "label": {
+      "es": "Chinikihá",
+      "en": "Chinikihá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -852,7 +1128,10 @@
   },
   {
     "id": "Q17629366",
-    "label": "San Isidro",
+    "label": {
+      "es": "San Isidro",
+      "en": "San Isidro"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -861,7 +1140,10 @@
   },
   {
     "id": "Q7809030",
-    "label": "Tipu, Belize",
+    "label": {
+      "es": "Tipu, Belize",
+      "en": "Tipu, Belize"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -870,7 +1152,10 @@
   },
   {
     "id": "Q1494721",
-    "label": "Guiengola",
+    "label": {
+      "es": "Guiengola",
+      "en": "Guiengola"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -879,7 +1164,10 @@
   },
   {
     "id": "Q10355436",
-    "label": "Puerto Escondido",
+    "label": {
+      "es": "Puerto Escondido",
+      "en": "Puerto Escondido"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -888,7 +1176,10 @@
   },
   {
     "id": "Q137601650",
-    "label": "Chakanbakán",
+    "label": {
+      "es": "Chakanbakán",
+      "en": "Chakanbakán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -897,7 +1188,10 @@
   },
   {
     "id": "Q1254462",
-    "label": "Tabasqueño",
+    "label": {
+      "es": "Tabasqueño",
+      "en": "Tabasqueño"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -906,7 +1200,10 @@
   },
   {
     "id": "Q5970562",
-    "label": "Las Marías (sitio arqueológico)",
+    "label": {
+      "es": "Las Marías (sitio arqueológico)",
+      "en": "Las Marías (sitio arqueológico)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -915,7 +1212,10 @@
   },
   {
     "id": "Q5970707",
-    "label": "Las Pilas (zona arqueológica)",
+    "label": {
+      "es": "Las Pilas (zona arqueológica)",
+      "en": "Las Pilas archaeological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -924,7 +1224,10 @@
   },
   {
     "id": "Q65162159",
-    "label": "Tenampúa",
+    "label": {
+      "es": "Tenampúa",
+      "en": "Tenampúa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -933,7 +1236,10 @@
   },
   {
     "id": "Q135669482",
-    "label": "Zona Arqueológica Tepapayeca",
+    "label": {
+      "es": "Zona Arqueológica Tepapayeca",
+      "en": "Zona Arqueológica Tepapayeca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -942,7 +1248,10 @@
   },
   {
     "id": "Q6935864",
-    "label": "Mundo Perdido",
+    "label": {
+      "es": "Mundo Perdido",
+      "en": "Mundo Perdido"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -952,7 +1261,10 @@
   },
   {
     "id": "Q5101756",
-    "label": "Chiquihuitillos",
+    "label": {
+      "es": "Chiquihuitillos",
+      "en": "Chiquihuitillos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -961,7 +1273,10 @@
   },
   {
     "id": "Q30504598",
-    "label": "sitio de maya en Belice",
+    "label": {
+      "es": "sitio de maya en Belice",
+      "en": "Maya site in Belize‎"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -970,7 +1285,10 @@
   },
   {
     "id": "Q30504599",
-    "label": "sitio de maya en El Salvador",
+    "label": {
+      "es": "sitio de maya en El Salvador",
+      "en": "Maya site in El Salvador"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -979,7 +1297,10 @@
   },
   {
     "id": "Q30504600",
-    "label": "sitio de maya en Guatemala",
+    "label": {
+      "es": "sitio de maya en Guatemala",
+      "en": "Maya site in Guatemala‎"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -988,7 +1309,10 @@
   },
   {
     "id": "Q30504601",
-    "label": "sitio de maya en Honduras",
+    "label": {
+      "es": "sitio de maya en Honduras",
+      "en": "Maya site in Honduras‎"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -997,7 +1321,10 @@
   },
   {
     "id": "Q5990678",
-    "label": "Malpasito",
+    "label": {
+      "es": "Malpasito",
+      "en": "Malpasito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1006,7 +1333,10 @@
   },
   {
     "id": "Q30511998",
-    "label": "El Tzic",
+    "label": {
+      "es": "El Tzic",
+      "en": "El Tzic"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1015,7 +1345,10 @@
   },
   {
     "id": "Q30511990",
-    "label": "Moquena",
+    "label": {
+      "es": "Moquena",
+      "en": "Moquena"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1024,7 +1357,10 @@
   },
   {
     "id": "Q30512064",
-    "label": "Ixcoxol",
+    "label": {
+      "es": "Ixcoxol",
+      "en": "Ixcoxol"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1033,7 +1369,10 @@
   },
   {
     "id": "Q30512059",
-    "label": "Sukche",
+    "label": {
+      "es": "Sukche",
+      "en": "Sukche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1042,7 +1381,10 @@
   },
   {
     "id": "Q30512081",
-    "label": "Nocsos",
+    "label": {
+      "es": "Nocsos",
+      "en": "Nocsos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1051,7 +1393,10 @@
   },
   {
     "id": "Q30512108",
-    "label": "Mopan 2",
+    "label": {
+      "es": "Mopan 2",
+      "en": "Mopan 2"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1060,7 +1405,10 @@
   },
   {
     "id": "Q30512124",
-    "label": "Ixac",
+    "label": {
+      "es": "Ixac",
+      "en": "Ixac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1069,7 +1417,10 @@
   },
   {
     "id": "Q30512112",
-    "label": "Tesik",
+    "label": {
+      "es": "Tesik",
+      "en": "Tesik"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1078,7 +1429,10 @@
   },
   {
     "id": "Q847614",
-    "label": "Dzibanché",
+    "label": {
+      "es": "Dzibanché",
+      "en": "Dzibanche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1088,7 +1442,10 @@
   },
   {
     "id": "Q7047565",
-    "label": "Nohmul",
+    "label": {
+      "es": "Nohmul",
+      "en": "Nohmul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1098,7 +1455,10 @@
   },
   {
     "id": "Q6462492",
-    "label": "La Ferrería",
+    "label": {
+      "es": "La Ferrería",
+      "en": "La Ferrería"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1107,7 +1467,10 @@
   },
   {
     "id": "Q2549049",
-    "label": "Cerro de las Mesas",
+    "label": {
+      "es": "Cerro de las Mesas",
+      "en": "Cerro de las Mesas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1116,7 +1479,10 @@
   },
   {
     "id": "Q6171622",
-    "label": "Monte Negro, Tilantongo",
+    "label": {
+      "es": "Monte Negro, Tilantongo",
+      "en": "Monte Negro, Tilantongo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1125,7 +1491,10 @@
   },
   {
     "id": "Q8060891",
-    "label": "Yula",
+    "label": {
+      "es": "Yula",
+      "en": "Yula"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1134,7 +1503,10 @@
   },
   {
     "id": "Q2098146",
-    "label": "Río Azul",
+    "label": {
+      "es": "Río Azul",
+      "en": "Río Azul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1143,7 +1515,10 @@
   },
   {
     "id": "Q17085626",
-    "label": "Playa de los Muertos",
+    "label": {
+      "es": "Playa de los Muertos",
+      "en": "Playa de los Muertos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1152,7 +1527,10 @@
   },
   {
     "id": "Q4002533",
-    "label": "Ucanal",
+    "label": {
+      "es": "Ucanal",
+      "en": "Ucanal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1161,7 +1539,10 @@
   },
   {
     "id": "Q4002996",
-    "label": "Ujuxte",
+    "label": {
+      "es": "Ujuxte",
+      "en": "Ujuxte"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1170,7 +1551,10 @@
   },
   {
     "id": "Q223397",
-    "label": "Acanmul",
+    "label": {
+      "es": "Acanmul",
+      "en": "Acanmul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1179,7 +1563,10 @@
   },
   {
     "id": "Q5064950",
-    "label": "Cerro Palenque",
+    "label": {
+      "es": "Cerro Palenque",
+      "en": "Cerro Palenque"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1188,7 +1575,10 @@
   },
   {
     "id": "Q2112520",
-    "label": "La Quemada",
+    "label": {
+      "es": "La Quemada",
+      "en": "La Quemada"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1197,7 +1587,10 @@
   },
   {
     "id": "Q25181809",
-    "label": "Ruinas de Utalán",
+    "label": {
+      "es": "Ruinas de Utalán",
+      "en": "Ruinas de Utalán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1206,7 +1599,10 @@
   },
   {
     "id": "Q25181988",
-    "label": "Belejtzak",
+    "label": {
+      "es": "Belejtzak",
+      "en": "Belejtzak"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1215,7 +1611,10 @@
   },
   {
     "id": "Q17593951",
-    "label": "Tamchén",
+    "label": {
+      "es": "Tamchén",
+      "en": "Tamchen"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1224,7 +1623,10 @@
   },
   {
     "id": "Q25185678",
-    "label": "Sitio Arqueológico Los Bordos",
+    "label": {
+      "es": "Sitio Arqueológico Los Bordos",
+      "en": "Sitio Arqueológico Los Bordos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1233,7 +1635,10 @@
   },
   {
     "id": "Q2576218",
-    "label": "El Azuzul",
+    "label": {
+      "es": "El Azuzul",
+      "en": "El Azuzul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1242,7 +1647,10 @@
   },
   {
     "id": "Q4022792",
-    "label": "Yo'okop",
+    "label": {
+      "es": "Yo'okop",
+      "en": "Yo'okop"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1251,7 +1659,10 @@
   },
   {
     "id": "Q104855390",
-    "label": "Central de Mamuts",
+    "label": {
+      "es": "Central de Mamuts",
+      "en": "Mammoth central"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1261,7 +1672,10 @@
   },
   {
     "id": "Q2142587",
-    "label": "Tlapacoya",
+    "label": {
+      "es": "Tlapacoya",
+      "en": "Tlapacoya"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1270,7 +1684,10 @@
   },
   {
     "id": "Q47015374",
-    "label": "Ocotelulco",
+    "label": {
+      "es": "Ocotelulco",
+      "en": "Ocotelulco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1279,7 +1696,10 @@
   },
   {
     "id": "Q47015590",
-    "label": "Cerrito del Chiquihuite",
+    "label": {
+      "es": "Cerrito del Chiquihuite",
+      "en": "Cerrito del Chiquihuite"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1288,7 +1708,10 @@
   },
   {
     "id": "Q5144797",
-    "label": "Colha, Belize",
+    "label": {
+      "es": "Colha, Belize",
+      "en": "Colha, Belize"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1297,7 +1720,10 @@
   },
   {
     "id": "Q136547862",
-    "label": "Blackman Eddy",
+    "label": {
+      "es": "Blackman Eddy",
+      "en": "Blackman Eddy"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1307,7 +1733,10 @@
   },
   {
     "id": "Q25239324",
-    "label": "Pahñú",
+    "label": {
+      "es": "Pahñú",
+      "en": "Pahñu"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1316,7 +1745,10 @@
   },
   {
     "id": "Q2591884",
-    "label": "Cancuén",
+    "label": {
+      "es": "Cancuén",
+      "en": "Cancuén"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1325,7 +1757,10 @@
   },
   {
     "id": "Q7126316",
-    "label": "Palacio de Ocomo",
+    "label": {
+      "es": "Palacio de Ocomo",
+      "en": "Palacio de Ocomo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1334,7 +1769,10 @@
   },
   {
     "id": "Q2301600",
-    "label": "La Mojarra",
+    "label": {
+      "es": "La Mojarra",
+      "en": "La Mojarra"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1343,7 +1781,10 @@
   },
   {
     "id": "Q6171621",
-    "label": "zona arqueológica de Mixcoac",
+    "label": {
+      "es": "zona arqueológica de Mixcoac",
+      "en": "archaeological site of Mixcoac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1353,7 +1794,10 @@
   },
   {
     "id": "Q8028659",
-    "label": "Witzná",
+    "label": {
+      "es": "Witzná",
+      "en": "Witzna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1362,7 +1806,10 @@
   },
   {
     "id": "Q2598418",
-    "label": "Xkipché",
+    "label": {
+      "es": "Xkipché",
+      "en": "Xkipche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1372,7 +1819,10 @@
   },
   {
     "id": "Q3637536",
-    "label": "Bejucal",
+    "label": {
+      "es": "Bejucal",
+      "en": "Bejucal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1381,7 +1831,10 @@
   },
   {
     "id": "Q26596",
-    "label": "Dzibilchaltún",
+    "label": {
+      "es": "Dzibilchaltún",
+      "en": "Dzibilchaltun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1390,7 +1843,10 @@
   },
   {
     "id": "Q5925419",
-    "label": "Huandacareo",
+    "label": {
+      "es": "Huandacareo",
+      "en": "Huandacareo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1399,7 +1855,10 @@
   },
   {
     "id": "Q853265",
-    "label": "Paquimé",
+    "label": {
+      "es": "Paquimé",
+      "en": "Casas Grandes"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1408,7 +1867,10 @@
   },
   {
     "id": "Q5179927",
-    "label": "Cueva de Coxcatlán",
+    "label": {
+      "es": "Cueva de Coxcatlán",
+      "en": "Coxcatlan Cave"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1417,7 +1879,10 @@
   },
   {
     "id": "Q1142826",
-    "label": "Cuarenta Casas",
+    "label": {
+      "es": "Cuarenta Casas",
+      "en": "Cuarenta Casas"
+    },
     "start": 1300,
     "end": null,
     "instanceOf": [
@@ -1427,7 +1892,10 @@
   },
   {
     "id": "Q127250025",
-    "label": "Oxlahuntún",
+    "label": {
+      "es": "Oxlahuntún",
+      "en": "Oxlahuntun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1436,7 +1904,10 @@
   },
   {
     "id": "Q8049601",
-    "label": "Yarumela",
+    "label": {
+      "es": "Yarumela",
+      "en": "Yarumela"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1445,7 +1916,10 @@
   },
   {
     "id": "Q47133841",
-    "label": "Tizatlán",
+    "label": {
+      "es": "Tizatlán",
+      "en": "Tizatlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1454,7 +1928,10 @@
   },
   {
     "id": "Q131107370",
-    "label": "El Chicozapote",
+    "label": {
+      "es": "El Chicozapote",
+      "en": "El Chicozapote"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1463,7 +1940,10 @@
   },
   {
     "id": "Q5352361",
-    "label": "El Zapotal",
+    "label": {
+      "es": "El Zapotal",
+      "en": "El Zapotal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1472,7 +1952,10 @@
   },
   {
     "id": "Q7166897",
-    "label": "Zona Arqueológica de Peralta",
+    "label": {
+      "es": "Zona Arqueológica de Peralta",
+      "en": "Peralta"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1481,7 +1964,10 @@
   },
   {
     "id": "Q28155393",
-    "label": "La Mar",
+    "label": {
+      "es": "La Mar",
+      "en": "La Mar"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1490,7 +1976,10 @@
   },
   {
     "id": "Q529147",
-    "label": "Lubaantún",
+    "label": {
+      "es": "Lubaantún",
+      "en": "Lubaantun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1501,7 +1990,10 @@
   },
   {
     "id": "Q135922902",
-    "label": "Pok Ta Pok",
+    "label": {
+      "es": "Pok Ta Pok",
+      "en": "Pok Ta Pok"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1510,7 +2002,10 @@
   },
   {
     "id": "Q3267114",
-    "label": "Cueva de Oxtotitlán",
+    "label": {
+      "es": "Cueva de Oxtotitlán",
+      "en": "Oxtotitlán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1520,7 +2015,10 @@
   },
   {
     "id": "Q6492126",
-    "label": "Las Choapas",
+    "label": {
+      "es": "Las Choapas",
+      "en": "Las Choapas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1529,7 +2027,10 @@
   },
   {
     "id": "Q5731519",
-    "label": "Bolinas",
+    "label": {
+      "es": "Bolinas",
+      "en": "Bolinas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1538,7 +2039,10 @@
   },
   {
     "id": "Q2404076",
-    "label": "Teopanzolco",
+    "label": {
+      "es": "Teopanzolco",
+      "en": "Teopanzolco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1547,7 +2051,10 @@
   },
   {
     "id": "Q3275800",
-    "label": "Xlapak",
+    "label": {
+      "es": "Xlapak",
+      "en": "Xlapak"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1556,7 +2063,10 @@
   },
   {
     "id": "Q772613",
-    "label": "Zona Arqueológica de San Lorenzo",
+    "label": {
+      "es": "Zona Arqueológica de San Lorenzo",
+      "en": "San Lorenzo Tenochtitlán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1565,7 +2075,10 @@
   },
   {
     "id": "Q6464428",
-    "label": "La Pintada",
+    "label": {
+      "es": "La Pintada",
+      "en": "La Pintada"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1574,7 +2087,10 @@
   },
   {
     "id": "Q13518345",
-    "label": "Chactún (yacimiento arqueológico)",
+    "label": {
+      "es": "Chactún (yacimiento arqueológico)",
+      "en": "Chactún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1583,7 +2099,10 @@
   },
   {
     "id": "Q4849438",
-    "label": "Baking Pot",
+    "label": {
+      "es": "Baking Pot",
+      "en": "Baking Pot"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1593,7 +2112,10 @@
   },
   {
     "id": "Q97175237",
-    "label": "Tacuzcalco",
+    "label": {
+      "es": "Tacuzcalco",
+      "en": "Tacuzcalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1602,7 +2124,10 @@
   },
   {
     "id": "Q536787",
-    "label": "Xochitécatl",
+    "label": {
+      "es": "Xochitécatl",
+      "en": "Xochitecatl"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1611,7 +2136,10 @@
   },
   {
     "id": "Q383634",
-    "label": "Ixlú",
+    "label": {
+      "es": "Ixlú",
+      "en": "Ixlu"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1620,7 +2148,10 @@
   },
   {
     "id": "Q774512",
-    "label": "Edzná",
+    "label": {
+      "es": "Edzná",
+      "en": "Edzna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1629,7 +2160,10 @@
   },
   {
     "id": "Q60768766",
-    "label": "Moxviquil",
+    "label": {
+      "es": "Moxviquil",
+      "en": "Moxviquil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1638,7 +2172,10 @@
   },
   {
     "id": "Q6492074",
-    "label": "Las Bocas",
+    "label": {
+      "es": "Las Bocas",
+      "en": "Las Bocas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1647,7 +2184,10 @@
   },
   {
     "id": "Q539473",
-    "label": "Huápoca",
+    "label": {
+      "es": "Huápoca",
+      "en": "Huápoca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1656,7 +2196,10 @@
   },
   {
     "id": "Q134611530",
-    "label": "Los Abuelos",
+    "label": {
+      "es": "Los Abuelos",
+      "en": "Los Abuelos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1665,7 +2208,10 @@
   },
   {
     "id": "Q131298211",
-    "label": "Saknatún",
+    "label": {
+      "es": "Saknatún",
+      "en": "Saknatún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1674,7 +2220,10 @@
   },
   {
     "id": "Q540295",
-    "label": "Uxbenká",
+    "label": {
+      "es": "Uxbenká",
+      "en": "Uxbenka"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1684,7 +2233,10 @@
   },
   {
     "id": "Q7258551",
-    "label": "Puerto Cortés (Baja California Sur)",
+    "label": {
+      "es": "Puerto Cortés (Baja California Sur)",
+      "en": "Puerto Cortés"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1695,7 +2247,10 @@
   },
   {
     "id": "Q1323914",
-    "label": "El Baúl",
+    "label": {
+      "es": "El Baúl",
+      "en": "El Baúl"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1704,7 +2259,10 @@
   },
   {
     "id": "Q1323957",
-    "label": "El Chanal",
+    "label": {
+      "es": "El Chanal",
+      "en": "El Chanal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1713,7 +2271,10 @@
   },
   {
     "id": "Q7259503",
-    "label": "Pulltrouser Swamp",
+    "label": {
+      "es": "Pulltrouser Swamp",
+      "en": "Pulltrouser Swamp"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1723,7 +2284,10 @@
   },
   {
     "id": "Q3314717",
-    "label": "Minanha",
+    "label": {
+      "es": "Minanha",
+      "en": "Minanha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1732,7 +2296,10 @@
   },
   {
     "id": "Q1324311",
-    "label": "El Meco",
+    "label": {
+      "es": "El Meco",
+      "en": "El Meco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1742,7 +2309,10 @@
   },
   {
     "id": "Q1324484",
-    "label": "El Pilar (sitio arqueológico)",
+    "label": {
+      "es": "El Pilar (sitio arqueológico)",
+      "en": "El Pilar"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1754,7 +2324,10 @@
   },
   {
     "id": "Q127531821",
-    "label": "Nadzca'an",
+    "label": {
+      "es": "Nadzca'an",
+      "en": "Nadzca'an"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1763,7 +2336,10 @@
   },
   {
     "id": "Q119832660",
-    "label": "Ocomtún",
+    "label": {
+      "es": "Ocomtún",
+      "en": "Ocomtún"
+    },
     "start": 600,
     "end": 1000,
     "instanceOf": [
@@ -1772,7 +2348,10 @@
   },
   {
     "id": "Q652792",
-    "label": "Mixco Viejo",
+    "label": {
+      "es": "Mixco Viejo",
+      "en": "Mixco Viejo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1782,7 +2361,10 @@
   },
   {
     "id": "Q388238",
-    "label": "Nakum",
+    "label": {
+      "es": "Nakum",
+      "en": "Nakum"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1791,7 +2373,10 @@
   },
   {
     "id": "Q2439439",
-    "label": "Q2439439",
+    "label": {
+      "es": "Toluquilla",
+      "en": "Toluquilla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1800,7 +2385,10 @@
   },
   {
     "id": "Q6146456",
-    "label": "Ticomán",
+    "label": {
+      "es": "Ticomán",
+      "en": "Ticomán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1809,7 +2397,10 @@
   },
   {
     "id": "Q1650771",
-    "label": "Otumba",
+    "label": {
+      "es": "Otumba",
+      "en": "Otompan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1819,7 +2410,10 @@
   },
   {
     "id": "Q2664375",
-    "label": "Chunchucmil",
+    "label": {
+      "es": "Chunchucmil",
+      "en": "Chunchucmil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1828,7 +2422,10 @@
   },
   {
     "id": "Q1621986",
-    "label": "Hochob",
+    "label": {
+      "es": "Hochob",
+      "en": "Hochob"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1837,7 +2434,10 @@
   },
   {
     "id": "Q655127",
-    "label": "Chinkultic",
+    "label": {
+      "es": "Chinkultic",
+      "en": "Chinkultic"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1848,7 +2448,10 @@
   },
   {
     "id": "Q136337561",
-    "label": "Rancho Ina",
+    "label": {
+      "es": "Rancho Ina",
+      "en": "Rancho Ina"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1857,7 +2460,10 @@
   },
   {
     "id": "Q5243466",
-    "label": "Quelepa",
+    "label": {
+      "es": "Quelepa",
+      "en": "Quelepa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1866,7 +2472,10 @@
   },
   {
     "id": "Q662263",
-    "label": "Yaxchilán",
+    "label": {
+      "es": "Yaxchilán",
+      "en": "Yaxchilan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1875,7 +2484,10 @@
   },
   {
     "id": "Q135013610",
-    "label": "Sac Balam",
+    "label": {
+      "es": "Sac Balam",
+      "en": "Sac Balam"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1884,7 +2496,10 @@
   },
   {
     "id": "Q1534212",
-    "label": "Ceibal",
+    "label": {
+      "es": "Ceibal",
+      "en": "Seibal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1894,7 +2509,10 @@
   },
   {
     "id": "Q2725918",
-    "label": "Santa Cecilia Acatitlán",
+    "label": {
+      "es": "Santa Cecilia Acatitlán",
+      "en": "Santa Cecilia Acatitlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1903,7 +2521,10 @@
   },
   {
     "id": "Q18222539",
-    "label": "Chunhuhub",
+    "label": {
+      "es": "Chunhuhub",
+      "en": "Chunhuhub"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1912,7 +2533,10 @@
   },
   {
     "id": "Q181427",
-    "label": "Palenque",
+    "label": {
+      "es": "Palenque",
+      "en": "Palenque"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1921,7 +2545,10 @@
   },
   {
     "id": "Q3050159",
-    "label": "Q3050159",
+    "label": {
+      "es": "El Pantano",
+      "en": "El Pantano"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1930,7 +2557,10 @@
   },
   {
     "id": "Q27985",
-    "label": "Joya de Cerén",
+    "label": {
+      "es": "Joya de Cerén",
+      "en": "Joya de Cerén"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1939,7 +2569,10 @@
   },
   {
     "id": "Q97573155",
-    "label": "Peñol de Juchipila",
+    "label": {
+      "es": "Peñol de Juchipila",
+      "en": "Peñol de Juchipila"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1948,7 +2581,10 @@
   },
   {
     "id": "Q3388840",
-    "label": "Casa Blanca",
+    "label": {
+      "es": "Casa Blanca",
+      "en": "Casa Blanca, El Salvador"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1957,7 +2593,10 @@
   },
   {
     "id": "Q136430951",
-    "label": "Zona Arqueológica de Tres Cerritos",
+    "label": {
+      "es": "Zona Arqueológica de Tres Cerritos",
+      "en": "Zona Arqueológica de Tres Cerritos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1966,7 +2605,10 @@
   },
   {
     "id": "Q97861452",
-    "label": "Chan Chich Site",
+    "label": {
+      "es": "Chan Chich Site",
+      "en": "Chan Chich Site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1975,7 +2617,10 @@
   },
   {
     "id": "Q4384315",
-    "label": "Zona Arqueológica de Chiapa de Corzo",
+    "label": {
+      "es": "Zona Arqueológica de Chiapa de Corzo",
+      "en": "Chiapa de Corzo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1984,7 +2629,10 @@
   },
   {
     "id": "Q5504507",
-    "label": "Frightful Cave",
+    "label": {
+      "es": "Frightful Cave",
+      "en": "Frightful Cave"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1994,7 +2642,10 @@
   },
   {
     "id": "Q3218223",
-    "label": "Q3218223",
+    "label": {
+      "es": "Las Limas",
+      "en": "Las Limas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2003,7 +2654,10 @@
   },
   {
     "id": "Q6427175",
-    "label": "El Ixtépete",
+    "label": {
+      "es": "El Ixtépete",
+      "en": "El Ixtépete"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2012,7 +2666,10 @@
   },
   {
     "id": "Q136462758",
-    "label": "Zona Arqueológica Los Cerritos de San Cristóbal Tepatlaxco",
+    "label": {
+      "es": "Zona Arqueológica Los Cerritos de San Cristóbal Tepatlaxco",
+      "en": "Zona Arqueológica Los Cerritos de San Cristóbal Tepatlaxco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2021,7 +2678,10 @@
   },
   {
     "id": "Q97959842",
-    "label": "Buenavista del Cayo Site",
+    "label": {
+      "es": "Buenavista del Cayo Site",
+      "en": "Buenavista del Cayo Site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2031,7 +2691,10 @@
   },
   {
     "id": "Q2164403",
-    "label": "Cuenca del Petén",
+    "label": {
+      "es": "Cuenca del Petén",
+      "en": "Petén Basin"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2040,7 +2703,10 @@
   },
   {
     "id": "Q28792726",
-    "label": "Cuevas de Ocampo",
+    "label": {
+      "es": "Cuevas de Ocampo",
+      "en": "Ocampo caves‎"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2049,7 +2715,10 @@
   },
   {
     "id": "Q4450991",
-    "label": "Tamuín (zona arqueológica)",
+    "label": {
+      "es": "Tamuín (zona arqueológica)",
+      "en": "Tamuín"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2058,7 +2727,10 @@
   },
   {
     "id": "Q135269978",
-    "label": "Zona Arqueológica Cerro de la Estrella",
+    "label": {
+      "es": "Zona Arqueológica Cerro de la Estrella",
+      "en": "Zona Arqueológica Cerro de la Estrella"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2068,7 +2740,10 @@
   },
   {
     "id": "Q3721023",
-    "label": "El Tintal",
+    "label": {
+      "es": "El Tintal",
+      "en": "El Tintal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2077,7 +2752,10 @@
   },
   {
     "id": "Q6461255",
-    "label": "La Blanca (sitio arqueológico)",
+    "label": {
+      "es": "La Blanca (sitio arqueológico)",
+      "en": "La Blanca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2086,7 +2764,10 @@
   },
   {
     "id": "Q136543186",
-    "label": "Barton Ramie",
+    "label": {
+      "es": "Barton Ramie",
+      "en": "Barton Ramie"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2096,7 +2777,10 @@
   },
   {
     "id": "Q6463273",
-    "label": "La Joyanca",
+    "label": {
+      "es": "La Joyanca",
+      "en": "La Joyanca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2105,7 +2789,10 @@
   },
   {
     "id": "Q318422",
-    "label": "Quiriguá",
+    "label": {
+      "es": "Quiriguá",
+      "en": "Quiriguá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2114,7 +2801,10 @@
   },
   {
     "id": "Q6410360",
-    "label": "Kinal",
+    "label": {
+      "es": "Kinal",
+      "en": "Kinal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2123,7 +2813,10 @@
   },
   {
     "id": "Q6465336",
-    "label": "La Sufricaya",
+    "label": {
+      "es": "La Sufricaya",
+      "en": "La Sufricaya"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2132,7 +2825,10 @@
   },
   {
     "id": "Q6465304",
-    "label": "La Soledad de Maciel",
+    "label": {
+      "es": "La Soledad de Maciel",
+      "en": "La Soledad de Maciel"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2141,7 +2837,10 @@
   },
   {
     "id": "Q136557159",
-    "label": "Las Ruinas de Arenal",
+    "label": {
+      "es": "Las Ruinas de Arenal",
+      "en": "Las Ruinas de Arenal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2151,7 +2850,10 @@
   },
   {
     "id": "Q567966",
-    "label": "Mayapán",
+    "label": {
+      "es": "Mayapán",
+      "en": "Mayapan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2160,7 +2862,10 @@
   },
   {
     "id": "Q2185890",
-    "label": "Templo del Gran Jaguar",
+    "label": {
+      "es": "Templo del Gran Jaguar",
+      "en": "Tikal Temple I"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2171,7 +2876,10 @@
   },
   {
     "id": "Q1103348",
-    "label": "Zaachila",
+    "label": {
+      "es": "Zaachila",
+      "en": "Zaachila"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2180,7 +2888,10 @@
   },
   {
     "id": "Q105771580",
-    "label": "Cerro Portezuelo",
+    "label": {
+      "es": "Cerro Portezuelo",
+      "en": "Cerro Portezuelo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2189,7 +2900,10 @@
   },
   {
     "id": "Q5556243",
-    "label": "Gheo Shih",
+    "label": {
+      "es": "Gheo Shih",
+      "en": "Gheo-shih"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2198,7 +2912,10 @@
   },
   {
     "id": "Q26275164",
-    "label": "Curucuitz",
+    "label": {
+      "es": "Curucuitz",
+      "en": "Curucuitz"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2207,7 +2924,10 @@
   },
   {
     "id": "Q3925731",
-    "label": "Punta Sur",
+    "label": {
+      "es": "Punta Sur",
+      "en": "Punta Sur"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2216,7 +2936,10 @@
   },
   {
     "id": "Q1081581",
-    "label": "Kaminaljuyú",
+    "label": {
+      "es": "Kaminaljuyú",
+      "en": "Kaminaljuyu"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2225,7 +2948,10 @@
   },
   {
     "id": "Q93255509",
-    "label": "El Sabinito",
+    "label": {
+      "es": "El Sabinito",
+      "en": "El Sabinito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2234,7 +2960,10 @@
   },
   {
     "id": "Q1104450",
-    "label": "Coatetelco",
+    "label": {
+      "es": "Coatetelco",
+      "en": "Coatetelco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2243,7 +2972,10 @@
   },
   {
     "id": "Q3786782",
-    "label": "Hormiguero",
+    "label": {
+      "es": "Hormiguero",
+      "en": "Hormiguero"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2252,7 +2984,10 @@
   },
   {
     "id": "Q26300739",
-    "label": "Ixcol",
+    "label": {
+      "es": "Ixcol",
+      "en": "Ixcol"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2261,7 +2996,10 @@
   },
   {
     "id": "Q26301589",
-    "label": "Ixec",
+    "label": {
+      "es": "Ixec",
+      "en": "Ixec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2270,7 +3008,10 @@
   },
   {
     "id": "Q15063939",
-    "label": "Q'umarkaj",
+    "label": {
+      "es": "Q'umarkaj",
+      "en": "Qʼumarkaj"
+    },
     "start": 1400,
     "end": 1524,
     "instanceOf": [
@@ -2279,7 +3020,10 @@
   },
   {
     "id": "Q3675217",
-    "label": "Chitinamit",
+    "label": {
+      "es": "Chitinamit",
+      "en": "Chitinamit"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2288,7 +3032,10 @@
   },
   {
     "id": "Q3675331",
-    "label": "Chocolá",
+    "label": {
+      "es": "Chocolá",
+      "en": "Chocolá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2297,7 +3044,10 @@
   },
   {
     "id": "Q5099292",
-    "label": "Chimalhuacán",
+    "label": {
+      "es": "Chimalhuacán",
+      "en": "Chimalhuacán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2306,7 +3056,10 @@
   },
   {
     "id": "Q1083004",
-    "label": "Nim Li Punit",
+    "label": {
+      "es": "Nim Li Punit",
+      "en": "Nim Li Punit"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2317,7 +3070,10 @@
   },
   {
     "id": "Q98152448",
-    "label": "Zona Arqueológica Etzatlán",
+    "label": {
+      "es": "Zona Arqueológica Etzatlán",
+      "en": "Etzatlán archaeological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2326,7 +3082,10 @@
   },
   {
     "id": "Q14204914",
-    "label": "Bolonchén de Rejón",
+    "label": {
+      "es": "Bolonchén de Rejón",
+      "en": "Bolonchén de Rejón"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2335,7 +3094,10 @@
   },
   {
     "id": "Q14205522",
-    "label": "Buenavista del Cayo",
+    "label": {
+      "es": "Buenavista del Cayo",
+      "en": "Buenavista del Cayo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2344,7 +3106,10 @@
   },
   {
     "id": "Q14206359",
-    "label": "Chan Chich",
+    "label": {
+      "es": "Chan Chich",
+      "en": "Chan Chich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2353,7 +3118,10 @@
   },
   {
     "id": "Q14206399",
-    "label": "Chau Hiix",
+    "label": {
+      "es": "Chau Hiix",
+      "en": "Chau Hiix"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2362,7 +3130,10 @@
   },
   {
     "id": "Q568672",
-    "label": "Tollan-Xicocotitlan",
+    "label": {
+      "es": "Tollan-Xicocotitlan",
+      "en": "Tulasas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2371,7 +3142,10 @@
   },
   {
     "id": "Q14213023",
-    "label": "Kinichná",
+    "label": {
+      "es": "Kinichná",
+      "en": "Kinichna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2381,7 +3155,10 @@
   },
   {
     "id": "Q325468",
-    "label": "Kabáh",
+    "label": {
+      "es": "Kabáh",
+      "en": "Kabah"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2391,7 +3168,10 @@
   },
   {
     "id": "Q774021",
-    "label": "Templo Mayor",
+    "label": {
+      "es": "Templo Mayor",
+      "en": "Templo Mayor"
+    },
     "start": 1325,
     "end": null,
     "instanceOf": [
@@ -2403,7 +3183,10 @@
   },
   {
     "id": "Q14222389",
-    "label": "Uxbentun",
+    "label": {
+      "es": "Uxbentun",
+      "en": "Uxbentun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2412,7 +3195,10 @@
   },
   {
     "id": "Q14223496",
-    "label": "Xnaheb",
+    "label": {
+      "es": "Xnaheb",
+      "en": "Xnaheb"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2421,7 +3207,10 @@
   },
   {
     "id": "Q1735970",
-    "label": "Mul Chic",
+    "label": {
+      "es": "Mul Chic",
+      "en": "Mul Chic"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2430,7 +3219,10 @@
   },
   {
     "id": "Q11680795",
-    "label": "Colhuacan",
+    "label": {
+      "es": "Colhuacan",
+      "en": "Culhuacán (altepetl)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2439,7 +3231,10 @@
   },
   {
     "id": "Q21867057",
-    "label": "La Milpa",
+    "label": {
+      "es": "La Milpa",
+      "en": "La Milpa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2448,7 +3243,10 @@
   },
   {
     "id": "Q14237615",
-    "label": "Tzintzuntzan (sitio arquelógico)",
+    "label": {
+      "es": "Tzintzuntzan (sitio arquelógico)",
+      "en": "Tzintzuntzan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2457,7 +3255,10 @@
   },
   {
     "id": "Q23579827",
-    "label": "Cuyamel Caves",
+    "label": {
+      "es": "Cuyamel Caves",
+      "en": "Cuyamel Caves"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2466,7 +3267,10 @@
   },
   {
     "id": "Q3720992",
-    "label": "El Puente",
+    "label": {
+      "es": "El Puente",
+      "en": "El Puente"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2475,7 +3279,10 @@
   },
   {
     "id": "Q136706155",
-    "label": "Tehuacán el Viejo",
+    "label": {
+      "es": "Tehuacán el Viejo",
+      "en": "Tehuacán el Viejo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2484,7 +3291,10 @@
   },
   {
     "id": "Q1366027",
-    "label": "Mitla",
+    "label": {
+      "es": "Mitla",
+      "en": "Mitla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2493,7 +3303,10 @@
   },
   {
     "id": "Q16242410",
-    "label": "Jolja'",
+    "label": {
+      "es": "Jolja'",
+      "en": "Jolja'"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2502,7 +3315,10 @@
   },
   {
     "id": "Q18150293",
-    "label": "El Porvenir",
+    "label": {
+      "es": "El Porvenir",
+      "en": "El Porvenir"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2511,7 +3327,10 @@
   },
   {
     "id": "Q1368626",
-    "label": "Tollan",
+    "label": {
+      "es": "Tollan",
+      "en": "Tollan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2520,7 +3339,10 @@
   },
   {
     "id": "Q804617",
-    "label": "Balamkú",
+    "label": {
+      "es": "Balamkú",
+      "en": "Balamku"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2530,7 +3352,10 @@
   },
   {
     "id": "Q132327592",
-    "label": "Tenam Rosario",
+    "label": {
+      "es": "Tenam Rosario",
+      "en": "Tenam Rosario"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2539,7 +3364,10 @@
   },
   {
     "id": "Q252151",
-    "label": "Xultún",
+    "label": {
+      "es": "Xultún",
+      "en": "Xultun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2548,7 +3376,10 @@
   },
   {
     "id": "Q1426042",
-    "label": "La Corona",
+    "label": {
+      "es": "La Corona",
+      "en": "La Corona"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2557,7 +3388,10 @@
   },
   {
     "id": "Q446176",
-    "label": "Altún Ha",
+    "label": {
+      "es": "Altún Ha",
+      "en": "Altun Ha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2568,7 +3402,10 @@
   },
   {
     "id": "Q21196477",
-    "label": "Lower Dover",
+    "label": {
+      "es": "Lower Dover",
+      "en": "Lower Dover"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2577,7 +3414,10 @@
   },
   {
     "id": "Q128803532",
-    "label": "Paxil",
+    "label": {
+      "es": "Paxil",
+      "en": "Paxil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2586,7 +3426,10 @@
   },
   {
     "id": "Q1383296",
-    "label": "Tortuguero",
+    "label": {
+      "es": "Tortuguero",
+      "en": "Tortuguero"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2596,7 +3439,10 @@
   },
   {
     "id": "Q136788522",
-    "label": "Tzemé",
+    "label": {
+      "es": "Tzemé",
+      "en": "Tzemé"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2605,7 +3451,10 @@
   },
   {
     "id": "Q5124169",
-    "label": "Ciudad Vieja",
+    "label": {
+      "es": "Ciudad Vieja",
+      "en": "Ciudad Vieja"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2614,7 +3463,10 @@
   },
   {
     "id": "Q29240",
-    "label": "Pirámide de la Luna",
+    "label": {
+      "es": "Pirámide de la Luna",
+      "en": "Pyramid of the Moon"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2625,7 +3477,10 @@
   },
   {
     "id": "Q909286",
-    "label": "Dos Pilas",
+    "label": {
+      "es": "Dos Pilas",
+      "en": "Dos Pilas"
+    },
     "start": 629,
     "end": 761,
     "instanceOf": [
@@ -2635,7 +3490,10 @@
   },
   {
     "id": "Q12904528",
-    "label": "Q12904528",
+    "label": {
+      "es": "Q12904528",
+      "en": "Q12904528"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2645,7 +3503,10 @@
   },
   {
     "id": "Q12911513",
-    "label": "Q12911513",
+    "label": {
+      "es": "Q12911513",
+      "en": "Q12911513"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2655,7 +3516,10 @@
   },
   {
     "id": "Q21867199",
-    "label": "Q21867199",
+    "label": {
+      "es": "New Boston",
+      "en": "New Boston"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2664,7 +3528,10 @@
   },
   {
     "id": "Q21867383",
-    "label": "Q21867383",
+    "label": {
+      "es": "San Antonio",
+      "en": "San Antonio"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2673,7 +3540,10 @@
   },
   {
     "id": "Q21867384",
-    "label": "Q21867384",
+    "label": {
+      "es": "San Antonio",
+      "en": "San Antonio"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2682,7 +3552,10 @@
   },
   {
     "id": "Q21870484",
-    "label": "Q21870484",
+    "label": {
+      "es": "Cayo",
+      "en": "Cayo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2691,7 +3564,10 @@
   },
   {
     "id": "Q21870617",
-    "label": "Q21870617",
+    "label": {
+      "es": "Esperanza",
+      "en": "Esperanza"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2700,7 +3576,10 @@
   },
   {
     "id": "Q1769512",
-    "label": "Balberta",
+    "label": {
+      "es": "Balberta",
+      "en": "Balberta"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2709,7 +3588,10 @@
   },
   {
     "id": "Q1770492",
-    "label": "Naachtún",
+    "label": {
+      "es": "Naachtún",
+      "en": "Naachtun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2718,7 +3600,10 @@
   },
   {
     "id": "Q1770582",
-    "label": "La Muerta",
+    "label": {
+      "es": "La Muerta",
+      "en": "La Muerta"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2727,7 +3612,10 @@
   },
   {
     "id": "Q1771263",
-    "label": "Yucuita",
+    "label": {
+      "es": "Yucuita",
+      "en": "Yucuita"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2737,7 +3625,10 @@
   },
   {
     "id": "Q1771321",
-    "label": "Lambityeco",
+    "label": {
+      "es": "Lambityeco",
+      "en": "Lambityeco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2746,7 +3637,10 @@
   },
   {
     "id": "Q30610",
-    "label": "Aké",
+    "label": {
+      "es": "Aké",
+      "en": "Ake"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2755,7 +3649,10 @@
   },
   {
     "id": "Q1394781",
-    "label": "Plan de Ayutla",
+    "label": {
+      "es": "Plan de Ayutla",
+      "en": "Plan de Ayutla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2764,7 +3661,10 @@
   },
   {
     "id": "Q1773722",
-    "label": "Motul de San José",
+    "label": {
+      "es": "Motul de San José",
+      "en": "Motul de San José"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2774,7 +3674,10 @@
   },
   {
     "id": "Q6796762",
-    "label": "Maya ruins of Belize",
+    "label": {
+      "es": "Maya ruins of Belize",
+      "en": "Maya ruins of Belize"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2783,7 +3686,10 @@
   },
   {
     "id": "Q10378054",
-    "label": "Tancama",
+    "label": {
+      "es": "Tancama",
+      "en": "Tancama"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2792,7 +3698,10 @@
   },
   {
     "id": "Q96059496",
-    "label": "Aguada Fénix",
+    "label": {
+      "es": "Aguada Fénix",
+      "en": "Aguada Fénix"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2801,7 +3710,10 @@
   },
   {
     "id": "Q4929007",
-    "label": "Río Azul (América Central)",
+    "label": {
+      "es": "Río Azul (América Central)",
+      "en": "Blue Creek, archeological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2810,7 +3722,10 @@
   },
   {
     "id": "Q14205918",
-    "label": "Q14205918",
+    "label": {
+      "es": "Caleta Chacalal",
+      "en": "Caleta Chacalal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2819,7 +3734,10 @@
   },
   {
     "id": "Q21867026",
-    "label": "Jacinto Creek",
+    "label": {
+      "es": "Jacinto Creek",
+      "en": "Jacinto Creek"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2828,7 +3746,10 @@
   },
   {
     "id": "Q21870321",
-    "label": "Actuncan",
+    "label": {
+      "es": "Actuncan",
+      "en": "Actuncan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2838,7 +3759,10 @@
   },
   {
     "id": "Q21870691",
-    "label": "Guinea Grass",
+    "label": {
+      "es": "Guinea Grass",
+      "en": "Guinea Grass"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2847,7 +3771,10 @@
   },
   {
     "id": "Q1504007",
-    "label": "Plazuelas",
+    "label": {
+      "es": "Plazuelas",
+      "en": "Plazuelas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2856,7 +3783,10 @@
   },
   {
     "id": "Q4936130",
-    "label": "Boca de Potrerillos",
+    "label": {
+      "es": "Boca de Potrerillos",
+      "en": "Boca de Potrerillos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2865,7 +3795,10 @@
   },
   {
     "id": "Q130730158",
-    "label": "Valeriana",
+    "label": {
+      "es": "Valeriana",
+      "en": "Valeriana"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2875,7 +3808,10 @@
   },
   {
     "id": "Q839010",
-    "label": "Q839010",
+    "label": {
+      "es": "Tancah",
+      "en": "Tancah"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2884,7 +3820,10 @@
   },
   {
     "id": "Q137659739",
-    "label": "Oxpemul",
+    "label": {
+      "es": "Oxpemul",
+      "en": "Oxpemul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2893,7 +3832,10 @@
   },
   {
     "id": "Q27345266",
-    "label": "Monte Tláloc",
+    "label": {
+      "es": "Monte Tláloc",
+      "en": "Tláloc"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2903,7 +3845,10 @@
   },
   {
     "id": "Q1509537",
-    "label": "Takalik Abaj",
+    "label": {
+      "es": "Takalik Abaj",
+      "en": "Takalik Abaj"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2913,7 +3858,10 @@
   },
   {
     "id": "Q6683012",
-    "label": "Los Naranjos",
+    "label": {
+      "es": "Los Naranjos",
+      "en": "Los Naranjos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2922,7 +3870,10 @@
   },
   {
     "id": "Q7838719",
-    "label": "Tres Islas (sitio arqueológico)",
+    "label": {
+      "es": "Tres Islas (sitio arqueológico)",
+      "en": "Tres Islas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2931,7 +3882,10 @@
   },
   {
     "id": "Q1417475",
-    "label": "Gran Pirámide de Cholula",
+    "label": {
+      "es": "Gran Pirámide de Cholula",
+      "en": "Great Pyramid of Cholula"
+    },
     "start": -299,
     "end": null,
     "instanceOf": [
@@ -2941,7 +3895,10 @@
   },
   {
     "id": "Q213232",
-    "label": "Uxmal",
+    "label": {
+      "es": "Uxmal",
+      "en": "Uxmal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2950,7 +3907,10 @@
   },
   {
     "id": "Q130215766",
-    "label": "Dzehkabtún",
+    "label": {
+      "es": "Dzehkabtún",
+      "en": "Dzehkabtun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2959,7 +3919,10 @@
   },
   {
     "id": "Q133620366",
-    "label": "Ijik Xajlel",
+    "label": {
+      "es": "Ijik Xajlel",
+      "en": "Ijik Xajlel"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2968,7 +3931,10 @@
   },
   {
     "id": "Q1143307",
-    "label": "Cuicuilco",
+    "label": {
+      "es": "Cuicuilco",
+      "en": "Cuicuilco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2977,7 +3943,10 @@
   },
   {
     "id": "Q795599",
-    "label": "San Bartolo",
+    "label": {
+      "es": "San Bartolo",
+      "en": "San Bartolo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2986,7 +3955,10 @@
   },
   {
     "id": "Q7857270",
-    "label": "Tuzapán, Veracruz",
+    "label": {
+      "es": "Tuzapán, Veracruz",
+      "en": "Tuzapán, Veracruz"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -2995,7 +3967,10 @@
   },
   {
     "id": "Q56291132",
-    "label": "Nixtun Ch'ich'",
+    "label": {
+      "es": "Nixtun Ch'ich'",
+      "en": "Nixtun Ch'ich'"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3004,7 +3979,10 @@
   },
   {
     "id": "Q913166",
-    "label": "La Venta",
+    "label": {
+      "es": "La Venta",
+      "en": "La Venta"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3013,7 +3991,10 @@
   },
   {
     "id": "Q3034708",
-    "label": "Pirámide del Adivino",
+    "label": {
+      "es": "Pirámide del Adivino",
+      "en": "Pyramid of the Magician"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3023,7 +4004,10 @@
   },
   {
     "id": "Q1522451",
-    "label": "Labná",
+    "label": {
+      "es": "Labná",
+      "en": "Labna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3032,7 +4016,10 @@
   },
   {
     "id": "Q725883",
-    "label": "Tulum",
+    "label": {
+      "es": "Tulum",
+      "en": "Maya Ruins of Tulum"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3042,7 +4029,10 @@
   },
   {
     "id": "Q6904218",
-    "label": "Montana (sitio arqueológico)",
+    "label": {
+      "es": "Montana (sitio arqueológico)",
+      "en": "Montana"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3051,7 +4041,10 @@
   },
   {
     "id": "Q130300949",
-    "label": "Limones (sitio arqueológico)",
+    "label": {
+      "es": "Limones (sitio arqueológico)",
+      "en": "Limones (Maya site)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3060,7 +4053,10 @@
   },
   {
     "id": "Q27882576",
-    "label": "Q27882576",
+    "label": {
+      "es": "Ichpaatun",
+      "en": "Ichpaatun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3069,7 +4065,10 @@
   },
   {
     "id": "Q283573",
-    "label": "isla de Jaina",
+    "label": {
+      "es": "isla de Jaina",
+      "en": "Jaina Island"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3079,7 +4078,10 @@
   },
   {
     "id": "Q21002633",
-    "label": "Casa de las águilas",
+    "label": {
+      "es": "Casa de las águilas",
+      "en": "Casa de las águilas"
+    },
     "start": 1430,
     "end": null,
     "instanceOf": [
@@ -3089,7 +4091,10 @@
   },
   {
     "id": "Q3786354",
-    "label": "Holmul",
+    "label": {
+      "es": "Holmul",
+      "en": "Holmul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3098,7 +4103,10 @@
   },
   {
     "id": "Q1526776",
-    "label": "Xel-Há",
+    "label": {
+      "es": "Xel-Há",
+      "en": "Xelha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3107,7 +4115,10 @@
   },
   {
     "id": "Q172613",
-    "label": "Teotihuacan",
+    "label": {
+      "es": "Teotihuacan",
+      "en": "Teotihuacan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3117,7 +4128,10 @@
   },
   {
     "id": "Q130332172",
-    "label": "Pol Box",
+    "label": {
+      "es": "Pol Box",
+      "en": "Pol Box"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3126,7 +4140,10 @@
   },
   {
     "id": "Q5823505",
-    "label": "El Tepozán",
+    "label": {
+      "es": "El Tepozán",
+      "en": "El Tepozán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3136,7 +4153,10 @@
   },
   {
     "id": "Q5351055",
-    "label": "El Conde",
+    "label": {
+      "es": "El Conde",
+      "en": "El Conde"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3145,7 +4165,10 @@
   },
   {
     "id": "Q214827",
-    "label": "Copán",
+    "label": {
+      "es": "Copán",
+      "en": "Copán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3154,7 +4177,10 @@
   },
   {
     "id": "Q2454816",
-    "label": "Teopantecuanitlán",
+    "label": {
+      "es": "Teopantecuanitlán",
+      "en": "Teopantecuanitlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3163,7 +4189,10 @@
   },
   {
     "id": "Q5402637",
-    "label": "Las Labradas",
+    "label": {
+      "es": "Las Labradas",
+      "en": "Las Labradas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3173,7 +4202,10 @@
   },
   {
     "id": "Q126487876",
-    "label": "Xupá",
+    "label": {
+      "es": "Xupá",
+      "en": "Xupá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3182,7 +4214,10 @@
   },
   {
     "id": "Q3804579",
-    "label": "Itzán",
+    "label": {
+      "es": "Itzán",
+      "en": "Itzan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3191,7 +4226,10 @@
   },
   {
     "id": "Q6059696",
-    "label": "Panhalé",
+    "label": {
+      "es": "Panhalé",
+      "en": "Panhale"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3200,7 +4238,10 @@
   },
   {
     "id": "Q1053364",
-    "label": "Cempoala",
+    "label": {
+      "es": "Cempoala",
+      "en": "Cempoala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3209,7 +4250,10 @@
   },
   {
     "id": "Q130393987",
-    "label": "X'baatún",
+    "label": {
+      "es": "X'baatún",
+      "en": "X'baatún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3218,7 +4262,10 @@
   },
   {
     "id": "Q1269435",
-    "label": "Dzibilnocac",
+    "label": {
+      "es": "Dzibilnocac",
+      "en": "Dzibilnocac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3227,7 +4274,10 @@
   },
   {
     "id": "Q4999657",
-    "label": "Burnet Cave",
+    "label": {
+      "es": "Burnet Cave",
+      "en": "Burnet Cave"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3237,7 +4287,10 @@
   },
   {
     "id": "Q3720966",
-    "label": "El Palmillo",
+    "label": {
+      "es": "El Palmillo",
+      "en": "El Palmillo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3246,7 +4299,10 @@
   },
   {
     "id": "Q15229025",
-    "label": "Ixtlán del Rio",
+    "label": {
+      "es": "Ixtlán del Rio",
+      "en": "Ixtlán del Rio"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3255,7 +4311,10 @@
   },
   {
     "id": "Q3820630",
-    "label": "La Amelia (sitio arqueológico)",
+    "label": {
+      "es": "La Amelia (sitio arqueológico)",
+      "en": "La Amelia"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3264,7 +4323,10 @@
   },
   {
     "id": "Q647989",
-    "label": "Tenayuca",
+    "label": {
+      "es": "Tenayuca",
+      "en": "Tenayuca"
+    },
     "start": 1224,
     "end": null,
     "instanceOf": [
@@ -3273,7 +4335,10 @@
   },
   {
     "id": "Q28756911",
-    "label": "Santa Isabel",
+    "label": {
+      "es": "Santa Isabel",
+      "en": "Santa Isabel"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3282,7 +4347,10 @@
   },
   {
     "id": "Q1964016",
-    "label": "Nakbé",
+    "label": {
+      "es": "Nakbé",
+      "en": "Nakbe"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3291,7 +4359,10 @@
   },
   {
     "id": "Q1274821",
-    "label": "Q1274821",
+    "label": {
+      "es": "Nocuchich",
+      "en": "Nocuchich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3300,7 +4371,10 @@
   },
   {
     "id": "Q22138168",
-    "label": "Xutixtiox",
+    "label": {
+      "es": "Xutixtiox",
+      "en": "Chutixtiox"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3309,7 +4383,10 @@
   },
   {
     "id": "Q15228114",
-    "label": "Ihuatzio (sitio arqueológico)",
+    "label": {
+      "es": "Ihuatzio (sitio arqueológico)",
+      "en": "Ihuatzio"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3318,7 +4395,10 @@
   },
   {
     "id": "Q15229017",
-    "label": "Ixcateopan",
+    "label": {
+      "es": "Ixcateopan",
+      "en": "Ixcateopan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3327,7 +4407,10 @@
   },
   {
     "id": "Q1540906",
-    "label": "Yaxhá",
+    "label": {
+      "es": "Yaxhá",
+      "en": "Yaxha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3336,7 +4419,10 @@
   },
   {
     "id": "Q130525783",
-    "label": "El Palma",
+    "label": {
+      "es": "El Palma",
+      "en": "El Palma"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3345,7 +4431,10 @@
   },
   {
     "id": "Q133881361",
-    "label": "Laxtunich",
+    "label": {
+      "es": "Laxtunich",
+      "en": "Laxtunich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3354,7 +4443,10 @@
   },
   {
     "id": "Q6101199",
-    "label": "Ixtontón",
+    "label": {
+      "es": "Ixtontón",
+      "en": "Ixtonton"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3363,7 +4455,10 @@
   },
   {
     "id": "Q123092050",
-    "label": "San Miguelito",
+    "label": {
+      "es": "San Miguelito",
+      "en": "San Miguelito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3372,7 +4467,10 @@
   },
   {
     "id": "Q1156198",
-    "label": "Balankanché",
+    "label": {
+      "es": "Balankanché",
+      "en": "Balankanche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3383,7 +4481,10 @@
   },
   {
     "id": "Q15262486",
-    "label": "North Acropolis, Tikal",
+    "label": {
+      "es": "North Acropolis, Tikal",
+      "en": "North Acropolis, Tikal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3392,7 +4493,10 @@
   },
   {
     "id": "Q133857666",
-    "label": "Los Alacranes",
+    "label": {
+      "es": "Los Alacranes",
+      "en": "Los Alacranes"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3401,7 +4505,10 @@
   },
   {
     "id": "Q5048051",
-    "label": "Casas Nuevas de Moctezuma",
+    "label": {
+      "es": "Casas Nuevas de Moctezuma",
+      "en": "Casas Nuevas de Moctezuma"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3410,7 +4517,10 @@
   },
   {
     "id": "Q3947025",
-    "label": "San Esteban",
+    "label": {
+      "es": "San Esteban",
+      "en": "San Estevan"
+    },
     "start": -299,
     "end": null,
     "instanceOf": [
@@ -3419,7 +4529,10 @@
   },
   {
     "id": "Q21870692",
-    "label": "Happy Home",
+    "label": {
+      "es": "Happy Home",
+      "en": "Happy Home"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3428,7 +4541,10 @@
   },
   {
     "id": "Q1157643",
-    "label": "Dainzú",
+    "label": {
+      "es": "Dainzú",
+      "en": "Dainzú"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3437,7 +4553,10 @@
   },
   {
     "id": "Q15283962",
-    "label": "Pomona, Tabasco",
+    "label": {
+      "es": "Pomona, Tabasco",
+      "en": "Pomona, Tabasco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3446,7 +4565,10 @@
   },
   {
     "id": "Q1056179",
-    "label": "Cerros",
+    "label": {
+      "es": "Cerros",
+      "en": "Cerros"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3457,7 +4579,10 @@
   },
   {
     "id": "Q3889045",
-    "label": "Pajaral",
+    "label": {
+      "es": "Pajaral",
+      "en": "Pajaral"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3466,7 +4591,10 @@
   },
   {
     "id": "Q899503",
-    "label": "Cuello (sitio arqueológico)",
+    "label": {
+      "es": "Cuello (sitio arqueológico)",
+      "en": "Cuello"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3475,7 +4603,10 @@
   },
   {
     "id": "Q1548550",
-    "label": "Muyil",
+    "label": {
+      "es": "Muyil",
+      "en": "Muyil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3484,7 +4615,10 @@
   },
   {
     "id": "Q6142105",
-    "label": "Tepexi el Viejo",
+    "label": {
+      "es": "Tepexi el Viejo",
+      "en": "Tepexi el Viejo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3493,7 +4627,10 @@
   },
   {
     "id": "Q130646498",
-    "label": "Noh Kah",
+    "label": {
+      "es": "Noh Kah",
+      "en": "Noh Kah"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3502,7 +4639,10 @@
   },
   {
     "id": "Q5069323",
-    "label": "Chamá",
+    "label": {
+      "es": "Chamá",
+      "en": "Chamá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3511,7 +4651,10 @@
   },
   {
     "id": "Q3132625",
-    "label": "Nebaj",
+    "label": {
+      "es": "Nebaj",
+      "en": "Nebaj"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3520,7 +4663,10 @@
   },
   {
     "id": "Q3120596",
-    "label": "Guilá Naquitz",
+    "label": {
+      "es": "Guilá Naquitz",
+      "en": "Guilá Naquitz Cave"
+    },
     "start": -10750,
     "end": null,
     "instanceOf": [
@@ -3530,7 +4676,10 @@
   },
   {
     "id": "Q3905930",
-    "label": "Pixoy",
+    "label": {
+      "es": "Pixoy",
+      "en": "Pixoy"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3539,7 +4688,10 @@
   },
   {
     "id": "Q5072695",
-    "label": "Chantuto Archaeological Site",
+    "label": {
+      "es": "Chantuto Archaeological Site",
+      "en": "Chantuto Archaeological Site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3548,7 +4700,10 @@
   },
   {
     "id": "Q6137408",
-    "label": "T'Hó",
+    "label": {
+      "es": "T'Hó",
+      "en": "Ti'ho"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3558,7 +4713,10 @@
   },
   {
     "id": "Q509023",
-    "label": "Cueva de La Candelaria",
+    "label": {
+      "es": "Cueva de La Candelaria",
+      "en": "Candelaria Cave"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3568,7 +4726,10 @@
   },
   {
     "id": "Q6138574",
-    "label": "Tamtoc",
+    "label": {
+      "es": "Tamtoc",
+      "en": "Tamtoc"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3577,7 +4738,10 @@
   },
   {
     "id": "Q126813323",
-    "label": "Yacata del Rey Caltzontzin",
+    "label": {
+      "es": "Yacata del Rey Caltzontzin",
+      "en": "Yacata del Rey Caltzontzin"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3586,7 +4750,10 @@
   },
   {
     "id": "Q1435909",
-    "label": "Xcaret",
+    "label": {
+      "es": "Xcaret",
+      "en": "Xcaret"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3595,7 +4762,10 @@
   },
   {
     "id": "Q3925745",
-    "label": "Punta de Chimino",
+    "label": {
+      "es": "Punta de Chimino",
+      "en": "Punta de Chimino"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3604,7 +4774,10 @@
   },
   {
     "id": "Q134078104",
-    "label": "Itzimté",
+    "label": {
+      "es": "Itzimté",
+      "en": "Itzimté"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3613,7 +4786,10 @@
   },
   {
     "id": "Q1929180",
-    "label": "Tlatilco",
+    "label": {
+      "es": "Tlatilco",
+      "en": "Tlatilco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3622,7 +4798,10 @@
   },
   {
     "id": "Q1058412",
-    "label": "Chacmultún",
+    "label": {
+      "es": "Chacmultún",
+      "en": "Chacmultun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3631,7 +4810,10 @@
   },
   {
     "id": "Q6155373",
-    "label": "Ulúa-Yojoa (sitio arqueológico)",
+    "label": {
+      "es": "Ulúa-Yojoa (sitio arqueológico)",
+      "en": "Ulúa-Yojoa (sitio arqueológico)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3640,7 +4822,10 @@
   },
   {
     "id": "Q126893974",
-    "label": "Bolonkin",
+    "label": {
+      "es": "Bolonkin",
+      "en": "Bolonkin"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3650,7 +4835,10 @@
   },
   {
     "id": "Q1556262",
-    "label": "Hacienda Cocoyoc",
+    "label": {
+      "es": "Hacienda Cocoyoc",
+      "en": "Hacienda Cocoyoc"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3659,7 +4847,10 @@
   },
   {
     "id": "Q1059465",
-    "label": "Chalcatzingo",
+    "label": {
+      "es": "Chalcatzingo",
+      "en": "Chalcatzingo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3668,7 +4859,10 @@
   },
   {
     "id": "Q2535980",
-    "label": "San José Mogote",
+    "label": {
+      "es": "San José Mogote",
+      "en": "San José Mogote"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3677,7 +4871,10 @@
   },
   {
     "id": "Q6463877",
-    "label": "La Milpa",
+    "label": {
+      "es": "La Milpa",
+      "en": "La Milpa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3687,7 +4884,10 @@
   },
   {
     "id": "Q3944708",
-    "label": "Sacul",
+    "label": {
+      "es": "Sacul",
+      "en": "Sacul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3697,7 +4897,10 @@
   },
   {
     "id": "Q15661566",
-    "label": "Cuevas prehistóricas de Yagul y Mitla",
+    "label": {
+      "es": "Cuevas prehistóricas de Yagul y Mitla",
+      "en": "Prehistoric Caves of Yagul and Mitla in the Central Valley of Oaxaca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3707,7 +4910,10 @@
   },
   {
     "id": "Q548096",
-    "label": "Laguna de los Cerros",
+    "label": {
+      "es": "Laguna de los Cerros",
+      "en": "Laguna de los Cerros"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3716,7 +4922,10 @@
   },
   {
     "id": "Q136113128",
-    "label": "Ichmul de Morley",
+    "label": {
+      "es": "Ichmul de Morley",
+      "en": "Ichmul de Morley"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3725,7 +4934,10 @@
   },
   {
     "id": "Q1329183",
-    "label": "Oxkintok",
+    "label": {
+      "es": "Oxkintok",
+      "en": "Oxkintok"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3734,7 +4946,10 @@
   },
   {
     "id": "Q384562",
-    "label": "Quiahuiztlán",
+    "label": {
+      "es": "Quiahuiztlán",
+      "en": "Quiahuiztlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3744,7 +4959,10 @@
   },
   {
     "id": "Q15241124",
-    "label": "La Joya",
+    "label": {
+      "es": "La Joya",
+      "en": "La Joya"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3753,7 +4971,10 @@
   },
   {
     "id": "Q131441938",
-    "label": "Yamil Lu'um",
+    "label": {
+      "es": "Yamil Lu'um",
+      "en": "Yamil Lu'um"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3762,7 +4983,10 @@
   },
   {
     "id": "Q723433",
-    "label": "Bilbao",
+    "label": {
+      "es": "Bilbao",
+      "en": "Bilbao"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3771,7 +4995,10 @@
   },
   {
     "id": "Q3360026",
-    "label": "Pacbitun",
+    "label": {
+      "es": "Pacbitun",
+      "en": "Pacbitun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3780,7 +5007,10 @@
   },
   {
     "id": "Q2894409",
-    "label": "Arroyo de Piedra",
+    "label": {
+      "es": "Arroyo de Piedra",
+      "en": "Arroyo de Piedra"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3789,7 +5019,10 @@
   },
   {
     "id": "Q131455565",
-    "label": "Costa Oriental de Quintana Roo",
+    "label": {
+      "es": "Costa Oriental de Quintana Roo",
+      "en": "East Coast of Quintana Roo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3798,7 +5031,10 @@
   },
   {
     "id": "Q2793476",
-    "label": "Acozac",
+    "label": {
+      "es": "Acozac",
+      "en": "Acozac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3807,7 +5043,10 @@
   },
   {
     "id": "Q3361799",
-    "label": "Peñate",
+    "label": {
+      "es": "Peñate",
+      "en": "Peñate"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3816,7 +5055,10 @@
   },
   {
     "id": "Q60967482",
-    "label": "Salinas la Blanca/ Salina Tilapa",
+    "label": {
+      "es": "Salinas la Blanca/ Salina Tilapa",
+      "en": "Salinas la Blanca/ Salina Tilapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3825,7 +5067,10 @@
   },
   {
     "id": "Q3370078",
-    "label": "Cuahilama",
+    "label": {
+      "es": "Cuahilama",
+      "en": "Cuahilama"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3834,7 +5079,10 @@
   },
   {
     "id": "Q928886",
-    "label": "Chacchobén",
+    "label": {
+      "es": "Chacchobén",
+      "en": "Chacchoben"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3843,7 +5091,10 @@
   },
   {
     "id": "Q7689757",
-    "label": "Tayasal",
+    "label": {
+      "es": "Tayasal",
+      "en": "Tayasal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3852,7 +5103,10 @@
   },
   {
     "id": "Q5351002",
-    "label": "El Chal (sitio arqueológico)",
+    "label": {
+      "es": "El Chal (sitio arqueológico)",
+      "en": "El Chal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3861,7 +5115,10 @@
   },
   {
     "id": "Q5352244",
-    "label": "Cerro de El Teúl",
+    "label": {
+      "es": "Cerro de El Teúl",
+      "en": "El Teúl"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3870,7 +5127,10 @@
   },
   {
     "id": "Q1630717",
-    "label": "Río Bec",
+    "label": {
+      "es": "Río Bec",
+      "en": "Río Bec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3879,7 +5139,10 @@
   },
   {
     "id": "Q22976513",
-    "label": "Cerro Quiac",
+    "label": {
+      "es": "Cerro Quiac",
+      "en": "Cerro Quiac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3889,7 +5152,10 @@
   },
   {
     "id": "Q1632895",
-    "label": "Huatusco",
+    "label": {
+      "es": "Huatusco",
+      "en": "Huatusco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3898,7 +5164,10 @@
   },
   {
     "id": "Q1072052",
-    "label": "Chicanná",
+    "label": {
+      "es": "Chicanná",
+      "en": "Chicanná"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3908,7 +5177,10 @@
   },
   {
     "id": "Q4245661",
-    "label": "Cuyuxquihui",
+    "label": {
+      "es": "Cuyuxquihui",
+      "en": "Cuyuxquihui"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3917,7 +5189,10 @@
   },
   {
     "id": "Q25180060",
-    "label": "Graciela",
+    "label": {
+      "es": "Graciela",
+      "en": "Graciela"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3926,7 +5201,10 @@
   },
   {
     "id": "Q398094",
-    "label": "Aguateca",
+    "label": {
+      "es": "Aguateca",
+      "en": "Aguateca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3935,7 +5213,10 @@
   },
   {
     "id": "Q3392976",
-    "label": "Santa Elena Poco Uinic",
+    "label": {
+      "es": "Santa Elena Poco Uinic",
+      "en": "Santa Elena Poco Uinic"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3944,7 +5225,10 @@
   },
   {
     "id": "Q6322438",
-    "label": "K'axob",
+    "label": {
+      "es": "K'axob",
+      "en": "K'axob"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3953,7 +5237,10 @@
   },
   {
     "id": "Q6322467",
-    "label": "K'o",
+    "label": {
+      "es": "K'o",
+      "en": "K'o"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3963,7 +5250,10 @@
   },
   {
     "id": "Q3411285",
-    "label": "Pirámide de los Nichos",
+    "label": {
+      "es": "Pirámide de los Nichos",
+      "en": "Pyramid of the Niches"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3972,7 +5262,10 @@
   },
   {
     "id": "Q1646028",
-    "label": "Tamarindito",
+    "label": {
+      "es": "Tamarindito",
+      "en": "Tamarindito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3981,7 +5274,10 @@
   },
   {
     "id": "Q1646630",
-    "label": "Xunantunich",
+    "label": {
+      "es": "Xunantunich",
+      "en": "Xunantunich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -3992,7 +5288,10 @@
   },
   {
     "id": "Q3117782",
-    "label": "Tilantongo",
+    "label": {
+      "es": "Tilantongo",
+      "en": "Tilantongo"
+    },
     "start": null,
     "end": 1098,
     "instanceOf": [
@@ -4001,7 +5300,10 @@
   },
   {
     "id": "Q7380613",
-    "label": "zona arqueológica de Cholula",
+    "label": {
+      "es": "zona arqueológica de Cholula",
+      "en": "Cholula"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4010,7 +5312,10 @@
   },
   {
     "id": "Q25178211",
-    "label": "Pueblo Viejo",
+    "label": {
+      "es": "Pueblo Viejo",
+      "en": "Pueblo Viejo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4019,7 +5324,10 @@
   },
   {
     "id": "Q552005",
-    "label": "Pinturas rupestres de la Sierra de San Francisco",
+    "label": {
+      "es": "Pinturas rupestres de la Sierra de San Francisco",
+      "en": "Rock Paintings of Sierra de San Francisco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4029,7 +5337,10 @@
   },
   {
     "id": "Q3429206",
-    "label": "Copilco",
+    "label": {
+      "es": "Copilco",
+      "en": "Copilco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4038,7 +5349,10 @@
   },
   {
     "id": "Q4273900",
-    "label": "Xaman Ha'",
+    "label": {
+      "es": "Xaman Ha'",
+      "en": "Xaman Ha'"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4047,7 +5361,10 @@
   },
   {
     "id": "Q139979",
-    "label": "Zaculeu",
+    "label": {
+      "es": "Zaculeu",
+      "en": "Zaculeu"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4056,7 +5373,10 @@
   },
   {
     "id": "Q20644694",
-    "label": "Cerro de la Estrella Archaeological Site",
+    "label": {
+      "es": "Cerro de la Estrella Archaeological Site",
+      "en": "Cerro de la Estrella Archaeological Site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4065,7 +5385,10 @@
   },
   {
     "id": "Q25173856",
-    "label": "Q25173856",
+    "label": {
+      "es": "Sitio Arqueológico Zacatal",
+      "en": "Sitio Arqueológico Zacatal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4074,7 +5397,10 @@
   },
   {
     "id": "Q25175545",
-    "label": "Q25175545",
+    "label": {
+      "es": "Sitio Arqueológico Quen Santo",
+      "en": "Sitio Arqueológico Quen Santo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4083,7 +5409,10 @@
   },
   {
     "id": "Q25177482",
-    "label": "Q25177482",
+    "label": {
+      "es": "Sitio Arqueológico La Reina",
+      "en": "Sitio Arqueológico La Reina"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4092,7 +5421,10 @@
   },
   {
     "id": "Q25177893",
-    "label": "Q25177893",
+    "label": {
+      "es": "Sitio Arqueológico Naachtún",
+      "en": "Sitio Arqueológico Naachtún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4101,7 +5433,10 @@
   },
   {
     "id": "Q25178204",
-    "label": "Q25178204",
+    "label": {
+      "es": "Sitio Arqueológico Poptún",
+      "en": "Sitio Arqueológico Poptún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4110,7 +5445,10 @@
   },
   {
     "id": "Q25179903",
-    "label": "Q25179903",
+    "label": {
+      "es": "Sitio Arqueológico El Porvenir",
+      "en": "Sitio Arqueológico El Porvenir"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4119,7 +5457,10 @@
   },
   {
     "id": "Q25180195",
-    "label": "Q25180195",
+    "label": {
+      "es": "Sitio Arqueológico Ixcún",
+      "en": "Sitio Arqueológico Ixcún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4128,7 +5469,10 @@
   },
   {
     "id": "Q25180366",
-    "label": "Q25180366",
+    "label": {
+      "es": "Sitio Arqueológico Ocultún",
+      "en": "Sitio Arqueológico Ocultún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4137,7 +5481,10 @@
   },
   {
     "id": "Q25181624",
-    "label": "Q25181624",
+    "label": {
+      "es": "Sitio Arqueológico La Nueva",
+      "en": "Sitio Arqueológico La Nueva"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4146,7 +5493,10 @@
   },
   {
     "id": "Q25181642",
-    "label": "Q25181642",
+    "label": {
+      "es": "Sitio Arqueológico Montaña Verde",
+      "en": "Sitio Arqueológico Montaña Verde"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4155,7 +5505,10 @@
   },
   {
     "id": "Q25181648",
-    "label": "Q25181648",
+    "label": {
+      "es": "Sitio Arqueológico Los Bordos",
+      "en": "Sitio Arqueológico Los Bordos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4164,7 +5517,10 @@
   },
   {
     "id": "Q25181664",
-    "label": "Q25181664",
+    "label": {
+      "es": "Sitio Arqueológico Casas Viejas",
+      "en": "Sitio Arqueológico Casas Viejas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4173,7 +5529,10 @@
   },
   {
     "id": "Q25181723",
-    "label": "Q25181723",
+    "label": {
+      "es": "Sitio Arqueológico Los Cerritos",
+      "en": "Sitio Arqueológico Los Cerritos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4182,7 +5541,10 @@
   },
   {
     "id": "Q25181726",
-    "label": "Q25181726",
+    "label": {
+      "es": "Sitio Arqueológico Chiquirines",
+      "en": "Sitio Arqueológico Chiquirines"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4191,7 +5553,10 @@
   },
   {
     "id": "Q25181727",
-    "label": "Q25181727",
+    "label": {
+      "es": "Sitio Arqueológico Coatunco",
+      "en": "Sitio Arqueológico Coatunco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4200,7 +5565,10 @@
   },
   {
     "id": "Q25181755",
-    "label": "Q25181755",
+    "label": {
+      "es": "Sitio Arqueológico Pusilá",
+      "en": "Sitio Arqueológico Pusilá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4209,7 +5577,10 @@
   },
   {
     "id": "Q25181759",
-    "label": "Q25181759",
+    "label": {
+      "es": "Sitio Arqueológico Najtunich",
+      "en": "Sitio Arqueológico Najtunich"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4218,7 +5589,10 @@
   },
   {
     "id": "Q25181756",
-    "label": "Q25181756",
+    "label": {
+      "es": "Sitio Arqueológico San Luis",
+      "en": "Sitio Arqueológico San Luis"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4227,7 +5601,10 @@
   },
   {
     "id": "Q25181760",
-    "label": "Q25181760",
+    "label": {
+      "es": "Sitio Arqueológico Tanjoc",
+      "en": "Sitio Arqueológico Tanjoc"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4236,7 +5613,10 @@
   },
   {
     "id": "Q25181910",
-    "label": "Q25181910",
+    "label": {
+      "es": "Sitio Arqueológico Altar de Los Sacrificios",
+      "en": "Sitio Arqueológico Altar de Los Sacrificios"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4245,7 +5625,10 @@
   },
   {
     "id": "Q6343057",
-    "label": "Ka'Kabish",
+    "label": {
+      "es": "Ka'Kabish",
+      "en": "Ka'Kabish"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4255,7 +5638,10 @@
   },
   {
     "id": "Q25185634",
-    "label": "Q25185634",
+    "label": {
+      "es": "Sitio Arqueológico El Mirador",
+      "en": "Sitio Arqueológico El Mirador"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4264,7 +5650,10 @@
   },
   {
     "id": "Q25185647",
-    "label": "Q25185647",
+    "label": {
+      "es": "Sitio Arqueológico Las Palmas",
+      "en": "Sitio Arqueológico Las Palmas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4273,7 +5662,10 @@
   },
   {
     "id": "Q25185650",
-    "label": "Q25185650",
+    "label": {
+      "es": "Sitio Arqueológico Laguna Yolnajab",
+      "en": "Sitio Arqueológico Laguna Yolnajab"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4282,7 +5674,10 @@
   },
   {
     "id": "Q25185651",
-    "label": "Q25185651",
+    "label": {
+      "es": "Sitio Arqueológico Copalar",
+      "en": "Sitio Arqueológico Copalar"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4291,7 +5686,10 @@
   },
   {
     "id": "Q25185648",
-    "label": "Q25185648",
+    "label": {
+      "es": "Sitio Arqueológico Maclajche",
+      "en": "Sitio Arqueológico Maclajche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4300,7 +5698,10 @@
   },
   {
     "id": "Q25185649",
-    "label": "Q25185649",
+    "label": {
+      "es": "Sitio Arqueológico Cajil II",
+      "en": "Sitio Arqueológico Cajil II"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4309,7 +5710,10 @@
   },
   {
     "id": "Q25185652",
-    "label": "Q25185652",
+    "label": {
+      "es": "Sitio Arqueológico El Roblar",
+      "en": "Sitio Arqueológico El Roblar"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4318,7 +5722,10 @@
   },
   {
     "id": "Q25185740",
-    "label": "Q25185740",
+    "label": {
+      "es": "Sitio Arqueológico Camojaíto",
+      "en": "Sitio Arqueológico Camojaíto"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4327,7 +5734,10 @@
   },
   {
     "id": "Q25185937",
-    "label": "Q25185937",
+    "label": {
+      "es": "Sitio Arqueológico Jalapa",
+      "en": "Sitio Arqueológico Jalapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4336,7 +5746,10 @@
   },
   {
     "id": "Q25185942",
-    "label": "Q25185942",
+    "label": {
+      "es": "Sitio Arqueológico Horno de Cal",
+      "en": "Sitio Arqueológico Horno de Cal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4345,7 +5758,10 @@
   },
   {
     "id": "Q25186231",
-    "label": "Q25186231",
+    "label": {
+      "es": "Sitio Arqueológico Tres Lagunas",
+      "en": "Sitio Arqueológico Tres Lagunas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4354,7 +5770,10 @@
   },
   {
     "id": "Q25186349",
-    "label": "Q25186349",
+    "label": {
+      "es": "Sitio Arqueológico La Paciencia",
+      "en": "Sitio Arqueológico La Paciencia"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4363,7 +5782,10 @@
   },
   {
     "id": "Q25186352",
-    "label": "Q25186352",
+    "label": {
+      "es": "Sitio Arqueológico Dos Piedras",
+      "en": "Sitio Arqueológico Dos Piedras"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4372,7 +5794,10 @@
   },
   {
     "id": "Q25186360",
-    "label": "Q25186360",
+    "label": {
+      "es": "Sitio Arqueológico El Duende",
+      "en": "Sitio Arqueológico El Duende"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4381,7 +5806,10 @@
   },
   {
     "id": "Q25186413",
-    "label": "Q25186413",
+    "label": {
+      "es": "Sitio Arqueológico Camelá",
+      "en": "Sitio Arqueológico Camelá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4390,7 +5818,10 @@
   },
   {
     "id": "Q25186423",
-    "label": "Q25186423",
+    "label": {
+      "es": "Sitio Arqueológico Chahumpec I",
+      "en": "Sitio Arqueológico Chahumpec I"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4399,7 +5830,10 @@
   },
   {
     "id": "Q25186660",
-    "label": "Q25186660",
+    "label": {
+      "es": "Sitio Arqueológico Chahumpec II",
+      "en": "Sitio Arqueológico Chahumpec II"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4408,7 +5842,10 @@
   },
   {
     "id": "Q136294462",
-    "label": "Ex-convento de San Francisco Totimehuacán, Puebla",
+    "label": {
+      "es": "Ex-convento de San Francisco Totimehuacán, Puebla",
+      "en": "Ex-convento de San Francisco Totimehuacán, Puebla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4418,7 +5855,10 @@
   },
   {
     "id": "Q25187055",
-    "label": "Q25187055",
+    "label": {
+      "es": "Sitio Arqueológico Pojom I",
+      "en": "Sitio Arqueológico Pojom I"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4427,7 +5867,10 @@
   },
   {
     "id": "Q25187053",
-    "label": "Q25187053",
+    "label": {
+      "es": "Sitio Arqueológico Ixquisis",
+      "en": "Sitio Arqueológico Ixquisis"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4436,7 +5879,10 @@
   },
   {
     "id": "Q25187062",
-    "label": "Q25187062",
+    "label": {
+      "es": "Sitio Arqueológico Pojom II",
+      "en": "Sitio Arqueológico Pojom II"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4445,7 +5891,10 @@
   },
   {
     "id": "Q25187067",
-    "label": "Q25187067",
+    "label": {
+      "es": "Sitio Arqueológico Ixcán",
+      "en": "Sitio Arqueológico Ixcán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4454,7 +5903,10 @@
   },
   {
     "id": "Q25187073",
-    "label": "Q25187073",
+    "label": {
+      "es": "Sitio Arqueológico Cifuentes",
+      "en": "Sitio Arqueológico Cifuentes"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4463,7 +5915,10 @@
   },
   {
     "id": "Q25187078",
-    "label": "Q25187078",
+    "label": {
+      "es": "Sitio Arqueológico Mónaco",
+      "en": "Sitio Arqueológico Mónaco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4472,7 +5927,10 @@
   },
   {
     "id": "Q25187294",
-    "label": "Q25187294",
+    "label": {
+      "es": "Sitio Arqueológico Pajaral",
+      "en": "Sitio Arqueológico Pajaral"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4481,7 +5939,10 @@
   },
   {
     "id": "Q25187313",
-    "label": "Q25187313",
+    "label": {
+      "es": "Sitio Arqueológico Mactún",
+      "en": "Sitio Arqueológico Mactún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4490,7 +5951,10 @@
   },
   {
     "id": "Q25187325",
-    "label": "Q25187325",
+    "label": {
+      "es": "Sitio Arqueológico El Tumbo",
+      "en": "Sitio Arqueológico El Tumbo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4499,7 +5963,10 @@
   },
   {
     "id": "Q25187405",
-    "label": "Q25187405",
+    "label": {
+      "es": "Sitío Arqueológico Las Virginias",
+      "en": "Sitío Arqueológico Las Virginias"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4508,7 +5975,10 @@
   },
   {
     "id": "Q25187410",
-    "label": "Q25187410",
+    "label": {
+      "es": "Sitio Arqueológico Cerro de Garcia",
+      "en": "Sitio Arqueológico Cerro de Garcia"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4517,7 +5987,10 @@
   },
   {
     "id": "Q25187414",
-    "label": "Q25187414",
+    "label": {
+      "es": "Sitio Arqueológico San Antonio Limones",
+      "en": "Sitio Arqueológico San Antonio Limones"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4526,7 +5999,10 @@
   },
   {
     "id": "Q25187422",
-    "label": "Q25187422",
+    "label": {
+      "es": "Sitio Arqueológico Sacul",
+      "en": "Sitio Arqueológico Sacul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4535,7 +6011,10 @@
   },
   {
     "id": "Q25192986",
-    "label": "Q25192986",
+    "label": {
+      "es": "Sitio Arqueológico Plancha de Piedra",
+      "en": "Sitio Arqueológico Plancha de Piedra"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4544,7 +6023,10 @@
   },
   {
     "id": "Q136303802",
-    "label": "Convent of Tecali de Herrera",
+    "label": {
+      "es": "Convent of Tecali de Herrera",
+      "en": "Convent of Tecali de Herrera"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4553,7 +6035,10 @@
   },
   {
     "id": "Q3467062",
-    "label": "Laguna Cuzcachapa",
+    "label": {
+      "es": "Laguna Cuzcachapa",
+      "en": "Laguna Cuzcachapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4563,7 +6048,10 @@
   },
   {
     "id": "Q7414517",
-    "label": "Hacienda San José Chactún",
+    "label": {
+      "es": "Hacienda San José Chactún",
+      "en": "San José Chactún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4573,7 +6061,10 @@
   },
   {
     "id": "Q7414966",
-    "label": "Zona arqueológica de San Miguel Ixtapan",
+    "label": {
+      "es": "Zona arqueológica de San Miguel Ixtapan",
+      "en": "San Miguel Ixtapan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4582,7 +6073,10 @@
   },
   {
     "id": "Q127946761",
-    "label": "Yaxnohcah",
+    "label": {
+      "es": "Yaxnohcah",
+      "en": "Yaxnohcah"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4591,7 +6085,10 @@
   },
   {
     "id": "Q2717819",
-    "label": "Machaquilá",
+    "label": {
+      "es": "Machaquilá",
+      "en": "Machaquila"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4601,7 +6098,10 @@
   },
   {
     "id": "Q7419844",
-    "label": "Santa Rita Corozal",
+    "label": {
+      "es": "Santa Rita Corozal",
+      "en": "Santa Rita Corozal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4611,7 +6111,10 @@
   },
   {
     "id": "Q585928",
-    "label": "Ixtutz",
+    "label": {
+      "es": "Ixtutz",
+      "en": "Ixtutz"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4620,7 +6123,10 @@
   },
   {
     "id": "Q337011",
-    "label": "Cotzumalhuapa",
+    "label": {
+      "es": "Cotzumalhuapa",
+      "en": "Cotzumalhuapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4629,7 +6135,10 @@
   },
   {
     "id": "Q126694605",
-    "label": "El Cayo",
+    "label": {
+      "es": "El Cayo",
+      "en": "El Cayo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4638,7 +6147,10 @@
   },
   {
     "id": "Q337677",
-    "label": "Acanceh (zona arqueológica)",
+    "label": {
+      "es": "Acanceh (zona arqueológica)",
+      "en": "Acanceh"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4647,7 +6159,10 @@
   },
   {
     "id": "Q3820666",
-    "label": "La Blanca",
+    "label": {
+      "es": "La Blanca, San Marcos (sitio arqueológico)",
+      "en": "La Blanca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4656,7 +6171,10 @@
   },
   {
     "id": "Q113197",
-    "label": "Kulubá",
+    "label": {
+      "es": "Kulubá",
+      "en": "culuba"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4665,7 +6183,10 @@
   },
   {
     "id": "Q8773233",
-    "label": "El Ocote",
+    "label": {
+      "es": "El Ocote",
+      "en": "El Ocote"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4675,7 +6196,10 @@
   },
   {
     "id": "Q29238",
-    "label": "Pirámide del Sol",
+    "label": {
+      "es": "Pirámide del Sol",
+      "en": "Pyramid of the Sun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4686,7 +6210,10 @@
   },
   {
     "id": "Q7632907",
-    "label": "Huijazoo",
+    "label": {
+      "es": "Huijazoo",
+      "en": "Suchilquitongo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4695,7 +6222,10 @@
   },
   {
     "id": "Q1405566",
-    "label": "Remojadas",
+    "label": {
+      "es": "Remojadas",
+      "en": "Remojadas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4704,7 +6234,10 @@
   },
   {
     "id": "Q5821156",
-    "label": "El Calón",
+    "label": {
+      "es": "El Calón",
+      "en": "El Calón"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4713,7 +6246,10 @@
   },
   {
     "id": "Q8345935",
-    "label": "Chutnamit",
+    "label": {
+      "es": "Chutnamit",
+      "en": "Chutnamit"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4722,7 +6258,10 @@
   },
   {
     "id": "Q2662467",
-    "label": "El Naranjo",
+    "label": {
+      "es": "El Naranjo",
+      "en": "Naranjo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4731,7 +6270,10 @@
   },
   {
     "id": "Q592359",
-    "label": "Cuetlajuchitlán",
+    "label": {
+      "es": "Cuetlajuchitlán",
+      "en": "Cuetlajuchitlán"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4740,7 +6282,10 @@
   },
   {
     "id": "Q388615",
-    "label": "Cantona",
+    "label": {
+      "es": "Cantona",
+      "en": "Cantona"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4749,7 +6294,10 @@
   },
   {
     "id": "Q181172",
-    "label": "Tikal",
+    "label": {
+      "es": "Tikal",
+      "en": "Tikal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4758,7 +6306,10 @@
   },
   {
     "id": "Q272771",
-    "label": "Calakmul",
+    "label": {
+      "es": "Calakmul",
+      "en": "Calakmul"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4767,7 +6318,10 @@
   },
   {
     "id": "Q1410761",
-    "label": "Ixkún",
+    "label": {
+      "es": "Ixkún",
+      "en": "Ixkun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4776,7 +6330,10 @@
   },
   {
     "id": "Q344570",
-    "label": "Actun Tunichil Muknal",
+    "label": {
+      "es": "Actun Tunichil Muknal",
+      "en": "Actun Tunichil Muknal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4788,7 +6345,10 @@
   },
   {
     "id": "Q8352614",
-    "label": "Cultura de Las Palmas",
+    "label": {
+      "es": "Cultura de Las Palmas",
+      "en": "Las Palmas Complex"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4797,7 +6357,10 @@
   },
   {
     "id": "Q1800215",
-    "label": "El Lagartero",
+    "label": {
+      "es": "El Lagartero",
+      "en": "El Lagartero"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4806,7 +6369,10 @@
   },
   {
     "id": "Q16242801",
-    "label": "Nito",
+    "label": {
+      "es": "Nito",
+      "en": "Nito"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4815,7 +6381,10 @@
   },
   {
     "id": "Q12906418",
-    "label": "Ezna",
+    "label": {
+      "es": "Ezna",
+      "en": "Ezna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4824,7 +6393,10 @@
   },
   {
     "id": "Q2121220",
-    "label": "reino quiché de Q'umarkaj",
+    "label": {
+      "es": "reino quiché de Q'umarkaj",
+      "en": "Quiché' Kingdom of Q'umarkaj"
+    },
     "start": null,
     "end": 1524,
     "instanceOf": [
@@ -4834,7 +6406,10 @@
   },
   {
     "id": "Q12907186",
-    "label": "zona arqueológica de Comalcalco",
+    "label": {
+      "es": "zona arqueológica de Comalcalco",
+      "en": "Comalcalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4843,7 +6418,10 @@
   },
   {
     "id": "Q2877329",
-    "label": "Holtún",
+    "label": {
+      "es": "Holtún",
+      "en": "Holtun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4853,7 +6431,10 @@
   },
   {
     "id": "Q12912169",
-    "label": "Xpujil",
+    "label": {
+      "es": "Xpujil",
+      "en": "Xpuhil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4862,7 +6443,10 @@
   },
   {
     "id": "Q48784688",
-    "label": "Cinacantan",
+    "label": {
+      "es": "Cinacantan",
+      "en": "Cinacantan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4871,7 +6455,10 @@
   },
   {
     "id": "Q3721037",
-    "label": "El Zotz",
+    "label": {
+      "es": "El Zotz",
+      "en": "El Zotz"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4880,7 +6467,10 @@
   },
   {
     "id": "Q5350993",
-    "label": "El Cerrito (zona arqueológica)",
+    "label": {
+      "es": "El Cerrito (zona arqueológica)",
+      "en": "El Cerrito"
+    },
     "start": -299,
     "end": null,
     "instanceOf": [
@@ -4889,7 +6479,10 @@
   },
   {
     "id": "Q1419214",
-    "label": "Sayil",
+    "label": {
+      "es": "Sayil",
+      "en": "Sayil"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4899,7 +6492,10 @@
   },
   {
     "id": "Q968463",
-    "label": "Cahal Pech",
+    "label": {
+      "es": "Cahal Pech",
+      "en": "Cahal Pech"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4910,7 +6506,10 @@
   },
   {
     "id": "Q109907496",
-    "label": "Ojo de Agua geoarchaeological and paleontological site",
+    "label": {
+      "es": "Ojo de Agua geoarchaeological and paleontological site",
+      "en": "Ojo de Agua geoarchaeological and paleontological site"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4919,7 +6518,10 @@
   },
   {
     "id": "Q968562",
-    "label": "Lamanai",
+    "label": {
+      "es": "Lamanai",
+      "en": "Lamanai"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4930,7 +6532,10 @@
   },
   {
     "id": "Q48816193",
-    "label": "Casa Denegrida de Moctezuma",
+    "label": {
+      "es": "Casa Denegrida de Moctezuma",
+      "en": "Casa Denegrida de Moctezuma"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4939,7 +6544,10 @@
   },
   {
     "id": "Q2884045",
-    "label": "Cerrito de Los Melones",
+    "label": {
+      "es": "Cerrito de Los Melones",
+      "en": "Cerrito de Los Melones"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4948,7 +6556,10 @@
   },
   {
     "id": "Q65134648",
-    "label": "Wakná",
+    "label": {
+      "es": "Wakná",
+      "en": "Wakná"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4957,7 +6568,10 @@
   },
   {
     "id": "Q6785927",
-    "label": "Matacapan",
+    "label": {
+      "es": "Matacapan",
+      "en": "Matacapan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4966,7 +6580,10 @@
   },
   {
     "id": "Q18913534",
-    "label": "Yohualichan",
+    "label": {
+      "es": "Yohualichan",
+      "en": "Yohualichan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4975,7 +6592,10 @@
   },
   {
     "id": "Q1424918",
-    "label": "Zazacatla",
+    "label": {
+      "es": "Zazacatla",
+      "en": "Zazacatla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4984,7 +6604,10 @@
   },
   {
     "id": "Q1234439",
-    "label": "Moral Reforma",
+    "label": {
+      "es": "Moral Reforma",
+      "en": "Moral Reforma"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -4993,7 +6616,10 @@
   },
   {
     "id": "Q2888659",
-    "label": "Zapote Bobal",
+    "label": {
+      "es": "Zapote Bobal",
+      "en": "Zapote Bobal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5002,7 +6628,10 @@
   },
   {
     "id": "Q14549493",
-    "label": "Chakalal",
+    "label": {
+      "es": "Chakalal",
+      "en": "Chakalal"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5011,7 +6640,10 @@
   },
   {
     "id": "Q129211085",
-    "label": "Candzibaantún",
+    "label": {
+      "es": "Candzibaantún",
+      "en": "Candzibaantún"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5020,7 +6652,10 @@
   },
   {
     "id": "Q137048940",
-    "label": "Zona Arqueológica del Olintepec",
+    "label": {
+      "es": "Zona Arqueológica del Olintepec",
+      "en": "Zona Arqueológica del Olintepec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5029,7 +6664,10 @@
   },
   {
     "id": "Q263509",
-    "label": "Iximché",
+    "label": {
+      "es": "Iximché",
+      "en": "Iximche"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5039,7 +6677,10 @@
   },
   {
     "id": "Q2303546",
-    "label": "Altar de los Sacrificios",
+    "label": {
+      "es": "Altar de los Sacrificios",
+      "en": "Altar de Sacrificios"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5048,7 +6689,10 @@
   },
   {
     "id": "Q2305397",
-    "label": "Zacpetén",
+    "label": {
+      "es": "Zacpetén",
+      "en": "Zacpeten"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5057,7 +6701,10 @@
   },
   {
     "id": "Q16589444",
-    "label": "Las Ventanas",
+    "label": {
+      "es": "Las Ventanas",
+      "en": "Las Ventanas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5066,7 +6713,10 @@
   },
   {
     "id": "Q26793347",
-    "label": "Xihuatoxtla",
+    "label": {
+      "es": "Xihuatoxtla",
+      "en": "Xihuatoxtla"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5075,7 +6725,10 @@
   },
   {
     "id": "Q2867454",
-    "label": "Tenam Puente",
+    "label": {
+      "es": "Tenam Puente",
+      "en": "Tenam Puente"
+    },
     "start": 300,
     "end": 1200,
     "instanceOf": [
@@ -5084,7 +6737,10 @@
   },
   {
     "id": "Q38251974",
-    "label": "Chan Hol",
+    "label": {
+      "es": "Chan Hol",
+      "en": "Chan Hol"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5093,7 +6749,10 @@
   },
   {
     "id": "Q2299724",
-    "label": "Cerro de la Estrella",
+    "label": {
+      "es": "Cerro de la Estrella",
+      "en": "Cerro de la Estrella"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5103,7 +6762,10 @@
   },
   {
     "id": "Q2309062",
-    "label": "Paso de la Amada",
+    "label": {
+      "es": "Paso de la Amada",
+      "en": "Paso de la Amada"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5112,7 +6774,10 @@
   },
   {
     "id": "Q1438240",
-    "label": "Topoxté",
+    "label": {
+      "es": "Topoxté",
+      "en": "Topoxte"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5122,7 +6787,10 @@
   },
   {
     "id": "Q129299694",
-    "label": "Yatoch Ku",
+    "label": {
+      "es": "Yatoch Ku",
+      "en": "Yatoch Ku"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5131,7 +6799,10 @@
   },
   {
     "id": "Q1815414",
-    "label": "Yaxuná",
+    "label": {
+      "es": "Yaxuná",
+      "en": "Yaxuna"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5140,7 +6811,10 @@
   },
   {
     "id": "Q5725009",
-    "label": "Bejucal (Guatemala)",
+    "label": {
+      "es": "Bejucal (Guatemala)",
+      "en": "Bejucal (Guatemala)"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5149,7 +6823,10 @@
   },
   {
     "id": "Q2312036",
-    "label": "Hueyatlaco",
+    "label": {
+      "es": "Hueyatlaco",
+      "en": "Hueyatlaco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5159,7 +6836,10 @@
   },
   {
     "id": "Q16628473",
-    "label": "San Mateo Ixtatán",
+    "label": {
+      "es": "San Mateo Ixtatán",
+      "en": "Wajxaklajun"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5168,7 +6848,10 @@
   },
   {
     "id": "Q1817754",
-    "label": "Santa Rosa Xtampak",
+    "label": {
+      "es": "Santa Rosa Xtampak",
+      "en": "Xtampak"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5178,7 +6861,10 @@
   },
   {
     "id": "Q601383",
-    "label": "San Gervasio",
+    "label": {
+      "es": "San Gervasio",
+      "en": "San Gervasio"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5188,7 +6874,10 @@
   },
   {
     "id": "Q3861113",
-    "label": "Montana",
+    "label": {
+      "es": "Montana",
+      "en": "Montana"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -5197,7 +6886,10 @@
   },
   {
     "id": "Q974552",
-    "label": "Grutas de Juxtlahuaca",
+    "label": {
+      "es": "Grutas de Juxtlahuaca",
+      "en": "Juxtlahuaca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [

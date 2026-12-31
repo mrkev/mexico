@@ -13,6 +13,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { CITIES, CityKey, GuadalajaraData } from "../src/guadalajara";
 import { placesFromSparql, sparqlUrl } from "../src/guadalajara.sparql";
+import { withLabels } from "./labels";
 import { fetchSparql, sleep } from "./wdqs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -67,8 +68,8 @@ try {
 for (let i = 0; i < cities.length; i++) {
   const { key, qid } = cities[i];
   console.log(`Fetching ${key} (${qid})…`);
-  const places = placesFromSparql(
-    await fetchSparql(sparqlUrl(qid), key, fetchOpts)
+  const places = await withLabels(
+    placesFromSparql(await fetchSparql(sparqlUrl(qid), key, fetchOpts))
   );
   data[key] = places;
   // Write after every city so a later failure doesn't lose earlier results.

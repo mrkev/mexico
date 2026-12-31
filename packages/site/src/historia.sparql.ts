@@ -116,15 +116,17 @@ export function parseYear(iso: string | undefined): number | null {
   return m[1] === "-" ? -year : year;
 }
 
-/** Turn a raw SPARQL JSON response into our flat Entity[] shape. */
-export function entitiesFromSparql(json: unknown): Entity[] {
+/**
+ * Turn a raw SPARQL JSON response into our flat Entity[] shape, minus labels
+ * (scripts/labels.ts adds those).
+ */
+export function entitiesFromSparql(json: unknown): Omit<Entity, "label">[] {
   const rows = simplifySparqlResults(
     json as Parameters<typeof simplifySparqlResults>[0]
   );
   return rows.map(
-    ({ item: { value, label }, startDate, endDate, instanceOfLabels }) => ({
+    ({ item: { value }, startDate, endDate, instanceOfLabels }) => ({
       id: String(value),
-      label: String(label ?? value),
       start: parseYear(startDate as string | undefined),
       end: parseYear(endDate as string | undefined),
       instanceOf: String(instanceOfLabels ?? "")

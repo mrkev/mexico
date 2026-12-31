@@ -34,6 +34,10 @@ pnpm --filter site fetch:guadalajara -- --city zapopan
 # Both Wikidata scripts send a User-Agent with the repo URL; set WDQS_CONTACT to add an
 # email per Wikimedia's User-Agent policy.
 
+# Refresh only the Spanish/English names in the cached Wikidata data (~10s, no
+# WDQS). The two fetches above already include this step.
+pnpm --filter site fetch:labels
+
 # Refresh the cached census map data from INEGI (src/data/censo.json). No API
 # token needed; takes ~10s.
 pnpm --filter site fetch:censo
@@ -55,6 +59,11 @@ A React + Vite single-page app that renders an interactive map of the Guadalajar
 - **`src/routes/Censo.tsx`** — a choropleth of 2020 census indicators by AGEB (census tract). Lazy-loads `src/data/censo.json`; indicators, weighting and quantile classes are in the dependency-free **`src/censo.ts`**.
 - **`scripts/fetch-censo.ts`** — the CLI that joins INEGI's AGEB boundaries (Marco Geoestadístico API) to the 2020 census CSV on `cvegeo` and writes `src/data/censo.json`. Withheld census values (`*`) are cached as `null`, never 0. To add a variable, add its column to `COLUMNS` and an entry to `INDICATORS` in `src/censo.ts`, then refetch.
 - **`src/routes/Historia.tsx`** — a timeline of pre-Columbian peoples / nations / cities. It reads **only** the cached JSON in `src/data/*.json` (no live Wikidata calls); per-layer toggles colour and show/hide each layer.
+
+**Languages** (Spanish and English; the nav button switches, the choice is saved in `localStorage`, and the default follows the browser):
+- **`src/i18n.ts`** — every UI string for both languages, plus `useLang()` (`{ lang, t }`) and `setLang()`. Add new UI text here, never inline in a component; the `Strings` type makes a missing translation a type error.
+- **`src/lang.ts`** — the dependency-free `Lang` / `Label` types. Names from Wikidata are cached as `label: { es, en }`.
+- **`scripts/labels.ts`** — fetches those names from the Wikidata API (not WDQS), falling back to the other language when one is missing.
 
 **Historia data pipeline** (Wikidata has no clean "is Mesoamerican" predicate, so each layer is a generic class + a country-in-region constraint):
 - **`src/historia.sparql.ts`** — the SPARQL selectors, query builder, and parsing. Used **offline only**. See the in-file comments for the query-design rationale (e.g. why `VALUES` is scoped per-branch, and why the human-migration filter is omitted — both to stay under the 60s WDQS timeout).

@@ -2,17 +2,19 @@ import { mSet, useLink } from "@mrkev/marked-subbable";
 import L, { LatLngTuple } from "leaflet";
 import { MinusIcon, PlusIcon } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
+import { MapContainer, Marker, Popup, TileLayer, ZoomControl } from "react-leaflet";
 import { ButtonGroup } from "../components/ui/button-group";
 import { Toggle } from "../components/ui/toggle";
 import { Place, placesFromData, type GuadalajaraData } from "../guadalajara";
-import { iconFor, markers } from "../icons";
+import { useLang } from "../i18n";
+import { iconFor, MarkerKey, markers } from "../icons";
 
 const position: LatLngTuple = [20.6752, -103.3473];
 
 const state = { selected: mSet<string>(Object.keys(markers)) };
 
 export function Guadalajara() {
+  const { lang, t } = useLang();
   const mapDivRef = useRef<HTMLDivElement | null>(null);
   const [places, setPlaces] = useState(() => new Map<string, Place>());
   const sel = useLink(state.selected);
@@ -50,7 +52,7 @@ export function Guadalajara() {
         Wiki-Guadalajara
         <ButtonGroup
           orientation="vertical"
-          aria-label="Media controls"
+          aria-label={t.guadalajara.categories}
           className="h-fit"
         >
           {Object.entries(markers).map(([id, marker]) => {
@@ -75,7 +77,7 @@ export function Guadalajara() {
                   width={marker.icon.options.iconSize.x}
                   height={marker.icon.options.iconSize.y}
                 ></img>{" "}
-                {id}
+                {t.guadalajara.markers[id as MarkerKey]}
               </Toggle>
             );
           })}
@@ -92,10 +94,10 @@ export function Guadalajara() {
             variant="outline"
             size="sm"
           >
-            <PlusIcon /> Events, disasters, etc
+            <PlusIcon /> {t.guadalajara.otherEvents}
           </Toggle>
           <Toggle variant="outline" size="sm">
-            <MinusIcon /> Show That
+            <MinusIcon /> {t.guadalajara.showThat}
           </Toggle>
         </ButtonGroup>
       </div>
@@ -106,6 +108,7 @@ export function Guadalajara() {
           center={position}
           // scrollWheelZoom={false}
           zoom={11}
+          zoomControl={false}
           minZoom={10}
           maxBoundsViscosity={0.8}
           maxBounds={[
@@ -113,6 +116,12 @@ export function Guadalajara() {
             [20.41, -103.09],
           ]}
         >
+          {/* Leaflet reads the titles once, so remount per language. */}
+          <ZoomControl
+            key={lang}
+            zoomInTitle={t.zoomIn}
+            zoomOutTitle={t.zoomOut}
+          />
           {[...places.entries()].map(([id, place]) => {
             return (
               <Marker
@@ -122,7 +131,7 @@ export function Guadalajara() {
               >
                 <Popup>
                   <div className="flex flex-row gap-1 items-center">
-                    <b>{place.label}</b>
+                    <b>{place.label[lang]}</b>
                     {place.esArticle && (
                       <a
                         href={place.esArticle}

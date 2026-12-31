@@ -11,7 +11,7 @@
 const CONTACT = ["https://github.com/mrkev/mexico", process.env.WDQS_CONTACT]
   .filter(Boolean)
   .join("; ");
-const USER_AGENT = `mexico-site/1.0 (${CONTACT})`;
+export const USER_AGENT = `mexico-site/1.0 (${CONTACT})`;
 
 export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 

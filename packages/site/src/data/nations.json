@@ -1,7 +1,10 @@
 [
   {
     "id": "Q569227",
-    "label": "Ocotelulco",
+    "label": {
+      "es": "Ocotelulco",
+      "en": "Ocotelolco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -12,7 +15,10 @@
   },
   {
     "id": "Q133844233",
-    "label": "Federación de Centro América (1921-1922)",
+    "label": {
+      "es": "Federación de Centro América (1921-1922)",
+      "en": "Federation of Central America"
+    },
     "start": 1921,
     "end": 1922,
     "instanceOf": [
@@ -21,7 +27,10 @@
   },
   {
     "id": "Q285658",
-    "label": "Primer Imperio Mexicano",
+    "label": {
+      "es": "Primer Imperio Mexicano",
+      "en": "First Mexican Empire"
+    },
     "start": 1822,
     "end": 1823,
     "instanceOf": [
@@ -30,7 +39,10 @@
   },
   {
     "id": "Q11702638",
-    "label": "Reino de Xalisco",
+    "label": {
+      "es": "Reino de Xalisco",
+      "en": "Kingdom of Xalisco"
+    },
     "start": null,
     "end": 1532,
     "instanceOf": [
@@ -39,7 +51,10 @@
   },
   {
     "id": "Q7443295",
-    "label": "Segunda República Federal",
+    "label": {
+      "es": "Segunda República Federal",
+      "en": "Second Federal Republic of Mexico"
+    },
     "start": 1846,
     "end": 1863,
     "instanceOf": [
@@ -48,7 +63,10 @@
   },
   {
     "id": "Q17523945",
-    "label": "Toltec Empire",
+    "label": {
+      "es": "Imperio Tolteca",
+      "en": "Toltec Empire"
+    },
     "start": 674,
     "end": 1122,
     "instanceOf": [
@@ -57,7 +75,10 @@
   },
   {
     "id": "Q796925",
-    "label": "Tlatelolco",
+    "label": {
+      "es": "Tlatelolco",
+      "en": "Tlatelolco"
+    },
     "start": 1337,
     "end": 1473,
     "instanceOf": [
@@ -66,7 +87,10 @@
   },
   {
     "id": "Q16631036",
-    "label": "señorío de Tonalá",
+    "label": {
+      "es": "señorío de Tonalá",
+      "en": "Lordship of Tonalá"
+    },
     "start": null,
     "end": 1541,
     "instanceOf": [
@@ -75,7 +99,10 @@
   },
   {
     "id": "Q9063401",
-    "label": "Provincias Unidas del Centro de América",
+    "label": {
+      "es": "Provincias Unidas del Centro de América",
+      "en": "United Provinces of Central America"
+    },
     "start": 1823,
     "end": 1824,
     "instanceOf": [
@@ -84,7 +111,10 @@
   },
   {
     "id": "Q7701277",
-    "label": "Tepeticpac",
+    "label": {
+      "es": "Tepeticpac",
+      "en": "Tepeticpac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -93,7 +123,10 @@
   },
   {
     "id": "Q7314427",
-    "label": "República de Baja California",
+    "label": {
+      "es": "República de Baja California",
+      "en": "Republic of Baja California"
+    },
     "start": 1853,
     "end": 1854,
     "instanceOf": [
@@ -104,7 +137,10 @@
   },
   {
     "id": "Q614072",
-    "label": "Señorío de Tlaxcala",
+    "label": {
+      "es": "República de de Tlaxcallan",
+      "en": "Tlaxcala"
+    },
     "start": 1348,
     "end": 1520,
     "instanceOf": [
@@ -113,7 +149,10 @@
   },
   {
     "id": "Q796347",
-    "label": "Xaltocan",
+    "label": {
+      "es": "Xaltocan",
+      "en": "Xaltocan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -122,7 +161,10 @@
   },
   {
     "id": "Q242",
-    "label": "Belice",
+    "label": {
+      "es": "Belice",
+      "en": "Belize"
+    },
     "start": 1981,
     "end": null,
     "instanceOf": [
@@ -133,7 +175,10 @@
   },
   {
     "id": "Q5788450",
-    "label": "República Restaurada",
+    "label": {
+      "es": "República Restaurada",
+      "en": "Restored Republic"
+    },
     "start": 1867,
     "end": 1876,
     "instanceOf": [
@@ -142,7 +187,10 @@
   },
   {
     "id": "Q2741089",
-    "label": "República Mayor de Centroamérica",
+    "label": {
+      "es": "República Mayor de Centroamérica",
+      "en": "Greater Republic of Central America"
+    },
     "start": 1896,
     "end": 1898,
     "instanceOf": [
@@ -151,7 +199,10 @@
   },
   {
     "id": "Q288200",
-    "label": "Supremo Poder Ejecutivo",
+    "label": {
+      "es": "Supremo Poder Ejecutivo",
+      "en": "Provisional Government of Mexico"
+    },
     "start": 1823,
     "end": 1824,
     "instanceOf": [
@@ -161,7 +212,10 @@
   },
   {
     "id": "Q2645185",
-    "label": "Coatlichan",
+    "label": {
+      "es": "Coatlichan",
+      "en": "Coatlichan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -170,7 +224,10 @@
   },
   {
     "id": "Q20022018",
-    "label": "señorío de Etzatlán",
+    "label": {
+      "es": "señorío de Etzatlán",
+      "en": "Lordship of Etzatlán"
+    },
     "start": null,
     "end": 1524,
     "instanceOf": [
@@ -179,7 +236,10 @@
   },
   {
     "id": "Q1650771",
-    "label": "Otumba",
+    "label": {
+      "es": "Otumba",
+      "en": "Otompan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -189,7 +249,10 @@
   },
   {
     "id": "Q371334",
-    "label": "Segundo Imperio Mexicano",
+    "label": {
+      "es": "Segundo Imperio Mexicano",
+      "en": "Second Mexican Empire"
+    },
     "start": 1864,
     "end": 1867,
     "instanceOf": [
@@ -199,7 +262,10 @@
   },
   {
     "id": "Q384562",
-    "label": "Quiahuiztlán",
+    "label": {
+      "es": "Quiahuiztlán",
+      "en": "Quiahuiztlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -209,7 +275,10 @@
   },
   {
     "id": "Q17630035",
-    "label": "señorío de Autlán",
+    "label": {
+      "es": "señorío de Autlán",
+      "en": "Lordship of Autlán"
+    },
     "start": null,
     "end": 1530,
     "instanceOf": [
@@ -218,7 +287,10 @@
   },
   {
     "id": "Q18387824",
-    "label": "Reino de Petén Itzá",
+    "label": {
+      "es": "Reino de Petén Itzá",
+      "en": "Peten Itza Kingdom"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -227,7 +299,10 @@
   },
   {
     "id": "Q794210",
-    "label": "Triple Alianza",
+    "label": {
+      "es": "Triple Alianza",
+      "en": "Aztec Triple Alliance"
+    },
     "start": 1428,
     "end": 1521,
     "instanceOf": [
@@ -236,7 +311,10 @@
   },
   {
     "id": "Q21003537",
-    "label": "Reino de Zaachila",
+    "label": {
+      "es": "Reino de Zaachila",
+      "en": "Kingdom of Zaachila"
+    },
     "start": 1363,
     "end": 1523,
     "instanceOf": [
@@ -245,7 +323,10 @@
   },
   {
     "id": "Q124841467",
-    "label": "Cuautitlan Kingdom",
+    "label": {
+      "es": "Cuautitlan Kingdom",
+      "en": "Cuautitlan Kingdom"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -256,7 +337,10 @@
   },
   {
     "id": "Q13695",
-    "label": "Tenochtitlán",
+    "label": {
+      "es": "Tenochtitlán",
+      "en": "Tenochtitlan"
+    },
     "start": 1325,
     "end": 1521,
     "instanceOf": [
@@ -267,7 +351,10 @@
   },
   {
     "id": "Q3991974",
-    "label": "Tizatlán",
+    "label": {
+      "es": "Tizatlán",
+      "en": "Tizatlan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -277,7 +364,10 @@
   },
   {
     "id": "Q9067808",
-    "label": "Reino de Colliman",
+    "label": {
+      "es": "Reino de Colliman",
+      "en": "Kingdom of Colliman"
+    },
     "start": null,
     "end": 1523,
     "instanceOf": [
@@ -286,7 +376,10 @@
   },
   {
     "id": "Q5068621",
-    "label": "Chalco-Atenco",
+    "label": {
+      "es": "Chalco-Atenco",
+      "en": "Chalco"
+    },
     "start": null,
     "end": 1521,
     "instanceOf": [
@@ -295,7 +388,10 @@
   },
   {
     "id": "Q1109279",
-    "label": "Primera República Federal",
+    "label": {
+      "es": "Primera República Federal",
+      "en": "First Mexican Republic"
+    },
     "start": 1823,
     "end": 1835,
     "instanceOf": [
@@ -305,7 +401,10 @@
   },
   {
     "id": "Q6104762",
-    "label": "Reino de Zacapu",
+    "label": {
+      "es": "Reino de Zacapu",
+      "en": "Reino de Zacapu"
+    },
     "start": 1124,
     "end": 1285,
     "instanceOf": [
@@ -314,7 +413,10 @@
   },
   {
     "id": "Q2121220",
-    "label": "reino quiché de Q'umarkaj",
+    "label": {
+      "es": "reino quiché de Q'umarkaj",
+      "en": "Quiché' Kingdom of Q'umarkaj"
+    },
     "start": null,
     "end": 1524,
     "instanceOf": [
@@ -324,7 +426,10 @@
   },
   {
     "id": "Q11007532",
-    "label": "Malacachtépec Momoxco",
+    "label": {
+      "es": "Malacachtépec Momoxco",
+      "en": "Malacachtépec Momoxco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -333,7 +438,10 @@
   },
   {
     "id": "Q16631016",
-    "label": "señorío de Coinan",
+    "label": {
+      "es": "señorío de Coinan",
+      "en": "Lordship of Coinan"
+    },
     "start": 1210,
     "end": 1531,
     "instanceOf": [

@@ -11,20 +11,21 @@ import { Command } from "commander";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LAYERS, LayerKey } from "../src/historia";
+import { LAYER_KEYS, LayerKey } from "../src/historia";
 import { entitiesFromSparql, sparqlUrl } from "../src/historia.sparql";
+import { withLabels } from "./labels";
 import { fetchSparql, sleep } from "./wdqs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = resolve(HERE, "../src/data");
 
-const LAYER_KEYS = LAYERS.map((l) => l.key);
-
 async function fetchLayer(
   key: LayerKey,
   opts: { retries: number; retryDelayMs: number }
 ) {
-  return entitiesFromSparql(await fetchSparql(sparqlUrl(key), key, opts));
+  return withLabels(
+    entitiesFromSparql(await fetchSparql(sparqlUrl(key), key, opts))
+  );
 }
 
 const program = new Command();

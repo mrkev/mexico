@@ -60,15 +60,18 @@ export function sparqlUrl(cityQid: string): string {
 /**
  * Turn a raw SPARQL JSON response into PlaceData[]. Items with several
  * coordinates/articles come back as several rows; the first one wins. Rows
- * whose coordinate isn't a WKT point are skipped.
+ * whose coordinate isn't a WKT point are skipped. Labels are left out
+ * (scripts/labels.ts adds those).
  */
-export function placesFromSparql(json: unknown): PlaceData[] {
+export function placesFromSparql(
+  json: unknown
+): Omit<PlaceData, "label">[] {
   const rows = simplifySparqlResults(
     json as Parameters<typeof simplifySparqlResults>[0]
   );
-  const places = new Map<string, PlaceData>();
+  const places = new Map<string, Omit<PlaceData, "label">>();
   for (const {
-    item: { value, label },
+    item: { value },
     coord,
     instanceOfLabels,
     esArticle,
@@ -87,7 +90,6 @@ export function placesFromSparql(json: unknown): PlaceData[] {
     const [lng, lat] = geo.coordinates as [number, number];
     places.set(id, {
       id,
-      label: String(label ?? id),
       instanceOf: String(instanceOfLabels ?? "")
         .split("$$")
         .filter((x) => x !== ""),

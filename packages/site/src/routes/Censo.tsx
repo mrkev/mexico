@@ -1,6 +1,6 @@
 import L, { LatLngTuple } from "leaflet";
 import { useEffect, useState } from "react";
-import { GeoJSON, MapContainer, TileLayer } from "react-leaflet";
+import { GeoJSON, MapContainer, TileLayer, ZoomControl } from "react-leaflet";
 import { ButtonGroup } from "../components/ui/button-group";
 import { Toggle } from "../components/ui/toggle";
 import {
@@ -8,13 +8,13 @@ import {
   AgebProps,
   CensoData,
   classOf,
-  formatValue,
   INDICATORS,
   MUNICIPIOS,
   municipioCode,
   quantileBreaks,
   valueOf,
 } from "../censo";
+import { useLang } from "../i18n";
 
 const position: LatLngTuple = [20.63, -103.36];
 
@@ -27,6 +27,7 @@ const MUNICIPIO_LABELS = new Map<string, string>(
 );
 
 export function Censo() {
+  const { lang, t } = useLang();
   const [data, setData] = useState<CensoData | null>(null);
   const [indicator, setIndicator] = useState(INDICATORS[0]);
 
@@ -50,6 +51,11 @@ export function Censo() {
   const breaks = quantileBreaks(values, RAMP.length);
   const hasNoData = values.length < agebs.length;
 
+  const { label, description } = t.censo.indicators[indicator.key];
+  const unit = indicator.unit === "%" ? "%" : ` ${t.censo.years}`;
+  const format = (value: number | null) =>
+    value == null ? t.censo.noData : value.toFixed(1) + unit;
+
   const colorOf = (p: AgebProps) => {
     const value = valueOf(indicator, [p]);
     return value == null ? NO_DATA : RAMP[classOf(value, breaks)];
@@ -57,11 +63,11 @@ export function Censo() {
 
   const tooltip = (p: AgebProps) => {
     const place = MUNICIPIO_LABELS.get(municipioCode(p.cvegeo));
-    const pop = p.pop == null ? "No data" : p.pop.toLocaleString("en-US");
+    const pop = p.pop == null ? t.censo.noData : p.pop.toLocaleString("en-US");
     return (
-      `<b>${formatValue(indicator, valueOf(indicator, [p]))}</b><br>` +
-      `${indicator.label}<br>${place} · AGEB ${p.cvegeo.slice(-4)}<br>` +
-      `Population: ${pop}`
+      `<b>${format(valueOf(indicator, [p]))}</b><br>` +
+      `${label}<br>${place} · AGEB ${p.cvegeo.slice(-4)}<br>` +
+      `${t.censo.population}: ${pop}`
     );
   };
 
@@ -72,15 +78,15 @@ export function Censo() {
         style={{ width: 300 }}
       >
         <div>
-          Censo 2020
+          {t.censo.title}
           <p className="text-xs text-muted-foreground">
-            By AGEB (census tract), urban areas only
+            {t.censo.subtitle}
           </p>
         </div>
 
         <ButtonGroup
           orientation="vertical"
-          aria-label="Indicator"
+          aria-label={t.censo.indicator}
           className="h-fit w-full"
         >
           {INDICATORS.map((ind) => (
@@ -92,7 +98,7 @@ export function Censo() {
               variant="outline"
               size="sm"
             >
-              {ind.label}
+              {t.censo.indicators[ind.key].label}
             </Toggle>
           ))}
         </ButtonGroup>
@@ -100,33 +106,33 @@ export function Censo() {
         {data && (
           <>
             <section className="flex flex-col gap-1 text-sm">
-              <p>{indicator.description}</p>
+              <p>{description}</p>
               <ul className="tabular-nums">
                 {RAMP.map((color, i) => (
                   <li key={color} className="flex items-center gap-2">
                     <Swatch color={color} />
                     {i === 0
-                      ? `Under ${formatValue(indicator, breaks[0])}`
+                      ? t.censo.under(format(breaks[0]))
                       : i === RAMP.length - 1
-                        ? `${formatValue(indicator, breaks[i - 1])} or more`
-                        : `${breaks[i - 1].toFixed(1)} – ${formatValue(indicator, breaks[i])}`}
+                        ? t.censo.orMore(format(breaks[i - 1]))
+                        : `${breaks[i - 1].toFixed(1)} – ${format(breaks[i])}`}
                   </li>
                 ))}
                 {hasNoData && (
                   <li className="flex items-center gap-2">
                     <Swatch color={NO_DATA} />
-                    No data
+                    {t.censo.noData}
                   </li>
                 )}
               </ul>
               <p className="text-xs text-muted-foreground">
-                Each color covers a fifth of the AGEBs.
+                {t.censo.legendNote}
               </p>
             </section>
 
             <table className="text-sm">
               <caption className="text-left text-xs text-muted-foreground">
-                Overall, by municipality
+                {t.censo.byMunicipality}
               </caption>
               <tbody>
                 {MUNICIPIOS.map((m) => (
@@ -135,8 +141,7 @@ export function Censo() {
                       {m.label}
                     </th>
                     <td className="text-right tabular-nums">
-                      {formatValue(
-                        indicator,
+                      {format(
                         valueOf(
                           indicator,
                           agebs.filter(
@@ -161,15 +166,22 @@ export function Censo() {
           minZoom={10}
           // ~2,000 polygons: much cheaper on one canvas than as SVG nodes.
           preferCanvas
+          zoomControl={false}
         >
+          {/* Leaflet reads the titles once, so remount per language. */}
+          <ZoomControl
+            key={lang}
+            zoomInTitle={t.zoomIn}
+            zoomOutTitle={t.zoomOut}
+          />
           <TileLayer
-            attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors | Data: <a href="https://www.inegi.org.mx/programas/ccpv/2020/">INEGI</a>, Censo 2020'
+            attribution='&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors | <a href="https://www.inegi.org.mx/programas/ccpv/2020/">INEGI, Censo 2020</a>'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           />
           {data && (
             <GeoJSON
-              // Remount per indicator: Leaflet binds tooltips once, on creation.
-              key={indicator.key}
+              // Remount per indicator and language: Leaflet binds tooltips once, on creation.
+              key={`${indicator.key}-${lang}`}
               data={data}
               style={(f) => ({
                 fillColor: colorOf((f as Ageb).properties),

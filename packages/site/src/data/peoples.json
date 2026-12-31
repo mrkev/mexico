@@ -1,7 +1,10 @@
 [
   {
     "id": "Q21070997",
-    "label": "Russian Guatemalan",
+    "label": {
+      "es": "Russian Guatemalan",
+      "en": "Russian Guatemalan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -10,7 +13,10 @@
   },
   {
     "id": "Q12542",
-    "label": "aztecas",
+    "label": {
+      "es": "aztecas",
+      "en": "Aztec"
+    },
     "start": 1200,
     "end": 1523,
     "instanceOf": [
@@ -20,7 +26,10 @@
   },
   {
     "id": "Q844750",
-    "label": "Cultura zapoteca",
+    "label": {
+      "es": "Cultura zapoteca",
+      "en": "Zapotec"
+    },
     "start": -6700,
     "end": 1201,
     "instanceOf": [
@@ -30,7 +39,10 @@
   },
   {
     "id": "Q1257826",
-    "label": "Lenca",
+    "label": {
+      "es": "Lenca",
+      "en": "Lenca people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -39,7 +51,10 @@
   },
   {
     "id": "Q2804638",
-    "label": "Chuj",
+    "label": {
+      "es": "Chuj",
+      "en": "Chuj"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -48,7 +63,10 @@
   },
   {
     "id": "Q3485378",
-    "label": "Cultura clovis",
+    "label": {
+      "es": "Cultura clovis",
+      "en": "Clovis culture"
+    },
     "start": -9050,
     "end": -8850,
     "instanceOf": [
@@ -57,7 +75,10 @@
   },
   {
     "id": "Q110921228",
-    "label": "Asirios en México",
+    "label": {
+      "es": "Asirios en México",
+      "en": "Assyrians in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -66,7 +87,10 @@
   },
   {
     "id": "Q2442920",
-    "label": "Poqomchí",
+    "label": {
+      "es": "Poqomchí",
+      "en": "Poqomchi' people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -75,7 +99,10 @@
   },
   {
     "id": "Q338230",
-    "label": "Acaxees",
+    "label": {
+      "es": "Acaxees",
+      "en": "Acaxee"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -84,7 +111,10 @@
   },
   {
     "id": "Q12626526",
-    "label": "Acul-Vinac",
+    "label": {
+      "es": "Acul-Vinac",
+      "en": "Acul-Vinac"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -93,7 +123,10 @@
   },
   {
     "id": "Q1402468",
-    "label": "Lipán",
+    "label": {
+      "es": "Lipán",
+      "en": "Lipan Apache people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -102,7 +135,10 @@
   },
   {
     "id": "Q1783866",
-    "label": "Kopane",
+    "label": {
+      "es": "Kopane",
+      "en": "Kopane"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -111,7 +147,10 @@
   },
   {
     "id": "Q118745492",
-    "label": "Magdalena Mixiuhca",
+    "label": {
+      "es": "Magdalena Mixiuhca",
+      "en": "Magdalena Mixiuhca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -120,7 +159,10 @@
   },
   {
     "id": "Q6011515",
-    "label": "mexicanos mestizos",
+    "label": {
+      "es": "mexicanos mestizos",
+      "en": "mestizo Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -130,7 +172,10 @@
   },
   {
     "id": "Q132686292",
-    "label": "mexicanos guatemaltecos",
+    "label": {
+      "es": "mexicanos guatemaltecos",
+      "en": "Guatemalan Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -140,7 +185,10 @@
   },
   {
     "id": "Q187897",
-    "label": "cultura tolteca",
+    "label": {
+      "es": "cultura tolteca",
+      "en": "Tolteca"
+    },
     "start": 650,
     "end": 1168,
     "instanceOf": [
@@ -149,7 +197,10 @@
   },
   {
     "id": "Q4690180",
-    "label": "Afro-Guatemalan",
+    "label": {
+      "es": "Afro-Guatemalan",
+      "en": "Afro-Guatemalan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -158,7 +209,10 @@
   },
   {
     "id": "Q5677550",
-    "label": "Inmigración española en Honduras",
+    "label": {
+      "es": "Inmigración española en Honduras",
+      "en": "Spanish migration to Honduras"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -168,7 +222,10 @@
   },
   {
     "id": "Q18222640",
-    "label": "Comunidad de Jajam Isaac Chiver",
+    "label": {
+      "es": "Comunidad de Jajam Isaac Chiver",
+      "en": "Jewish Community of Venta Prieta"
+    },
     "start": 1930,
     "end": null,
     "instanceOf": [
@@ -177,7 +234,10 @@
   },
   {
     "id": "Q5695583",
-    "label": "Hinas",
+    "label": {
+      "es": "Hinas",
+      "en": "Hinas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -186,7 +246,10 @@
   },
   {
     "id": "Q1429504",
-    "label": "kikapú",
+    "label": {
+      "es": "kikapú",
+      "en": "Kickapoo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -195,7 +258,10 @@
   },
   {
     "id": "Q5037580",
-    "label": "Caracoles",
+    "label": {
+      "es": "Caracoles",
+      "en": "Caracoles"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -204,7 +270,10 @@
   },
   {
     "id": "Q16578789",
-    "label": "Inmigración británica en Belice",
+    "label": {
+      "es": "Inmigración británica en Belice",
+      "en": "British people in Belize"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -214,7 +283,10 @@
   },
   {
     "id": "Q16578799",
-    "label": "Inmigración china en Honduras",
+    "label": {
+      "es": "Inmigración china en Honduras",
+      "en": "ethnic Chinese in Honduras"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -223,7 +295,10 @@
   },
   {
     "id": "Q597620",
-    "label": "Xixime",
+    "label": {
+      "es": "Xixime",
+      "en": "Xiximes"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -232,14 +307,20 @@
   },
   {
     "id": "Q597695",
-    "label": "Códices mesoamericanos",
+    "label": {
+      "es": "Códices mesoamericanos",
+      "en": "Mesoamerican codex"
+    },
     "start": null,
     "end": null,
     "instanceOf": []
   },
   {
     "id": "Q16622993",
-    "label": "pueblos indígenas de Honduras",
+    "label": {
+      "es": "pueblos indígenas de Honduras",
+      "en": "Indigenous peoples of Honduras"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -248,7 +329,10 @@
   },
   {
     "id": "Q16640584",
-    "label": "Tlahuica",
+    "label": {
+      "es": "Tlahuica",
+      "en": "Tlahuica"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -258,7 +342,10 @@
   },
   {
     "id": "Q202860",
-    "label": "Tolupanes",
+    "label": {
+      "es": "Tolupanes",
+      "en": "Tolupan people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -267,7 +354,10 @@
   },
   {
     "id": "Q2920817",
-    "label": "Chupícuaro",
+    "label": {
+      "es": "Chupícuaro",
+      "en": "Chupícuaro"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -277,7 +367,10 @@
   },
   {
     "id": "Q137211201",
-    "label": "Belizean Jewry",
+    "label": {
+      "es": "Belizean Jewry",
+      "en": "Belizean Jewry"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -286,7 +379,10 @@
   },
   {
     "id": "Q5856625",
-    "label": "Fase Guazapa",
+    "label": {
+      "es": "Fase Guazapa",
+      "en": "Fase Guazapa"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -295,7 +391,10 @@
   },
   {
     "id": "Q212080",
-    "label": "Monte Alto",
+    "label": {
+      "es": "Monte Alto",
+      "en": "Monte Alto culture"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -304,7 +403,10 @@
   },
   {
     "id": "Q50001",
-    "label": "italianos",
+    "label": {
+      "es": "italianos",
+      "en": "Italians"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -315,7 +417,10 @@
   },
   {
     "id": "Q4867851",
-    "label": "vasco-mexicanos",
+    "label": {
+      "es": "vasco-mexicanos",
+      "en": "Basque Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -325,7 +430,10 @@
   },
   {
     "id": "Q5916382",
-    "label": "Inmigración británica en México",
+    "label": {
+      "es": "Inmigración británica en México",
+      "en": "British immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -334,7 +442,10 @@
   },
   {
     "id": "Q5916393",
-    "label": "Inmigración checa en México",
+    "label": {
+      "es": "Inmigración checa en México",
+      "en": "Czech Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -343,7 +454,10 @@
   },
   {
     "id": "Q5916399",
-    "label": "Inmigración chilena en México",
+    "label": {
+      "es": "Inmigración chilena en México",
+      "en": "Chilean immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -353,7 +467,10 @@
   },
   {
     "id": "Q5916503",
-    "label": "Inmigración estadounidense en Guatemala",
+    "label": {
+      "es": "Inmigración estadounidense en Guatemala",
+      "en": "Americans in Guatemala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -362,7 +479,10 @@
   },
   {
     "id": "Q5916524",
-    "label": "gitanos en México",
+    "label": {
+      "es": "gitanos en México",
+      "en": "Romani people in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -371,7 +491,10 @@
   },
   {
     "id": "Q5916617",
-    "label": "Inmigración peruana en México",
+    "label": {
+      "es": "Inmigración peruana en México",
+      "en": "Peruvian Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -380,7 +503,10 @@
   },
   {
     "id": "Q5916651",
-    "label": "Inmigración salvadoreña en Guatemala",
+    "label": {
+      "es": "Inmigración salvadoreña en Guatemala",
+      "en": "Salvadoran immigration in Guatemala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -389,7 +515,10 @@
   },
   {
     "id": "Q5916670",
-    "label": "Inmigración turca en México",
+    "label": {
+      "es": "Inmigración turca en México",
+      "en": "Turks in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -399,7 +528,10 @@
   },
   {
     "id": "Q5916678",
-    "label": "inmigración venezolana en México",
+    "label": {
+      "es": "inmigración venezolana en México",
+      "en": "Venezuelan Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -409,7 +541,10 @@
   },
   {
     "id": "Q4874633",
-    "label": "Baymen",
+    "label": {
+      "es": "Baymen",
+      "en": "Baymen"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -418,7 +553,10 @@
   },
   {
     "id": "Q2379418",
-    "label": "Cultura del centro de Veracruz",
+    "label": {
+      "es": "Cultura del centro de Veracruz",
+      "en": "Classic Veracruz culture"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -427,7 +565,10 @@
   },
   {
     "id": "Q1130354",
-    "label": "Pueblo huasteco",
+    "label": {
+      "es": "Pueblo huasteco",
+      "en": "Huastec people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -436,7 +577,10 @@
   },
   {
     "id": "Q826591",
-    "label": "Nahuas",
+    "label": {
+      "es": "Nahuas",
+      "en": "Nahua"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -445,7 +589,10 @@
   },
   {
     "id": "Q1131790",
-    "label": "Pueblo cora",
+    "label": {
+      "es": "Pueblo cora",
+      "en": "Cora people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -454,7 +601,10 @@
   },
   {
     "id": "Q5945746",
-    "label": "Inmigración polaca en México",
+    "label": {
+      "es": "Inmigración polaca en México",
+      "en": "Polish Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -463,7 +613,10 @@
   },
   {
     "id": "Q9008557",
-    "label": "Inmigración griega en México",
+    "label": {
+      "es": "Inmigración griega en México",
+      "en": "Greek immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -473,7 +626,10 @@
   },
   {
     "id": "Q5973536",
-    "label": "Inmigración japonesa en México",
+    "label": {
+      "es": "Inmigración japonesa en México",
+      "en": "Japanese immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -483,7 +639,10 @@
   },
   {
     "id": "Q1137419",
-    "label": "quiché",
+    "label": {
+      "es": "quiché",
+      "en": "Kʼicheʼ"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -492,7 +651,10 @@
   },
   {
     "id": "Q1258619",
-    "label": "Guamare",
+    "label": {
+      "es": "Guamare",
+      "en": "Guamare"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -501,7 +663,10 @@
   },
   {
     "id": "Q39056887",
-    "label": "Mascogos",
+    "label": {
+      "es": "Mascogos",
+      "en": "Mascogos"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -510,7 +675,10 @@
   },
   {
     "id": "Q21955739",
-    "label": "Inmigración belga en Guatemala",
+    "label": {
+      "es": "Inmigración belga en Guatemala",
+      "en": "Inmigración belga en Guatemala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -519,7 +687,10 @@
   },
   {
     "id": "Q6012171",
-    "label": "Mexicaneros",
+    "label": {
+      "es": "Mexicaneros",
+      "en": "Mexicanero people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -528,7 +699,10 @@
   },
   {
     "id": "Q15055500",
-    "label": "Inmigración libanesa en México",
+    "label": {
+      "es": "Inmigración libanesa en México",
+      "en": "Lebanese Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -537,7 +711,10 @@
   },
   {
     "id": "Q6022567",
-    "label": "Inmigración india en México",
+    "label": {
+      "es": "Inmigración india en México",
+      "en": "Indian Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -546,7 +723,10 @@
   },
   {
     "id": "Q56316706",
-    "label": "San Lorenzo Huipulco",
+    "label": {
+      "es": "San Lorenzo Huipulco",
+      "en": "San Lorenzo Huipulco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -556,7 +736,10 @@
   },
   {
     "id": "Q56316839",
-    "label": "Santa María Magdalena Petlacalco",
+    "label": {
+      "es": "Santa María Magdalena Petlacalco",
+      "en": "Santa María Magdalena Petlacalco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -566,7 +749,10 @@
   },
   {
     "id": "Q623215",
-    "label": "pueblo mixteco",
+    "label": {
+      "es": "pueblo mixteco",
+      "en": "Mixtec people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -576,7 +762,10 @@
   },
   {
     "id": "Q1940883",
-    "label": "Pueblo mixe",
+    "label": {
+      "es": "Pueblo mixe",
+      "en": "Mixe people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -585,7 +774,10 @@
   },
   {
     "id": "Q9086005",
-    "label": "Tepehuanes del norte",
+    "label": {
+      "es": "Tepehuanes del norte",
+      "en": "Northern Tepehuan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -594,7 +786,10 @@
   },
   {
     "id": "Q9086016",
-    "label": "Tepehuanes del sur",
+    "label": {
+      "es": "Tepehuanes del sur",
+      "en": "Southern Tepehuan"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -603,7 +798,10 @@
   },
   {
     "id": "Q165320",
-    "label": "Cucapá",
+    "label": {
+      "es": "Cucapá",
+      "en": "Cocopah people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -615,7 +813,10 @@
   },
   {
     "id": "Q1275920",
-    "label": "Ixil",
+    "label": {
+      "es": "Ixil",
+      "en": "Ixil people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -624,7 +825,10 @@
   },
   {
     "id": "Q6118839",
-    "label": "San Gregorio Atlapulco",
+    "label": {
+      "es": "San Gregorio Atlapulco",
+      "en": "San Gregorio Atlapulco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -634,7 +838,10 @@
   },
   {
     "id": "Q27688756",
-    "label": "Mochó",
+    "label": {
+      "es": "Mochós",
+      "en": "Motozintleco people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -643,7 +850,10 @@
   },
   {
     "id": "Q6151129",
-    "label": "Totorames",
+    "label": {
+      "es": "Totorames",
+      "en": "Totorames"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -652,7 +862,10 @@
   },
   {
     "id": "Q1550826",
-    "label": "Ópata",
+    "label": {
+      "es": "Ópata",
+      "en": "Opata people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -661,7 +874,10 @@
   },
   {
     "id": "Q45914",
-    "label": "Pueblos mayenses",
+    "label": {
+      "es": "Pueblos mayenses",
+      "en": "Maya people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -671,14 +887,20 @@
   },
   {
     "id": "Q39486",
-    "label": "Sol Negro",
+    "label": {
+      "es": "Sol Negro",
+      "en": "Black Sun"
+    },
     "start": null,
     "end": null,
     "instanceOf": []
   },
   {
     "id": "Q2065318",
-    "label": "Pech",
+    "label": {
+      "es": "Pech",
+      "en": "Pech"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -687,7 +909,10 @@
   },
   {
     "id": "Q20016888",
-    "label": "Inmigración keniana en México",
+    "label": {
+      "es": "Inmigración keniana en México",
+      "en": "Kenyan immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -696,7 +921,10 @@
   },
   {
     "id": "Q3172654",
-    "label": "Tectiteco",
+    "label": {
+      "es": "Tectiteco",
+      "en": "Tektitek people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -705,7 +933,10 @@
   },
   {
     "id": "Q11301904",
-    "label": "Halyikwamai",
+    "label": {
+      "es": "Halyikwamai",
+      "en": "Halyikwamai"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -714,7 +945,10 @@
   },
   {
     "id": "Q1561442",
-    "label": "Achire",
+    "label": {
+      "es": "Achire",
+      "en": "Achire"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -723,7 +957,10 @@
   },
   {
     "id": "Q3182469",
-    "label": "Mokaya",
+    "label": {
+      "es": "Mokaya",
+      "en": "Mokaya"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -732,7 +969,10 @@
   },
   {
     "id": "Q2025212",
-    "label": "Tepehuacho",
+    "label": {
+      "es": "Tepehuacho",
+      "en": "Tepehucho people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -741,7 +981,10 @@
   },
   {
     "id": "Q107301856",
-    "label": "indígenas de Chiapas",
+    "label": {
+      "es": "indígenas de Chiapas",
+      "en": "indigenous peoples of Chiapas, Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -750,7 +993,10 @@
   },
   {
     "id": "Q2563726",
-    "label": "Mam",
+    "label": {
+      "es": "Mam",
+      "en": "Mam people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -759,7 +1005,10 @@
   },
   {
     "id": "Q5147959",
-    "label": "Inmigración colombiana en México",
+    "label": {
+      "es": "Inmigración colombiana en México",
+      "en": "Colombian Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -769,7 +1018,10 @@
   },
   {
     "id": "Q2686890",
-    "label": "Inmigración libanesa en México",
+    "label": {
+      "es": "Inmigración libanesa en México",
+      "en": "Arab Mexican"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -778,7 +1030,10 @@
   },
   {
     "id": "Q5780534",
-    "label": "Comunidad Hebrea de Guadalajara",
+    "label": {
+      "es": "Comunidad Hebrea de Guadalajara",
+      "en": "Comunidad Hebrea de Guadalajara"
+    },
     "start": 2003,
     "end": null,
     "instanceOf": [
@@ -787,7 +1042,10 @@
   },
   {
     "id": "Q101406199",
-    "label": "Inmigracion Italiana en El Salvador",
+    "label": {
+      "es": "Inmigracion Italiana en El Salvador",
+      "en": "Italian Salvadoran"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -797,7 +1055,10 @@
   },
   {
     "id": "Q16111708",
-    "label": "Jova",
+    "label": {
+      "es": "Jova",
+      "en": "Jova"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -806,7 +1067,10 @@
   },
   {
     "id": "Q46998231",
-    "label": "Yucatec Maya people",
+    "label": {
+      "es": "Yucatec Maya people",
+      "en": "Yucatec Maya people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -815,7 +1079,10 @@
   },
   {
     "id": "Q5192813",
-    "label": "Cuitlatec",
+    "label": {
+      "es": "Cuitlatec",
+      "en": "Cuitlatec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -824,7 +1091,10 @@
   },
   {
     "id": "Q25405424",
-    "label": "Guaimas",
+    "label": {
+      "es": "Guaimas",
+      "en": "Guaimas"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -833,7 +1103,10 @@
   },
   {
     "id": "Q7232733",
-    "label": "Inmigración portuguesa en México",
+    "label": {
+      "es": "Inmigración portuguesa en México",
+      "en": "Portuguese immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -843,7 +1116,10 @@
   },
   {
     "id": "Q3307681",
-    "label": "Mexica",
+    "label": {
+      "es": "Mexica",
+      "en": "Mexica"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -852,7 +1128,10 @@
   },
   {
     "id": "Q924646",
-    "label": "Inmigración coreana en México",
+    "label": {
+      "es": "Inmigración coreana en México",
+      "en": "Koreans in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -862,7 +1141,10 @@
   },
   {
     "id": "Q2664567",
-    "label": "Kiliwa",
+    "label": {
+      "es": "Kiliwa",
+      "en": "Kiliwa people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -871,7 +1153,10 @@
   },
   {
     "id": "Q928333",
-    "label": "Inmigración española en México",
+    "label": {
+      "es": "Inmigración española en México",
+      "en": "Spaniards in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -880,7 +1165,10 @@
   },
   {
     "id": "Q12642374",
-    "label": "Soba",
+    "label": {
+      "es": "Soba",
+      "en": "Soba"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -889,7 +1177,10 @@
   },
   {
     "id": "Q5393915",
-    "label": "inmigración nórdica en México",
+    "label": {
+      "es": "inmigración nórdica en México",
+      "en": "Nordic immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -898,7 +1189,10 @@
   },
   {
     "id": "Q131607850",
-    "label": "El Sur Resiste",
+    "label": {
+      "es": "El Sur Resiste",
+      "en": "El Sur Resiste"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -909,7 +1203,10 @@
   },
   {
     "id": "Q7406499",
-    "label": "Inmigración salvadoreña en México",
+    "label": {
+      "es": "Inmigración salvadoreña en México",
+      "en": "Salvadoran immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -918,7 +1215,10 @@
   },
   {
     "id": "Q28503175",
-    "label": "Inmigración alemana en Honduras",
+    "label": {
+      "es": "Inmigración alemana en Honduras",
+      "en": "German Hondurans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -928,7 +1228,10 @@
   },
   {
     "id": "Q5448620",
-    "label": "Inmigración filipina en México",
+    "label": {
+      "es": "Inmigración filipina en México",
+      "en": "Filipino immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -938,7 +1241,10 @@
   },
   {
     "id": "Q1675074",
-    "label": "Inmigración italiana en México",
+    "label": {
+      "es": "Inmigración italiana en México",
+      "en": "Italian immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -948,7 +1254,10 @@
   },
   {
     "id": "Q2143064",
-    "label": "Kumiai",
+    "label": {
+      "es": "Kumiai",
+      "en": "Kumeyaay people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -957,7 +1266,10 @@
   },
   {
     "id": "Q18223618",
-    "label": "Inmigración armenia en México",
+    "label": {
+      "es": "Inmigración armenia en México",
+      "en": "Armenians in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -967,7 +1279,10 @@
   },
   {
     "id": "Q11953802",
-    "label": "Q11953802",
+    "label": {
+      "es": "txontals de Tabasco",
+      "en": "txontals de Tabasco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -976,7 +1291,10 @@
   },
   {
     "id": "Q3514796",
-    "label": "Tojolabal people",
+    "label": {
+      "es": "Tojolabal people",
+      "en": "Tojolabal people"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -985,7 +1303,10 @@
   },
   {
     "id": "Q5502256",
-    "label": "Inmigración francesa en México",
+    "label": {
+      "es": "Inmigración francesa en México",
+      "en": "French immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -995,7 +1316,10 @@
   },
   {
     "id": "Q6432058",
-    "label": "Inmigración coreana en Guatemala",
+    "label": {
+      "es": "Inmigración coreana en Guatemala",
+      "en": "Koreans in Guatemala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1004,7 +1328,10 @@
   },
   {
     "id": "Q18354676",
-    "label": "Mexicanos asiáticos",
+    "label": {
+      "es": "Mexicanos asiáticos",
+      "en": "Asian Mexicans"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1013,7 +1340,10 @@
   },
   {
     "id": "Q18357154",
-    "label": "inmigración alemana en Guatemala",
+    "label": {
+      "es": "inmigración alemana en Guatemala",
+      "en": "German immigration to Guatemala"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1024,7 +1354,10 @@
   },
   {
     "id": "Q18418478",
-    "label": "Inmigración catalana en México",
+    "label": {
+      "es": "Inmigración catalana en México",
+      "en": "Catalonian immigration to Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1033,7 +1366,10 @@
   },
   {
     "id": "Q6463237",
-    "label": "La Jolla Complex",
+    "label": {
+      "es": "La Jolla Complex",
+      "en": "La Jolla Complex"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1042,7 +1378,10 @@
   },
   {
     "id": "Q12627529",
-    "label": "Balamihá",
+    "label": {
+      "es": "Balamihá",
+      "en": "Balamihá"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1051,7 +1390,10 @@
   },
   {
     "id": "Q12630782",
-    "label": "Eudeve",
+    "label": {
+      "es": "Eudeve",
+      "en": "Eudeve"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1060,7 +1402,10 @@
   },
   {
     "id": "Q12631580",
-    "label": "Gocoyome",
+    "label": {
+      "es": "Gocoyome",
+      "en": "Gocoyome"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1069,7 +1414,10 @@
   },
   {
     "id": "Q12632320",
-    "label": "Hizo",
+    "label": {
+      "es": "Hizo",
+      "en": "Hizo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1078,7 +1426,10 @@
   },
   {
     "id": "Q429921",
-    "label": "rarámuris",
+    "label": {
+      "es": "rarámuris",
+      "en": "Rarámuri"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1087,7 +1438,10 @@
   },
   {
     "id": "Q12638353",
-    "label": "Nihaib",
+    "label": {
+      "es": "Nihaib",
+      "en": "Nihaib"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1096,7 +1450,10 @@
   },
   {
     "id": "Q12638765",
-    "label": "Ocuilteco",
+    "label": {
+      "es": "Ocuilteco",
+      "en": "Ocuilteco"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1105,7 +1462,10 @@
   },
   {
     "id": "Q16110762",
-    "label": "Pima Bajo",
+    "label": {
+      "es": "Pima Bajo",
+      "en": "Pima Bajo"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1114,7 +1474,10 @@
   },
   {
     "id": "Q12642921",
-    "label": "Subinha",
+    "label": {
+      "es": "Subinha",
+      "en": "Subinha"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1123,7 +1486,10 @@
   },
   {
     "id": "Q12643401",
-    "label": "Tegui",
+    "label": {
+      "es": "Tegui",
+      "en": "Tegui"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1132,7 +1498,10 @@
   },
   {
     "id": "Q12643456",
-    "label": "Tepoca",
+    "label": {
+      "es": "Tepoca",
+      "en": "Tepoca"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1141,7 +1510,10 @@
   },
   {
     "id": "Q12645456",
-    "label": "Yécora",
+    "label": {
+      "es": "Yécora",
+      "en": "Yécora"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1150,7 +1522,10 @@
   },
   {
     "id": "Q5555720",
-    "label": "Inmigración uruguaya en México",
+    "label": {
+      "es": "Inmigración uruguaya en México",
+      "en": "Uruguayans in Mexico"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1159,7 +1534,10 @@
   },
   {
     "id": "Q6826131",
-    "label": "inmigración mexicana en el Reino Unido",
+    "label": {
+      "es": "inmigración mexicana en el Reino Unido",
+      "en": "Mexicans in the United Kingdom"
+    },
     "start": null,
     "end": null,
     "instanceOf": [
@@ -1169,7 +1547,10 @@
   },
   {
     "id": "Q116795888",
-    "label": "civilización teotihuacana",
+    "label": {
+      "es": "civilización teotihuacana",
+      "en": "Teotihuacan civilization"
+    },
     "start": 1,
     "end": 700,
     "instanceOf": [
@@ -1183,7 +1564,10 @@
   },
   {
     "id": "Q147401",
-    "label": "Pueblo zapoteco",
+    "label": {
+      "es": "Pueblo zapoteco",
+      "en": "Zapotec"
+    },
     "start": null,
     "end": null,
     "instanceOf": [

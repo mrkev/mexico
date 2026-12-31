@@ -3,7 +3,8 @@ import { Toggle } from "../components/ui/toggle";
 import citiesData from "../data/cities.json";
 import nationsData from "../data/nations.json";
 import peoplesData from "../data/peoples.json";
-import { Entity, formatYear, LayerKey, LAYERS } from "../historia";
+import { Entity, LAYER_KEYS, LayerKey } from "../historia";
+import { useLang } from "../i18n";
 
 // Cached offline by scripts/fetch-historia.ts (`pnpm --filter site fetch:historia`).
 const DATA: Record<LayerKey, Entity[]> = {
@@ -29,6 +30,8 @@ function wikidataUrl(id: string) {
 // a shared linear year axis, coloured by layer. Entities with only a start get
 // a short marker.
 function Timeline({ items }: { items: Tagged[] }) {
+  const { lang, t } = useLang();
+  const formatYear = t.historia.year;
   const min = Math.min(...items.map((p) => p.start as number));
   const max = Math.max(...items.map((p) => (p.end ?? p.start) as number));
   const span = max - min || 1;
@@ -41,13 +44,13 @@ function Timeline({ items }: { items: Tagged[] }) {
   return (
     <div className="flex flex-col gap-1">
       <div className="relative h-5 text-xs text-gray-400 border-b border-gray-700">
-        {ticks.map((t) => (
+        {ticks.map((year) => (
           <span
-            key={t}
+            key={year}
             className="absolute -translate-x-1/2 whitespace-nowrap"
-            style={{ left: `${pct(t)}%` }}
+            style={{ left: `${pct(year)}%` }}
           >
-            {formatYear(t)}
+            {formatYear(year)}
           </span>
         ))}
       </div>
@@ -62,7 +65,7 @@ function Timeline({ items }: { items: Tagged[] }) {
             <div
               className={`absolute top-0.5 h-5 rounded flex items-center ${COLORS[p.kind].bar}`}
               style={{ left: `${left}%`, width: `${width}%`, minWidth: 4 }}
-              title={`${p.label}: ${formatYear(start)}${
+              title={`${p.label[lang]}: ${formatYear(start)}${
                 p.end != null ? ` – ${formatYear(end)}` : ""
               }`}
             >
@@ -72,7 +75,7 @@ function Timeline({ items }: { items: Tagged[] }) {
                 rel="noreferrer"
                 className="text-xs text-white px-1 whitespace-nowrap"
               >
-                {p.label}
+                {p.label[lang]}
               </a>
             </div>
           </div>
@@ -83,14 +86,15 @@ function Timeline({ items }: { items: Tagged[] }) {
 }
 
 export function Historia() {
+  const { lang, t } = useLang();
   const [visible, setVisible] = useState<Record<LayerKey, boolean>>({
     peoples: true,
     nations: true,
     cities: true,
   });
 
-  const shown: Tagged[] = LAYERS.flatMap((l) =>
-    visible[l.key] ? DATA[l.key].map((e) => ({ ...e, kind: l.key })) : []
+  const shown: Tagged[] = LAYER_KEYS.flatMap((key) =>
+    visible[key] ? DATA[key].map((e) => ({ ...e, kind: key })) : []
   );
   const dated = shown
     .filter((p) => p.start != null)
@@ -99,49 +103,49 @@ export function Historia() {
   return (
     <div className="flex flex-col gap-6 px-6 py-4 w-full overflow-auto">
       <div className="flex items-center gap-3 flex-wrap">
-        <h1 className="text-2xl">Historia</h1>
-        {LAYERS.map((l) => (
+        <h1 className="text-2xl">{t.historia.title}</h1>
+        {LAYER_KEYS.map((key) => (
           <Toggle
-            key={l.key}
+            key={key}
             variant="outline"
             size="sm"
-            pressed={visible[l.key]}
+            pressed={visible[key]}
             onPressedChange={(on) =>
-              setVisible((prev) => ({ ...prev, [l.key]: on }))
+              setVisible((prev) => ({ ...prev, [key]: on }))
             }
           >
             <span
-              className={`inline-block w-2.5 h-2.5 rounded-sm ${COLORS[l.key].dot}`}
+              className={`inline-block w-2.5 h-2.5 rounded-sm ${COLORS[key].dot}`}
             />
-            {l.label} ({DATA[l.key].length})
+            {t.historia.layers[key]} ({DATA[key].length})
           </Toggle>
         ))}
       </div>
 
       {dated.length > 0 && (
         <section className="flex flex-col gap-2">
-          <h2 className="text-lg">Timeline ({dated.length})</h2>
+          <h2 className="text-lg">{t.historia.timeline} ({dated.length})</h2>
           <Timeline items={dated} />
         </section>
       )}
 
-      {LAYERS.map((l) => {
-        if (!visible[l.key]) {
+      {LAYER_KEYS.map((key) => {
+        if (!visible[key]) {
           return null;
         }
-        const undated = DATA[l.key]
+        const undated = DATA[key]
           .filter((p) => p.start == null)
-          .sort((a, b) => a.label.localeCompare(b.label));
+          .sort((a, b) => a.label[lang].localeCompare(b.label[lang], lang));
         if (undated.length === 0) {
           return null;
         }
         return (
-          <section key={l.key} className="flex flex-col gap-2">
+          <section key={key} className="flex flex-col gap-2">
             <h2 className="text-lg flex items-center gap-2">
               <span
-                className={`inline-block w-2.5 h-2.5 rounded-sm ${COLORS[l.key].dot}`}
+                className={`inline-block w-2.5 h-2.5 rounded-sm ${COLORS[key].dot}`}
               />
-              {l.label} — no dates yet ({undated.length})
+              {t.historia.layers[key]} — {t.historia.noDates} ({undated.length})
             </h2>
             <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
               {undated.map((p) => (
@@ -152,7 +156,7 @@ export function Historia() {
                     rel="noreferrer"
                     className="hover:underline"
                   >
-                    {p.label}
+                    {p.label[lang]}
                   </a>
                 </li>
               ))}

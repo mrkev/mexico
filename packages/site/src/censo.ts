@@ -54,26 +54,27 @@ export type CensoData = { type: "FeatureCollection"; features: Ageb[] };
 
 export const municipioCode = (cvegeo: string) => cvegeo.slice(2, 5);
 
-type Indicator = {
-  key: string;
-  label: string;
-  description: string;
+export type IndicatorKey =
+  | "schooling"
+  | "internet"
+  | "computer"
+  | "car"
+  | "noHealthcare"
+  | "children"
+  | "seniors"
+  | "vacant";
+
+/** Labels and descriptions are in i18n.ts. */
+export type Indicator = {
+  key: IndicatorKey;
   /** Value is scale * numerator / denominator, so areas can be aggregated. */
   num: (p: AgebProps) => number | null;
   den: Column;
   unit: "%" | "years";
 };
 
-const share = (
-  key: string,
-  label: string,
-  description: string,
-  num: Column,
-  den: Column
-): Indicator => ({
+const share = (key: IndicatorKey, num: Column, den: Column): Indicator => ({
   key,
-  label,
-  description,
   num: (p) => p[num],
   den,
   unit: "%",
@@ -82,8 +83,6 @@ const share = (
 export const INDICATORS: readonly Indicator[] = [
   {
     key: "schooling",
-    label: "Years of schooling",
-    description: "Average years of school completed, people 15 and older",
     // INEGI publishes the average; undo it so averages can be re-weighted.
     num: (p) =>
       p.schooling == null || p.pop15plus == null
@@ -92,55 +91,13 @@ export const INDICATORS: readonly Indicator[] = [
     den: "pop15plus",
     unit: "years",
   },
-  share(
-    "internet",
-    "Internet at home",
-    "Share of occupied homes with internet",
-    "homesInternet",
-    "homesSurveyed"
-  ),
-  share(
-    "computer",
-    "Computer at home",
-    "Share of occupied homes with a computer, laptop or tablet",
-    "homesComputer",
-    "homesSurveyed"
-  ),
-  share(
-    "car",
-    "Car at home",
-    "Share of occupied homes with a car or pickup truck",
-    "homesCar",
-    "homesSurveyed"
-  ),
-  share(
-    "noHealthcare",
-    "No health coverage",
-    "Share of people not affiliated with any public or private health service",
-    "noHealthcare",
-    "pop"
-  ),
-  share(
-    "children",
-    "Children (0–14)",
-    "Share of people aged 0 to 14",
-    "pop0to14",
-    "pop"
-  ),
-  share(
-    "seniors",
-    "Seniors (65+)",
-    "Share of people aged 65 and older",
-    "pop65plus",
-    "pop"
-  ),
-  share(
-    "vacant",
-    "Vacant homes",
-    "Share of private homes that are unoccupied (excludes temporary-use homes)",
-    "homesVacant",
-    "homes"
-  ),
+  share("internet", "homesInternet", "homesSurveyed"),
+  share("computer", "homesComputer", "homesSurveyed"),
+  share("car", "homesCar", "homesSurveyed"),
+  share("noHealthcare", "noHealthcare", "pop"),
+  share("children", "pop0to14", "pop"),
+  share("seniors", "pop65plus", "pop"),
+  share("vacant", "homesVacant", "homes"),
 ];
 
 /**
@@ -165,13 +122,6 @@ export function valueOf(
     return null;
   }
   return (indicator.unit === "%" ? 100 : 1) * (num / den);
-}
-
-export function formatValue(indicator: Indicator, value: number | null) {
-  if (value == null) {
-    return "No data";
-  }
-  return `${value.toFixed(1)}${indicator.unit === "%" ? "%" : " years"}`;
 }
 
 /** Upper bounds splitting `values` into `n` equally-sized classes (n - 1 of them). */
