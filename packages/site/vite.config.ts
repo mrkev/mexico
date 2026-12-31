@@ -7,6 +7,9 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
+    // marked-subbable is linked from a sibling repo with its own node_modules;
+    // without this the build bundles a second React and its hooks crash.
+    dedupe: ["react", "react-dom"],
     alias: {
       "@": `${import.meta.dirname}/src`,
     },
