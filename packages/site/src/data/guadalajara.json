@@ -1,0 +1,4184 @@
+{
+  "guadalajara": [
+    {
+      "id": "Q140053223",
+      "label": "Q140053223",
+      "instanceOf": [
+        "restaurant"
+      ],
+      "coord": [
+        20.682944444,
+        -103.365194444
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Xokol"
+    },
+    {
+      "id": "Q25058642",
+      "label": "1998 Junior World Boxing Championships",
+      "instanceOf": [
+        "sports season"
+      ],
+      "coord": [
+        20.644328,
+        -103.368908
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/1998_Junior_World_Boxing_Championships"
+    },
+    {
+      "id": "Q109631605",
+      "label": "Plaza Tapatía",
+      "instanceOf": [
+        "square"
+      ],
+      "coord": [
+        20.677,
+        -103.3409
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_Tapat%C3%ADa"
+    },
+    {
+      "id": "Q108770245",
+      "label": "Statue of Christopher Columbus",
+      "instanceOf": [
+        "statue"
+      ],
+      "coord": [
+        20.695833333,
+        -103.373055555
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Statue_of_Christopher_Columbus,_Guadalajara"
+    },
+    {
+      "id": "Q108584069",
+      "label": "Statue of José Clemente Orozco",
+      "instanceOf": [
+        "statue"
+      ],
+      "coord": [
+        20.677583333,
+        -103.347333333
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Statue_of_Jos%C3%A9_Clemente_Orozco_(Centro,_Guadalajara)"
+    },
+    {
+      "id": "Q5485857",
+      "label": "18 de Marzo",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6381,
+        -103.377
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_18_de_Marzo"
+    },
+    {
+      "id": "Q133890839",
+      "label": "Alcalde",
+      "instanceOf": [
+        "restaurant"
+      ],
+      "coord": [
+        20.679388888,
+        -103.389777777
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Alcalde_(restaurant)"
+    },
+    {
+      "id": "Q123246053",
+      "label": "Antimonumenta",
+      "instanceOf": [
+        "bench",
+        "sculpture",
+        "monument",
+        "memorial"
+      ],
+      "coord": [
+        20.67742087,
+        -103.346708323
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Antimonumenta_(Banca_Roja)"
+    },
+    {
+      "id": "Q109658365",
+      "label": "Antimonumenta",
+      "instanceOf": [
+        "sculpture",
+        "memorial"
+      ],
+      "coord": [
+        20.676019,
+        -103.347267
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Antimonumenta_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Antimonumenta_(Guadalajara)"
+    },
+    {
+      "id": "Q119260365",
+      "label": "Antimonumento 5J",
+      "instanceOf": [
+        "sculpture",
+        "memorial"
+      ],
+      "coord": [
+        20.676111111,
+        -103.347222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Antimonumento_5J",
+      "enArticle": "https://en.wikipedia.org/wiki/Antimonumento_5J"
+    },
+    {
+      "id": "Q1577816",
+      "label": "Arcos de Guadalajara",
+      "instanceOf": [
+        "monument"
+      ],
+      "coord": [
+        20.674447,
+        -103.384798
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Arcos_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Arcos_de_Guadalajara"
+    },
+    {
+      "id": "Q4788916",
+      "label": "Arena VFG",
+      "instanceOf": [
+        "arena"
+      ],
+      "coord": [
+        20.467222,
+        -103.263333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Arena_VFG",
+      "enArticle": "https://en.wikipedia.org/wiki/Arena_VFG"
+    },
+    {
+      "id": "Q113020360",
+      "label": "Avenida Chapultepec",
+      "instanceOf": [
+        "street"
+      ],
+      "coord": [
+        20.674472222,
+        -103.368666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Avenida_Chapultepec_(Guadalajara)"
+    },
+    {
+      "id": "Q5713684",
+      "label": "Avenida Gobernador Luis Gonzalo Curiel",
+      "instanceOf": [
+        "street"
+      ],
+      "coord": [
+        20.6392071,
+        -103.3555552
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Avenida_Gobernador_Luis_Curiel"
+    },
+    {
+      "id": "Q5720875",
+      "label": "Barrio San Juan de Dios",
+      "instanceOf": [
+        "neighborhood"
+      ],
+      "coord": [
+        20.675938888,
+        -103.337725
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Barrio_San_Juan_(Guadalajara)"
+    },
+    {
+      "id": "Q112867720",
+      "label": "Basílica de San Felipe Neri",
+      "instanceOf": [
+        "minor basilica"
+      ],
+      "coord": [
+        20.67971,
+        -103.35116
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Felipe_Neri"
+    },
+    {
+      "id": "Q97932798",
+      "label": "Biblioteca Iberoamericana Octavio Paz",
+      "instanceOf": [
+        "library"
+      ],
+      "coord": [
+        20.67565,
+        -103.348488888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Biblioteca_Iberoamericana_Octavio_Paz"
+    },
+    {
+      "id": "Q123289906",
+      "label": "Café Treve",
+      "instanceOf": [
+        "café",
+        "business"
+      ],
+      "coord": [
+        20.6754,
+        -103.352263888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Caf%C3%A9_Treve"
+    },
+    {
+      "id": "Q5741609",
+      "label": "Calzada Independencia",
+      "instanceOf": [
+        "street"
+      ],
+      "coord": [
+        20.66238,
+        -103.34874
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Calzada_Independencia"
+    },
+    {
+      "id": "Q111721632",
+      "label": "Casa Museo López Portillo",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67928,
+        -103.34677
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Casa_Museo_L%C3%B3pez_Portillo"
+    },
+    {
+      "id": "Q5643720",
+      "label": "Centro Histórico de Guadalajara",
+      "instanceOf": [
+        "neighborhood"
+      ],
+      "coord": [
+        20.676111111,
+        -103.346666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Centro,_Guadalajara"
+    },
+    {
+      "id": "Q5761365",
+      "label": "Centro Magno",
+      "instanceOf": [
+        "shopping center"
+      ],
+      "coord": [
+        20.67399722,
+        -103.3807972
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_Magno"
+    },
+    {
+      "id": "Q109424202",
+      "label": "Centro Médico Nacional de Occidente",
+      "instanceOf": [
+        "hospital"
+      ],
+      "coord": [
+        20.68356,
+        -103.32811
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_M%C3%A9dico_Nacional_de_Occidente"
+    },
+    {
+      "id": "Q6156702",
+      "label": "Centro Universitario UTEG",
+      "instanceOf": [
+        "academic institution"
+      ],
+      "coord": [
+        20.6537,
+        -103.34607
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_Universitario_UTEG"
+    },
+    {
+      "id": "Q5014672",
+      "label": "Centro Universitario de Arte Arquitectura y Diseño",
+      "instanceOf": [
+        "academic department"
+      ],
+      "coord": [
+        20.74011111,
+        -103.31230556
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_Universitario_de_Arte_Arquitectura_y_Dise%C3%B1o",
+      "enArticle": "https://en.wikipedia.org/wiki/CUAAD"
+    },
+    {
+      "id": "Q5014677",
+      "label": "Centro Universitario de Ciencias Exactas e Ingenierías",
+      "instanceOf": [
+        "academic institution"
+      ],
+      "coord": [
+        20.656944444,
+        -103.325333333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Centro_Universitario_de_Ciencias_Exactas_e_Ingenier%C3%ADas",
+      "enArticle": "https://en.wikipedia.org/wiki/CUCEI"
+    },
+    {
+      "id": "Q5782578",
+      "label": "Condominio Guadalajara",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.6642,
+        -103.34966
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Condominio_Guadalajara"
+    },
+    {
+      "id": "Q5791935",
+      "label": "Cristóbal de Oñate (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "underground railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6676,
+        -103.313
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Crist%C3%B3bal_de_O%C3%B1ate"
+    },
+    {
+      "id": "Q5811807",
+      "label": "División del Norte (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.7073,
+        -103.355
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Divisi%C3%B3n_del_Norte_(Guadalajara)"
+    },
+    {
+      "id": "Q115798817",
+      "label": "Edificio Camarena",
+      "instanceOf": [
+        "judiciary"
+      ],
+      "coord": [
+        20.67647,
+        -103.34421
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Edificio_Camarena"
+    },
+    {
+      "id": "Q7240625",
+      "label": "Escuela Preparatoria de Jalisco",
+      "instanceOf": [
+        "university-preparatory school",
+        "school building"
+      ],
+      "coord": [
+        20.679833333,
+        -103.350527777
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Preparatoria_de_Jalisco",
+      "enArticle": "https://en.wikipedia.org/wiki/Preparatoria_Jalisco"
+    },
+    {
+      "id": "Q5839902",
+      "label": "España",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6214,
+        -103.389
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Espa%C3%B1a"
+    },
+    {
+      "id": "Q6395329",
+      "label": "Estación Belisario Domínguez",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6727,
+        -103.332
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Belisario_Dom%C3%ADnguez"
+    },
+    {
+      "id": "Q28173779",
+      "label": "Estación CUCEI",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.659642,
+        -103.324031
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_CUCEI",
+      "enArticle": "https://en.wikipedia.org/wiki/CUCEI_metro_station"
+    },
+    {
+      "id": "Q25412415",
+      "label": "Estación Circunvalación Country",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.70646667,
+        -103.36601389
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Circunvalaci%C3%B3n_Country",
+      "enArticle": "https://en.wikipedia.org/wiki/Circunvalaci%C3%B3n_Country_metro_station"
+    },
+    {
+      "id": "Q28155506",
+      "label": "Estación Guadalajara Centro",
+      "instanceOf": [
+        "railway station",
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.676194,
+        -103.347394
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Guadalajara_Centro",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Centro_metro_station"
+    },
+    {
+      "id": "Q28171375",
+      "label": "Estación Independencia",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.67095,
+        -103.34467
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Independencia_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Independencia_metro_station_(Guadalajara)"
+    },
+    {
+      "id": "Q5816925",
+      "label": "Estación Juárez",
+      "instanceOf": [
+        "railway station",
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.674722,
+        -103.354722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Ju%C3%A1rez",
+      "enArticle": "https://en.wikipedia.org/wiki/Ju%C3%A1rez_light_rail_station"
+    },
+    {
+      "id": "Q28147653",
+      "label": "Estación La Normal (CETRAM)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.69511,
+        -103.34871
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_La_Normal",
+      "enArticle": "https://en.wikipedia.org/wiki/La_Normal_metro_station"
+    },
+    {
+      "id": "Q6066397",
+      "label": "Estación Patria",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6268,
+        -103.385
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Patria"
+    },
+    {
+      "id": "Q25412410",
+      "label": "Estación Plaza Patria",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.712142,
+        -103.374867
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Plaza_Patria",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_Patria_metro_station"
+    },
+    {
+      "id": "Q28173256",
+      "label": "Estación Plaza de la Bandera",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.665131,
+        -103.332725
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Plaza_de_la_Bandera",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_de_la_Bandera_metro_station"
+    },
+    {
+      "id": "Q28174107",
+      "label": "Estación Revolución",
+      "instanceOf": [
+        "railway station"
+      ],
+      "coord": [
+        20.650969,
+        -103.310275
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Revoluci%C3%B3n",
+      "enArticle": "https://en.wikipedia.org/wiki/Revoluci%C3%B3n_metro_station_(Guadalajara)"
+    },
+    {
+      "id": "Q28174665",
+      "label": "Estación Río Nilo",
+      "instanceOf": [
+        "railway station"
+      ],
+      "coord": [
+        20.644789,
+        -103.304111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_R%C3%ADo_Nilo",
+      "enArticle": "https://en.wikipedia.org/wiki/R%C3%ADo_Nilo_metro_station"
+    },
+    {
+      "id": "Q28154960",
+      "label": "Estación Santuario",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.684044,
+        -103.347867
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Santuario",
+      "enArticle": "https://en.wikipedia.org/wiki/Santuario_metro_station"
+    },
+    {
+      "id": "Q6157387",
+      "label": "Estación Urdaneta",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6431,
+        -103.373
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Urdaneta"
+    },
+    {
+      "id": "Q112617746",
+      "label": "Estación de Ferrocarriles de Guadalajara",
+      "instanceOf": [
+        "station building"
+      ],
+      "coord": [
+        20.6563,
+        -103.3521
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Guadalajara_(M%C3%A9xico)",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_railway_station_(Mexico)"
+    },
+    {
+      "id": "Q6174151",
+      "label": "Estación Ávila Camacho",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6987,
+        -103.355
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_%C3%81vila_Camacho",
+      "enArticle": "https://en.wikipedia.org/wiki/%C3%81vila_Camacho_metro_station"
+    },
+    {
+      "id": "Q1163984",
+      "label": "Estadio Felipe Martínez Sandoval",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.66834,
+        -103.327832
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Felipe_Mart%C3%ADnez_Sandoval",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Felipe_Mart%C3%ADnez_Sandoval"
+    },
+    {
+      "id": "Q1346716",
+      "label": "Estadio Jalisco",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.705,
+        -103.328139
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Jalisco",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "id": "Q106489845",
+      "label": "Estadio Municipal de Guadalajara",
+      "instanceOf": [
+        "stadium",
+        "sports venue",
+        "venue"
+      ],
+      "coord": [
+        20.662722222,
+        -103.344972222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Municipal_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Municipal_(Guadalajara)"
+    },
+    {
+      "id": "Q377665",
+      "label": "Explosiones de Guadalajara de 1992",
+      "instanceOf": [
+        "disaster",
+        "gas explosion"
+      ],
+      "coord": [
+        20.671388888,
+        -103.356666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Explosiones_de_Guadalajara_de_1992",
+      "enArticle": "https://en.wikipedia.org/wiki/1992_Guadalajara_explosions"
+    },
+    {
+      "id": "Q108583763",
+      "label": "Fuente La alegría de los niños",
+      "instanceOf": [
+        "sculpture",
+        "fountain"
+      ],
+      "coord": [
+        20.676722222,
+        -103.342944444
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Fuente_de_los_Ni%C3%B1os_Miones"
+    },
+    {
+      "id": "Q110123519",
+      "label": "Glorieta de las y los desaparecidos",
+      "instanceOf": [
+        "sculpture",
+        "monument",
+        "memorial"
+      ],
+      "coord": [
+        20.6668293,
+        -103.3685865
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Glorieta_de_las_y_los_desaparecidos",
+      "enArticle": "https://en.wikipedia.org/wiki/Monumento_a_los_Ni%C3%B1os_H%C3%A9roes_(Guadalajara)"
+    },
+    {
+      "id": "Q9022",
+      "label": "Guadalajara",
+      "instanceOf": [
+        "global city",
+        "metropolis",
+        "big city",
+        "state capital",
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.676388888,
+        -103.342222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara"
+    },
+    {
+      "id": "Q28416",
+      "label": "Hospicio Cabañas",
+      "instanceOf": [
+        "hospice",
+        "former hospital"
+      ],
+      "coord": [
+        20.676897222,
+        -103.337333333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hospicio_Caba%C3%B1as",
+      "enArticle": "https://en.wikipedia.org/wiki/Hospicio_Caba%C3%B1as"
+    },
+    {
+      "id": "Q5903456",
+      "label": "Hotel Riu Plaza Guadalajara",
+      "instanceOf": [
+        "hotel"
+      ],
+      "coord": [
+        20.66564,
+        -103.39358
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hotel_Riu_Plaza_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Hotel_Riu_Plaza_Guadalajara"
+    },
+    {
+      "id": "Q131157129",
+      "label": "Impronta Casa Editora",
+      "instanceOf": [
+        "small press",
+        "printing company"
+      ],
+      "coord": [
+        20.670666666,
+        -103.355755555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Impronta_Casa_Editora"
+    },
+    {
+      "id": "Q107966210",
+      "label": "Incendio del Teatro Cine Montes en Guadalajara",
+      "instanceOf": [
+        "conflagration",
+        "structure fire"
+      ],
+      "coord": [
+        20.68228,
+        -103.353002
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Incendio_del_Teatro_Cine_Montes_en_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Montes_Movie_Theater_fire"
+    },
+    {
+      "id": "Q123757524",
+      "label": "Instituto Jalisciense de Antropología e Historia",
+      "instanceOf": [
+        "government agency"
+      ],
+      "coord": [
+        20.67245,
+        -103.35822
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Instituto_Jalisciense_de_Antropolog%C3%ADa_e_Historia"
+    },
+    {
+      "id": "Q5921876",
+      "label": "Isla Raza (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6327,
+        -103.381
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Isla_Raza"
+    },
+    {
+      "id": "Q5962074",
+      "label": "La Aurora (estación del Tren Ligero de Guadalajara) SITEUR",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6625,
+        -103.286
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_La_Aurora_(Guadalajara)"
+    },
+    {
+      "id": "Q5964364",
+      "label": "La Minerva",
+      "instanceOf": [
+        "statue"
+      ],
+      "coord": [
+        20.674388888,
+        -103.387388888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Glorieta_La_Minerva",
+      "enArticle": "https://en.wikipedia.org/wiki/Statue_of_Minerva,_Guadalajara"
+    },
+    {
+      "id": "Q5979585",
+      "label": "Los Colomos",
+      "instanceOf": [
+        "urban park"
+      ],
+      "coord": [
+        20.707777777,
+        -103.392888888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Los_Colomos"
+    },
+    {
+      "id": "Q5985920",
+      "label": "Línea 1 del Tren Eléctrico Urbano de Guadalajara",
+      "instanceOf": [
+        "light rail system line"
+      ],
+      "coord": [
+        20.73805833,
+        -103.34956944
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/L%C3%ADnea_1_del_Tren_El%C3%A9ctrico_Urbano_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Line_1_(Sistema_de_Tren_El%C3%A9ctrico_Urbano)"
+    },
+    {
+      "id": "Q5986178",
+      "label": "Línea 2 del Tren Eléctrico Urbano de Guadalajara",
+      "instanceOf": [
+        "light rail system line"
+      ],
+      "coord": [
+        20.67489444,
+        -103.35514722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/L%C3%ADnea_2_del_Tren_El%C3%A9ctrico_Urbano_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Line_2_(Sistema_de_Tren_El%C3%A9ctrico_Urbano)"
+    },
+    {
+      "id": "Q25408631",
+      "label": "Mercado Corona",
+      "instanceOf": [
+        "market",
+        "built structure"
+      ],
+      "coord": [
+        20.677727777,
+        -103.349313888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Mercado_Corona"
+    },
+    {
+      "id": "Q7414633",
+      "label": "Mercado San Juan de Dios",
+      "instanceOf": [
+        "market",
+        "marketplace",
+        "built structure"
+      ],
+      "coord": [
+        20.675555555,
+        -103.34
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Mercado_San_Juan_de_Dios",
+      "enArticle": "https://en.wikipedia.org/wiki/San_Juan_de_Dios_Market"
+    },
+    {
+      "id": "Q9032125",
+      "label": "Mexicaltzingo (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6668,
+        -103.355
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Mexicaltzingo_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Mexicaltzingo_light_rail_station"
+    },
+    {
+      "id": "Q6012282",
+      "label": "Mezquitán (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6914,
+        -103.354
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Mezquit%C3%A1n"
+    },
+    {
+      "id": "Q42908056",
+      "label": "Museo Cabañas",
+      "instanceOf": [
+        "museum",
+        "art museum"
+      ],
+      "coord": [
+        20.67655,
+        -103.3376
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Instituto_Cultural_Caba%C3%B1as"
+    },
+    {
+      "id": "Q583726",
+      "label": "Museo Guggenheim de Guadalajara",
+      "instanceOf": [
+        "museum",
+        "building"
+      ],
+      "coord": [
+        20.666666666,
+        -103.35
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_Guggenheim_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Guggenheim_Guadalajara"
+    },
+    {
+      "id": "Q2917489",
+      "label": "Museo Regional de Guadalajara",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67772,
+        -103.34632
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_Regional_de_Guadalajara"
+    },
+    {
+      "id": "Q25415046",
+      "label": "Museo de Cera",
+      "instanceOf": [
+        "museum",
+        "wax museum"
+      ],
+      "coord": [
+        20.67656,
+        -103.34517
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Cera_(Guadalajara)"
+    },
+    {
+      "id": "Q24579036",
+      "label": "Museo de Paleontología de Guadalajara",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.6591,
+        -103.34628
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Paleontolog%C3%ADa_de_Guadalajara"
+    },
+    {
+      "id": "Q25414980",
+      "label": "Museo de la Ciudad",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67808,
+        -103.35212
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_la_Ciudad_de_Guadalajara"
+    },
+    {
+      "id": "Q111407666",
+      "label": "Museo de las Artes Populares de Jalisco",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67932,
+        -103.34619
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_las_Artes_Populares_de_Jalisco"
+    },
+    {
+      "id": "Q24532749",
+      "label": "Museo de las Artes Universidad de Guadalajara",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67428,
+        -103.35893
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_las_Artes_Universidad_de_Guadalajara"
+    },
+    {
+      "id": "Q24511075",
+      "label": "Museo del Periodismo y las Artes Gráficas",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.67996,
+        -103.3478
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_del_Periodismo_y_las_Artes_Gr%C3%A1ficas"
+    },
+    {
+      "id": "Q18596023",
+      "label": "Nueva Central Camionera",
+      "instanceOf": [
+        "bus station"
+      ],
+      "coord": [
+        20.62204,
+        -103.28754
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Central_Camionera_de_Guadalajara"
+    },
+    {
+      "id": "Q6048020",
+      "label": "Oblatos (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "underground railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6704,
+        -103.323
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Oblatos"
+    },
+    {
+      "id": "Q13404246",
+      "label": "Orquesta Filarmónica de Jalisco",
+      "instanceOf": [
+        "orchestra"
+      ],
+      "coord": [
+        20.6770615,
+        -103.3444605
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Orquesta_Filarm%C3%B3nica_de_Jalisco",
+      "enArticle": "https://en.wikipedia.org/wiki/Orquesta_Filarm%C3%B3nica_de_Jalisco"
+    },
+    {
+      "id": "Q16615133",
+      "label": "Palacio Municipal de Guadalajara",
+      "instanceOf": [
+        "building",
+        "city hall"
+      ],
+      "coord": [
+        20.67763,
+        -103.34791
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palacio_Municipal_de_Guadalajara"
+    },
+    {
+      "id": "Q110284122",
+      "label": "Palacio de Gobierno de Jalisco",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.6762,
+        -103.3464
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palacio_de_Gobierno_de_Jalisco",
+      "enArticle": "https://en.wikipedia.org/wiki/Palacio_de_Gobierno_de_Jalisco"
+    },
+    {
+      "id": "Q60825592",
+      "label": "Palacio de Velasco",
+      "instanceOf": [
+        "palace"
+      ],
+      "coord": [
+        20.67557,
+        -103.34625
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palacio_de_Velasco_(Guadalajara)"
+    },
+    {
+      "id": "Q3936203",
+      "label": "Panteón de Belén",
+      "instanceOf": [
+        "museum",
+        "cemetery"
+      ],
+      "coord": [
+        20.6878,
+        -103.34535
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Pante%C3%B3n_de_Bel%C3%A9n",
+      "enArticle": "https://en.wikipedia.org/wiki/Pante%C3%B3n_de_Bel%C3%A9n"
+    },
+    {
+      "id": "Q115798982",
+      "label": "Panteón de Mezquitán",
+      "instanceOf": [
+        "cemetery"
+      ],
+      "coord": [
+        20.69108,
+        -103.35576
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Pante%C3%B3n_de_Mezquit%C3%A1n"
+    },
+    {
+      "id": "Q5660214",
+      "label": "Parque Agua Azul",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.659888888,
+        -103.348194444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Agua_Azul"
+    },
+    {
+      "id": "Q109941421",
+      "label": "Parque Alcalde",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.690833333,
+        -103.350555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Alcalde",
+      "enArticle": "https://en.wikipedia.org/wiki/Parque_Alcalde"
+    },
+    {
+      "id": "Q115799292",
+      "label": "Parque González Gallo",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.64804,
+        -103.33827
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Gonz%C3%A1lez_Gallo"
+    },
+    {
+      "id": "Q6062388",
+      "label": "Parque Mirador Independencia",
+      "instanceOf": [
+        "scenic viewpoint"
+      ],
+      "coord": [
+        20.741538888,
+        -103.310797222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Mirador_Independencia"
+    },
+    {
+      "id": "Q110094684",
+      "label": "Parque Morelos (Guadalajara)",
+      "instanceOf": [
+        "urban park"
+      ],
+      "coord": [
+        20.680277777,
+        -103.340555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Morelos_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Parque_Morelos"
+    },
+    {
+      "id": "Q109875355",
+      "label": "Parque Revolución",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.675,
+        -103.355833333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_Revoluci%C3%B3n",
+      "enArticle": "https://en.wikipedia.org/wiki/Parque_Revoluci%C3%B3n"
+    },
+    {
+      "id": "Q110010493",
+      "label": "Plaza Fundadores (Guadalajara)",
+      "instanceOf": [
+        "square"
+      ],
+      "coord": [
+        20.677,
+        -103.3438
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_Fundadores_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_Fundadores"
+    },
+    {
+      "id": "Q6079833",
+      "label": "Plaza Universidad (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6753,
+        -103.348
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Plaza_Universidad",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_Universidad_light_rail_station"
+    },
+    {
+      "id": "Q109591802",
+      "label": "Plaza de Armas de Guadalajara",
+      "instanceOf": [
+        "square"
+      ],
+      "coord": [
+        20.67625,
+        -103.346944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_de_Armas_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_de_Armas_(Guadalajara)"
+    },
+    {
+      "id": "Q124052148",
+      "label": "Plaza de las 9 Esquinas",
+      "instanceOf": [
+        "square"
+      ],
+      "coord": [
+        20.67044,
+        -103.34864
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_de_las_9_Esquinas"
+    },
+    {
+      "id": "Q115575531",
+      "label": "Plaza de toros El Progreso",
+      "instanceOf": [
+        "bullring",
+        "destroyed building or structure"
+      ],
+      "coord": [
+        20.67665,
+        -103.33865
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_de_toros_El_Progreso",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_de_toros_El_Progreso"
+    },
+    {
+      "id": "Q7203633",
+      "label": "Plaza de toros Nuevo Progreso",
+      "instanceOf": [
+        "bullring",
+        "first class bullring"
+      ],
+      "coord": [
+        20.702061111,
+        -103.325308333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_de_Toros_Nuevo_Progreso",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_Nuevo_Progreso"
+    },
+    {
+      "id": "Q7203715",
+      "label": "Plaza del Sol",
+      "instanceOf": [
+        "shopping center"
+      ],
+      "coord": [
+        20.65162222,
+        -103.40024722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Plaza_del_Sol_(Zapopan,_M%C3%A9xico)",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_del_Sol_(Mexico)"
+    },
+    {
+      "id": "Q123768058",
+      "label": "Rectoría General",
+      "instanceOf": [
+        "university"
+      ],
+      "coord": [
+        20.67529,
+        -103.35908
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Rector%C3%ADa_General"
+    },
+    {
+      "id": "Q6103592",
+      "label": "Refugio",
+      "instanceOf": [
+        "railway station",
+        "underground railway station",
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.682,
+        -103.354
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Refugio_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Refugio_light_rail_station"
+    },
+    {
+      "id": "Q108770399",
+      "label": "Reminiscencia",
+      "instanceOf": [
+        "sculpture"
+      ],
+      "coord": [
+        20.663861111,
+        -103.391944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Reminiscencia_(escultura)",
+      "enArticle": "https://en.wikipedia.org/wiki/Reminiscencia"
+    },
+    {
+      "id": "Q7370578",
+      "label": "Rotonda de los Jaliscienses Ilustres",
+      "instanceOf": [
+        "monument"
+      ],
+      "coord": [
+        20.677777777,
+        -103.346944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres",
+      "enArticle": "https://en.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres"
+    },
+    {
+      "id": "Q115662538",
+      "label": "Sagrario Metropolitano de Guadalajara",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.67665,
+        -103.34715
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Sagrario_Metropolitano_de_Guadalajara"
+    },
+    {
+      "id": "Q6118294",
+      "label": "San Andrés (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6651,
+        -103.306
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_San_Andr%C3%A9s_(Guadalajara)"
+    },
+    {
+      "id": "Q5562258",
+      "label": "San Jacinto",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6638,
+        -103.298
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_San_Jacinto_(Guadalajara)"
+    },
+    {
+      "id": "Q6119146",
+      "label": "San Juan de Dios (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "underground railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6753,
+        -103.341
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_San_Juan_de_Dios_(Guadalajara)"
+    },
+    {
+      "id": "Q6120432",
+      "label": "Santa Filomena",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6542,
+        -103.364
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Santa_Filomena"
+    },
+    {
+      "id": "Q6121478",
+      "label": "Santuario Mártires de Cristo Rey (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6138,
+        -103.396
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Santuario_M%C3%A1rtires_de_Cristo_Rey",
+      "enArticle": "https://en.wikipedia.org/wiki/Santuario_M%C3%A1rtires_de_Cristo_Rey_light_rail_station"
+    },
+    {
+      "id": "Q6121508",
+      "label": "Santuario de Nuestra Señora de Guadalupe (Guadalajara, Jalisco)",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.68444444,
+        -103.3480556
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santuario_de_Nuestra_Se%C3%B1ora_de_Guadalupe_(Guadalajara,_Jalisco)"
+    },
+    {
+      "id": "Q113799426",
+      "label": "Santuario de San José de Gracia",
+      "instanceOf": [
+        "temple",
+        "sanctuary"
+      ],
+      "coord": [
+        20.68069,
+        -103.34742
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santuario_de_San_Jos%C3%A9_de_Gracia"
+    },
+    {
+      "id": "Q6124403",
+      "label": "Selva Mágica",
+      "instanceOf": [
+        "amusement park"
+      ],
+      "coord": [
+        20.72373,
+        -103.31211
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Selva_M%C3%A1gica"
+    },
+    {
+      "id": "Q2309232",
+      "label": "Sistema de Tren Eléctrico Urbano",
+      "instanceOf": [
+        "light rail",
+        "urban rail transit"
+      ],
+      "coord": [
+        20.73027778,
+        -103.35222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Sistema_de_Tren_El%C3%A9ctrico_Urbano",
+      "enArticle": "https://en.wikipedia.org/wiki/Sistema_de_Tren_El%C3%A9ctrico_Urbano"
+    },
+    {
+      "id": "Q2398791",
+      "label": "Teatro Degollado",
+      "instanceOf": [
+        "theatre building",
+        "opera house"
+      ],
+      "coord": [
+        20.67702778,
+        -103.34444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Teatro_Degollado",
+      "enArticle": "https://en.wikipedia.org/wiki/Teatro_Degollado"
+    },
+    {
+      "id": "Q5401636",
+      "label": "Teatro Diana",
+      "instanceOf": [
+        "theatre building",
+        "venue"
+      ],
+      "coord": [
+        20.665502,
+        -103.349358
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Teatro_Diana",
+      "enArticle": "https://en.wikipedia.org/wiki/Diana_Theatre"
+    },
+    {
+      "id": "Q7698848",
+      "label": "Templo Expiatorio del Santísimo Sacramento",
+      "instanceOf": [
+        "temple",
+        "expiatory temple"
+      ],
+      "coord": [
+        20.67344,
+        -103.35906
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_Expiatorio_del_Sant%C3%ADsimo_Sacramento",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_Expiatorio_del_Sant%C3%ADsimo_Sacramento"
+    },
+    {
+      "id": "Q115662550",
+      "label": "Templo de Capuchinas (Guadalajara, Jalisco)",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.67856,
+        -103.35163
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Capuchinas_(Guadalajara,_Jalisco)"
+    },
+    {
+      "id": "Q110307298",
+      "label": "Templo de Jesús María",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.6766,
+        -103.3517
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Jes%C3%BAs_Mar%C3%ADa",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_Jes%C3%BAs_Mar%C3%ADa"
+    },
+    {
+      "id": "Q109941534",
+      "label": "Templo de Nuestra Señora de Aranzazú",
+      "instanceOf": [
+        "religious building"
+      ],
+      "coord": [
+        20.6721,
+        -103.3476
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_de_Aranzaz%C3%BA",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_de_Aranzaz%C3%BA"
+    },
+    {
+      "id": "Q113799457",
+      "label": "Templo de Nuestra Señora de la Merced",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.67767,
+        -103.34841
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_de_la_Merced_(Guadalajara,_Jalisco)"
+    },
+    {
+      "id": "Q110373047",
+      "label": "Templo de Nuestra Señora del Carmen (Guadalajara, Jalisco)",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.6747,
+        -103.3533
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_del_Carmen_(Guadalajara,_Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_del_Carmen"
+    },
+    {
+      "id": "Q115662572",
+      "label": "Templo de Nuestra Señora del Pilar",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.67368,
+        -103.35186
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Nuestra_Se%C3%B1ora_del_Pilar_(Guadalajara,_Jalisco)"
+    },
+    {
+      "id": "Q110782943",
+      "label": "Templo de San Agustín (Guadalajara)",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.67617,
+        -103.34479
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_San_Agust%C3%ADn_(Guadalajara,_Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_San_Agust%C3%ADn"
+    },
+    {
+      "id": "Q7698850",
+      "label": "Templo de San Francisco de Asís",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.67221,
+        -103.34682
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_San_Francisco_de_As%C3%ADs_(Guadalajara,_Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_San_Francisco_de_As%C3%ADs"
+    },
+    {
+      "id": "Q110466119",
+      "label": "Templo de Santa María de Gracia",
+      "instanceOf": [
+        "religious building"
+      ],
+      "coord": [
+        20.6775,
+        -103.3442
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Santa_Mar%C3%ADa_de_Gracia",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_Santa_Mar%C3%ADa_de_Gracia"
+    },
+    {
+      "id": "Q115662574",
+      "label": "Templo de Santa Mónica",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.68001,
+        -103.34934
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Santa_M%C3%B3nica_(Guadalajara,_Jalisco)"
+    },
+    {
+      "id": "Q110307266",
+      "label": "Templo de Santa Teresa de Jesús",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.6764,
+        -103.3501
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Santa_Teresa_de_Jes%C3%BAs",
+      "enArticle": "https://en.wikipedia.org/wiki/Templo_de_Santa_Teresa_de_Jes%C3%BAs"
+    },
+    {
+      "id": "Q6143608",
+      "label": "Tetlán (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.6599,
+        -103.276
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Tetl%C3%A1n"
+    },
+    {
+      "id": "Q61062132",
+      "label": "Torneo de Guadalajara",
+      "instanceOf": [
+        "recurring tennis tournament"
+      ],
+      "coord": [
+        20.66478,
+        -103.44542
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Torneo_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_125_Open"
+    },
+    {
+      "id": "Q115597936",
+      "label": "Tragedia de la Plaza de toros El Progreso",
+      "instanceOf": [
+        "occurrence",
+        "disaster"
+      ],
+      "coord": [
+        20.67665,
+        -103.33865
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tragedia_de_la_Plaza_de_toros_El_Progreso",
+      "enArticle": "https://en.wikipedia.org/wiki/Plaza_de_toros_El_Progreso_disaster"
+    },
+    {
+      "id": "Q123600546",
+      "label": "UDGVirtual",
+      "instanceOf": [
+        "academic institution"
+      ],
+      "coord": [
+        20.68124,
+        -103.35311
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/UDGVirtual"
+    },
+    {
+      "id": "Q6156077",
+      "label": "Unidad Deportiva (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6474,
+        -103.369
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Unidad_Deportiva_(Guadalajara)"
+    },
+    {
+      "id": "Q1464480",
+      "label": "Universidad Autónoma de Guadalajara",
+      "instanceOf": [
+        "university"
+      ],
+      "coord": [
+        20.6936,
+        -103.4163
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Universidad_Aut%C3%B3noma_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Universidad_Aut%C3%B3noma_de_Guadalajara"
+    },
+    {
+      "id": "Q164028",
+      "label": "Universidad de Guadalajara",
+      "instanceOf": [
+        "public university",
+        "open-access publisher"
+      ],
+      "coord": [
+        20.675,
+        -103.359
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Universidad_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/University_of_Guadalajara"
+    },
+    {
+      "id": "Q85879095",
+      "label": "Universidad de Tecnologías Avanzadas",
+      "instanceOf": [
+        "university"
+      ],
+      "coord": [
+        20.651805555,
+        -103.402805555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Universidad_de_Tecnolog%C3%ADas_Avanzadas"
+    },
+    {
+      "id": "Q6166478",
+      "label": "Washington (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.661,
+        -103.357
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Washington_(Guadalajara)"
+    },
+    {
+      "id": "Q6166480",
+      "label": "Washington (estación del trolebús de Guadalajara 1976 y 1988)",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.661096,
+        -103.357409
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Washington_(estaci%C3%B3n_del_troleb%C3%BAs_de_Guadalajara_1976_y_1988)"
+    },
+    {
+      "id": "Q2357258",
+      "label": "Zona Metropolitana de Guadalajara",
+      "instanceOf": [
+        "metropolitan area of Mexico"
+      ],
+      "coord": [
+        20.666111111,
+        -103.351944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Zona_metropolitana_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_metropolitan_area"
+    },
+    {
+      "id": "Q3576044",
+      "label": "Zoológico Guadalajara",
+      "instanceOf": [
+        "zoo"
+      ],
+      "coord": [
+        20.7283813,
+        -103.3083326
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Zool%C3%B3gico_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Zoo"
+    }
+  ],
+  "zapopan": [
+    {
+      "id": "Q114676749",
+      "label": "Guadalajara Open Akron",
+      "instanceOf": [
+        "recurring tennis tournament"
+      ],
+      "coord": [
+        20.66478,
+        -103.44542
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Open_Akron"
+    },
+    {
+      "id": "Q6905378",
+      "label": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+      "instanceOf": [
+        "university",
+        "high school"
+      ],
+      "coord": [
+        20.734342,
+        -103.455902
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Monterrey_Institute_of_Technology_and_Higher_Education,_Guadalajara"
+    },
+    {
+      "id": "Q109847114",
+      "label": "Panteón Zapopan Centro",
+      "instanceOf": [
+        "cemetery"
+      ],
+      "coord": [
+        20.7267,
+        -103.3878
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Pante%C3%B3n_Zapopan_Centro"
+    },
+    {
+      "id": "Q5710516",
+      "label": "Atemajac (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.7161,
+        -103.354
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Atemajac"
+    },
+    {
+      "id": "Q37066612",
+      "label": "Auditorio",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.738058,
+        -103.349569
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Auditorio_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Auditorio_light_rail_station"
+    },
+    {
+      "id": "Q119269177",
+      "label": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+      "instanceOf": [
+        "public library",
+        "library network"
+      ],
+      "coord": [
+        20.73793,
+        -103.38116
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Biblioteca_P%C3%BAblica_del_Estado_de_Jalisco_%22Juan_Jos%C3%A9_Arreola%22",
+      "enArticle": "https://en.wikipedia.org/wiki/Public_Library_of_the_State_of_Jalisco"
+    },
+    {
+      "id": "Q5156398",
+      "label": "Centro Panamericano de Tenis",
+      "instanceOf": [
+        "sports venue"
+      ],
+      "coord": [
+        20.664777777,
+        -103.445416666
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Panamerican_Tennis_Center"
+    },
+    {
+      "id": "Q110269468",
+      "label": "Ciudad Bugambilias",
+      "instanceOf": [],
+      "coord": [
+        20.601944444,
+        -103.446944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Ciudad_Bugambilias",
+      "enArticle": "https://en.wikipedia.org/wiki/Ciudad_Bugambilias"
+    },
+    {
+      "id": "Q5411610",
+      "label": "Dermatológico",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.7208,
+        -103.353
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Dermatol%C3%B3gico"
+    },
+    {
+      "id": "Q28133472",
+      "label": "Estación Arcos de Zapopan",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.741111111,
+        -103.407222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Arcos_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Arcos_de_Zapopan_metro_station"
+    },
+    {
+      "id": "Q28131698",
+      "label": "Estación Mercado del Mar",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.728888888,
+        -103.389166666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Mercado_del_Mar",
+      "enArticle": "https://en.wikipedia.org/wiki/Mercado_del_Mar_metro_station"
+    },
+    {
+      "id": "Q28132056",
+      "label": "Estación Periférico Belenes",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.7381,
+        -103.403092
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Perif%C3%A9rico_Belenes",
+      "enArticle": "https://en.wikipedia.org/wiki/Perif%C3%A9rico_Belenes_metro_station"
+    },
+    {
+      "id": "Q28131447",
+      "label": "Estación Zapopan Centro",
+      "instanceOf": [
+        "tram stop",
+        "railway station"
+      ],
+      "coord": [
+        20.72059,
+        -103.38689
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Zapopan_Centro",
+      "enArticle": "https://en.wikipedia.org/wiki/Zapopan_Centro_metro_station"
+    },
+    {
+      "id": "Q666183",
+      "label": "Estadio Akron",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.681667,
+        -103.462778
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Akron",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "id": "Q5400500",
+      "label": "Estadio Telmex de Atletismo",
+      "instanceOf": [
+        "stadium"
+      ],
+      "coord": [
+        20.7277,
+        -103.381
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Charros",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Panamericano_de_B%C3%A9isbol"
+    },
+    {
+      "id": "Q579997",
+      "label": "Estadio Tres de Marzo",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.693888888,
+        -103.416111111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Tres_de_Marzo",
+      "enArticle": "https://en.wikipedia.org/wiki/Coliseo_GNP_Seguros"
+    },
+    {
+      "id": "Q5874753",
+      "label": "Galerías Guadalajara",
+      "instanceOf": [
+        "shopping center"
+      ],
+      "coord": [
+        20.676763888,
+        -103.431777777
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Galer%C3%ADas_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Galer%C3%ADas_Guadalajara"
+    },
+    {
+      "id": "Q111079811",
+      "label": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.72162,
+        -103.39206
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Arte_Huichol_Wix%C3%A1rica"
+    },
+    {
+      "id": "Q25409659",
+      "label": "Museo de Arte de Zapopan",
+      "instanceOf": [
+        "museum",
+        "art museum"
+      ],
+      "coord": [
+        20.72039,
+        -103.38987
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Arte_Zapopan"
+    },
+    {
+      "id": "Q119432909",
+      "label": "Museo de Ciencias Ambientales",
+      "instanceOf": [
+        "natural history museum"
+      ],
+      "coord": [
+        20.73521,
+        -103.38157
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Ciencias_Ambientales"
+    },
+    {
+      "id": "Q6046357",
+      "label": "Nuestra Señora de Zapopan",
+      "instanceOf": [
+        "title of Mary, mother of Jesus"
+      ],
+      "coord": [
+        20.72101,
+        -103.39305
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Zapopan"
+    },
+    {
+      "id": "Q109854098",
+      "label": "Palacio Municipal de Zapopan",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.72788,
+        -103.38535
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palacio_Municipal_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Palacio_Municipal_de_Zapopan"
+    },
+    {
+      "id": "Q6062380",
+      "label": "Parque Metropolitano de Guadalajara",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.67,
+        -103.44
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_metropolitano_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Parque_Metropolitano_de_Guadalajara"
+    },
+    {
+      "id": "Q6072486",
+      "label": "Periférico Norte",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.7308,
+        -103.352
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Perif%C3%A9rico_Norte",
+      "enArticle": "https://en.wikipedia.org/wiki/Perif%C3%A9rico_Norte_light_rail_station"
+    },
+    {
+      "id": "Q6139731",
+      "label": "Teatro Galerías",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.64548,
+        -103.40442
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Teatro_Galer%C3%ADas"
+    },
+    {
+      "id": "Q5613189",
+      "label": "Templo de Guadalajara (México)",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.66155,
+        -103.42307
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Guadalajara_(M%C3%A9xico)",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Mexico_Temple"
+    },
+    {
+      "id": "Q7826975",
+      "label": "Torre Titanium",
+      "instanceOf": [
+        "skyscraper"
+      ],
+      "coord": [
+        20.7091,
+        -103.415
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Torre_Titanium"
+    },
+    {
+      "id": "Q21574087",
+      "label": "Trompo Mágico",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.72267,
+        -103.43149
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Trompo_M%C3%A1gico"
+    },
+    {
+      "id": "Q7894351",
+      "label": "Universidad del Valle de Atemajac",
+      "instanceOf": [
+        "university"
+      ],
+      "coord": [
+        20.6572,
+        -103.42
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Universidad_del_Valle_de_Atemajac",
+      "enArticle": "https://en.wikipedia.org/wiki/Universidad_del_Valle_de_Atemajac"
+    },
+    {
+      "id": "Q147402",
+      "label": "Zapopan",
+      "instanceOf": [
+        "city",
+        "metropolis",
+        "big city",
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.720833333,
+        -103.391111111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Zapopan"
+    },
+    {
+      "id": "Q4867367",
+      "label": "basílica de Zapopan",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.72127778,
+        -103.39230556
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Zapopan"
+    }
+  ],
+  "zapopan2": [
+    {
+      "id": "Q114676749",
+      "label": "Guadalajara Open Akron",
+      "instanceOf": [
+        "recurring tennis tournament"
+      ],
+      "coord": [
+        20.66478,
+        -103.44542
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Open_Akron"
+    },
+    {
+      "id": "Q6905378",
+      "label": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+      "instanceOf": [
+        "university",
+        "high school"
+      ],
+      "coord": [
+        20.734342,
+        -103.455902
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Monterrey_Institute_of_Technology_and_Higher_Education,_Guadalajara"
+    },
+    {
+      "id": "Q109847114",
+      "label": "Panteón Zapopan Centro",
+      "instanceOf": [
+        "cemetery"
+      ],
+      "coord": [
+        20.7267,
+        -103.3878
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Pante%C3%B3n_Zapopan_Centro"
+    },
+    {
+      "id": "Q135006307",
+      "label": "Amaranto Residencial",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.809229722,
+        -103.455118611
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Amaranto_Residencial"
+    },
+    {
+      "id": "Q5710516",
+      "label": "Atemajac (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.7161,
+        -103.354
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Atemajac"
+    },
+    {
+      "id": "Q37066612",
+      "label": "Auditorio",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.738058,
+        -103.349569
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Auditorio_(Guadalajara)",
+      "enArticle": "https://en.wikipedia.org/wiki/Auditorio_light_rail_station"
+    },
+    {
+      "id": "Q3302696",
+      "label": "Auditorio Telmex",
+      "instanceOf": [
+        "theatre building"
+      ],
+      "coord": [
+        20.7331,
+        -103.381
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Auditorio_Telmex",
+      "enArticle": "https://en.wikipedia.org/wiki/Telmex_Auditorium"
+    },
+    {
+      "id": "Q119269177",
+      "label": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+      "instanceOf": [
+        "public library",
+        "library network"
+      ],
+      "coord": [
+        20.73793,
+        -103.38116
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Biblioteca_P%C3%BAblica_del_Estado_de_Jalisco_%22Juan_Jos%C3%A9_Arreola%22",
+      "enArticle": "https://en.wikipedia.org/wiki/Public_Library_of_the_State_of_Jalisco"
+    },
+    {
+      "id": "Q20275048",
+      "label": "Campestre las Palomas",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.817777777,
+        -103.451666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Campestre_las_Palomas"
+    },
+    {
+      "id": "Q20149487",
+      "label": "Campo Real",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.788739444,
+        -103.443271666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Campo_Real_(Jalisco)"
+    },
+    {
+      "id": "Q5156398",
+      "label": "Centro Panamericano de Tenis",
+      "instanceOf": [
+        "sports venue"
+      ],
+      "coord": [
+        20.664777777,
+        -103.445416666
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Panamerican_Tennis_Center"
+    },
+    {
+      "id": "Q110269468",
+      "label": "Ciudad Bugambilias",
+      "instanceOf": [],
+      "coord": [
+        20.601944444,
+        -103.446944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Ciudad_Bugambilias",
+      "enArticle": "https://en.wikipedia.org/wiki/Ciudad_Bugambilias"
+    },
+    {
+      "id": "Q5773961",
+      "label": "Club Deportivo Occidente",
+      "instanceOf": [
+        "association football club"
+      ],
+      "coord": [
+        20.711672,
+        -103.357562
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Club_Deportivo_Occidente"
+    },
+    {
+      "id": "Q5411610",
+      "label": "Dermatológico",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.7208,
+        -103.353
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Dermatol%C3%B3gico"
+    },
+    {
+      "id": "Q61241841",
+      "label": "Ejido Copalita",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.828805555,
+        -103.448472222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Ejido_Copalita"
+    },
+    {
+      "id": "Q135006310",
+      "label": "El Campestre",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.739486111,
+        -103.540058333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Campestre"
+    },
+    {
+      "id": "Q28133472",
+      "label": "Estación Arcos de Zapopan",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.741111111,
+        -103.407222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Arcos_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Arcos_de_Zapopan_metro_station"
+    },
+    {
+      "id": "Q28131698",
+      "label": "Estación Mercado del Mar",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.728888888,
+        -103.389166666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Mercado_del_Mar",
+      "enArticle": "https://en.wikipedia.org/wiki/Mercado_del_Mar_metro_station"
+    },
+    {
+      "id": "Q28132056",
+      "label": "Estación Periférico Belenes",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.7381,
+        -103.403092
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Perif%C3%A9rico_Belenes",
+      "enArticle": "https://en.wikipedia.org/wiki/Perif%C3%A9rico_Belenes_metro_station"
+    },
+    {
+      "id": "Q28131447",
+      "label": "Estación Zapopan Centro",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.72059,
+        -103.38689
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Zapopan_Centro",
+      "enArticle": "https://en.wikipedia.org/wiki/Zapopan_Centro_metro_station"
+    },
+    {
+      "id": "Q666183",
+      "label": "Estadio Akron",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.681667,
+        -103.462778
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Akron",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "id": "Q5400500",
+      "label": "Estadio Telmex de Atletismo",
+      "instanceOf": [
+        "stadium"
+      ],
+      "coord": [
+        20.7277,
+        -103.381
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Charros",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Panamericano_de_B%C3%A9isbol"
+    },
+    {
+      "id": "Q579997",
+      "label": "Estadio Tres de Marzo",
+      "instanceOf": [
+        "association football venue"
+      ],
+      "coord": [
+        20.693888888,
+        -103.416111111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Tres_de_Marzo",
+      "enArticle": "https://en.wikipedia.org/wiki/Coliseo_GNP_Seguros"
+    },
+    {
+      "id": "Q5874753",
+      "label": "Galerías Guadalajara",
+      "instanceOf": [
+        "shopping center"
+      ],
+      "coord": [
+        20.676763888,
+        -103.431777777
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Galer%C3%ADas_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Galer%C3%ADas_Guadalajara"
+    },
+    {
+      "id": "Q135006311",
+      "label": "Hacienda Copala",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.869447222,
+        -103.435113888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hacienda_Copala"
+    },
+    {
+      "id": "Q20244719",
+      "label": "La Cuchilla",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.775478888,
+        -103.465394722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Cuchilla_(Jalisco)"
+    },
+    {
+      "id": "Q135006309",
+      "label": "La Moraleja",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.787899722,
+        -103.450733611
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Moraleja_(Jalisco)"
+    },
+    {
+      "id": "Q61242233",
+      "label": "La Primavera",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.723055555,
+        -103.564861111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Primavera_(Jalisco)"
+    },
+    {
+      "id": "Q20294418",
+      "label": "La Venta del Astillero",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.726944444,
+        -103.546666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Venta_del_Astillero"
+    },
+    {
+      "id": "Q135006308",
+      "label": "Mirador del Bosque",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.855385277,
+        -103.446736944
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Mirador_del_Bosque"
+    },
+    {
+      "id": "Q2143868",
+      "label": "Municipio de Zapopan",
+      "instanceOf": [
+        "municipality of Mexico"
+      ],
+      "coord": [
+        20.72731,
+        -103.38467
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Municipio_de_Zapopan"
+    },
+    {
+      "id": "Q111079811",
+      "label": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.72162,
+        -103.39206
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Arte_Huichol_Wix%C3%A1rica"
+    },
+    {
+      "id": "Q25409659",
+      "label": "Museo de Arte de Zapopan",
+      "instanceOf": [
+        "museum",
+        "art museum"
+      ],
+      "coord": [
+        20.72039,
+        -103.38987
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Arte_Zapopan"
+    },
+    {
+      "id": "Q119432909",
+      "label": "Museo de Ciencias Ambientales",
+      "instanceOf": [
+        "natural history museum"
+      ],
+      "coord": [
+        20.73521,
+        -103.38157
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_de_Ciencias_Ambientales"
+    },
+    {
+      "id": "Q61242327",
+      "label": "Nextipac",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.767222222,
+        -103.525833333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Nextipac"
+    },
+    {
+      "id": "Q6046357",
+      "label": "Nuestra Señora de Zapopan",
+      "instanceOf": [
+        "title of Mary, mother of Jesus"
+      ],
+      "coord": [
+        20.72101,
+        -103.39305
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Zapopan"
+    },
+    {
+      "id": "Q2022378",
+      "label": "Nuevo México",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.757777777,
+        -103.434166666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Nuevo_M%C3%A9xico_(Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Nuevo_M%C3%A9xico,_Zapopan"
+    },
+    {
+      "id": "Q109854098",
+      "label": "Palacio Municipal de Zapopan",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.72788,
+        -103.38535
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palacio_Municipal_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Palacio_Municipal_de_Zapopan"
+    },
+    {
+      "id": "Q20247422",
+      "label": "Palermo",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.81583,
+        -103.46139
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palermo_(Jalisco)"
+    },
+    {
+      "id": "Q6062380",
+      "label": "Parque Metropolitano de Guadalajara",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.67,
+        -103.44
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Parque_metropolitano_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Parque_Metropolitano_de_Guadalajara"
+    },
+    {
+      "id": "Q6072486",
+      "label": "Periférico Norte",
+      "instanceOf": [
+        "tram stop",
+        "underground station"
+      ],
+      "coord": [
+        20.7308,
+        -103.352
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Perif%C3%A9rico_Norte",
+      "enArticle": "https://en.wikipedia.org/wiki/Perif%C3%A9rico_Norte_light_rail_station"
+    },
+    {
+      "id": "Q20295249",
+      "label": "Pinar de la Venta",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.722812222,
+        -103.528394722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Pinar_de_la_Venta"
+    },
+    {
+      "id": "Q7258534",
+      "label": "Puerta de Hierro (Guadalajara)",
+      "instanceOf": [
+        "colonia of Mexico"
+      ],
+      "coord": [
+        20.715171,
+        -103.41928
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Puerta_de_Hierro_(Zapopan)",
+      "enArticle": "https://en.wikipedia.org/wiki/Puerta_de_Hierro,_Zapopan"
+    },
+    {
+      "id": "Q20247877",
+      "label": "Puerta del Llano",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.785537777,
+        -103.4583375
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Puerta_del_Llano"
+    },
+    {
+      "id": "Q20285086",
+      "label": "Residencial Albaterra",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.85028,
+        -103.45167
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Residencial_Albaterra"
+    },
+    {
+      "id": "Q20248456",
+      "label": "San Esteban",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.79889,
+        -103.37444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Esteban_(Jalisco)"
+    },
+    {
+      "id": "Q16628333",
+      "label": "San Francisco Tesistán",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.798611111,
+        -103.477222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Francisco_Tesist%C3%A1n"
+    },
+    {
+      "id": "Q6119150",
+      "label": "San Juan de Ocotán",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.709444444,
+        -103.453333333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Juan_de_Ocot%C3%A1n"
+    },
+    {
+      "id": "Q6139731",
+      "label": "Teatro Galerías",
+      "instanceOf": [
+        "building"
+      ],
+      "coord": [
+        20.64548,
+        -103.40442
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Teatro_Galer%C3%ADas"
+    },
+    {
+      "id": "Q5613189",
+      "label": "Templo de Guadalajara (México)",
+      "instanceOf": [
+        "temple"
+      ],
+      "coord": [
+        20.66155,
+        -103.42307
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Templo_de_Guadalajara_(M%C3%A9xico)",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_Mexico_Temple"
+    },
+    {
+      "id": "Q7826975",
+      "label": "Torre Titanium",
+      "instanceOf": [
+        "skyscraper"
+      ],
+      "coord": [
+        20.7091,
+        -103.415
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Torre_Titanium"
+    },
+    {
+      "id": "Q21574087",
+      "label": "Trompo Mágico",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.72267,
+        -103.43149
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Trompo_M%C3%A1gico"
+    },
+    {
+      "id": "Q7894351",
+      "label": "Universidad del Valle de Atemajac",
+      "instanceOf": [
+        "university"
+      ],
+      "coord": [
+        20.6572,
+        -103.42
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Universidad_del_Valle_de_Atemajac",
+      "enArticle": "https://en.wikipedia.org/wiki/Universidad_del_Valle_de_Atemajac"
+    },
+    {
+      "id": "Q117818004",
+      "label": "Valle de los Molinos",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.8496325,
+        -103.425613333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Valle_de_los_Molinos"
+    },
+    {
+      "id": "Q147402",
+      "label": "Zapopan",
+      "instanceOf": [
+        "city",
+        "metropolis",
+        "big city",
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.720833333,
+        -103.391111111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Zapopan"
+    },
+    {
+      "id": "Q4867367",
+      "label": "basílica de Zapopan",
+      "instanceOf": [
+        "church building"
+      ],
+      "coord": [
+        20.72127778,
+        -103.39230556
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Zapopan",
+      "enArticle": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Zapopan"
+    }
+  ],
+  "tlaquepaque": [
+    {
+      "id": "Q25058642",
+      "label": "1998 Junior World Boxing Championships",
+      "instanceOf": [
+        "sports season"
+      ],
+      "coord": [
+        20.644328,
+        -103.368908
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/1998_Junior_World_Boxing_Championships"
+    },
+    {
+      "id": "Q109875334",
+      "label": "Puente Artesanal",
+      "instanceOf": [
+        "bridge"
+      ],
+      "coord": [
+        20.641981224,
+        -103.310243201
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/Puente_Artesanal"
+    },
+    {
+      "id": "Q18168493",
+      "label": "XEJB-FM",
+      "instanceOf": [
+        "radio station"
+      ],
+      "coord": [
+        20.5992,
+        -103.366
+      ],
+      "enArticle": "https://en.wikipedia.org/wiki/XEJB-FM"
+    },
+    {
+      "id": "Q109310997",
+      "label": "Bosque Urbano Tlaquepaque",
+      "instanceOf": [
+        "park"
+      ],
+      "coord": [
+        20.62237,
+        -103.31717
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bosque_Urbano_Tlaquepaque"
+    },
+    {
+      "id": "Q6427175",
+      "label": "El Ixtépete",
+      "instanceOf": [
+        "archaeological site"
+      ],
+      "coord": [
+        20.631944444,
+        -103.440555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Ixt%C3%A9pete"
+    },
+    {
+      "id": "Q28175695",
+      "label": "Estación Central de Autobuses",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.623147,
+        -103.285058
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Central_de_Autobuses",
+      "enArticle": "https://en.wikipedia.org/wiki/Central_de_Autobuses_metro_station"
+    },
+    {
+      "id": "Q137384802",
+      "label": "Estación Jalisco 200 Años",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.575989,
+        -103.355219
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Jalisco_200_A%C3%B1os"
+    },
+    {
+      "id": "Q137384798",
+      "label": "Estación Las Juntas",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.607964,
+        -103.340769
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Las_Juntas"
+    },
+    {
+      "id": "Q28175300",
+      "label": "Estación Lázaro Cárdenas",
+      "instanceOf": [
+        "railway station"
+      ],
+      "coord": [
+        20.632144,
+        -103.296231
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_L%C3%A1zaro_C%C3%A1rdenas",
+      "enArticle": "https://en.wikipedia.org/wiki/L%C3%A1zaro_C%C3%A1rdenas_metro_station_(Tlaquepaque)"
+    },
+    {
+      "id": "Q28175042",
+      "label": "Estación Tlaquepaque Centro",
+      "instanceOf": [
+        "railway station"
+      ],
+      "coord": [
+        20.637553,
+        -103.299969
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Tlaquepaque_Centro",
+      "enArticle": "https://en.wikipedia.org/wiki/Tlaquepaque_Centro_metro_station"
+    },
+    {
+      "id": "Q5400512",
+      "label": "Estadio Tlaquepaque",
+      "instanceOf": [
+        "sports venue"
+      ],
+      "coord": [
+        20.634481,
+        -103.299937
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estadio_Tlaquepaque",
+      "enArticle": "https://en.wikipedia.org/wiki/Estadio_Tlaquepaque"
+    },
+    {
+      "id": "Q1665244",
+      "label": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+      "instanceOf": [
+        "nonprofit organization",
+        "Catholic university",
+        "Jesuit university"
+      ],
+      "coord": [
+        20.6084,
+        -103.417
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Instituto_Tecnol%C3%B3gico_y_de_Estudios_Superiores_de_Occidente",
+      "enArticle": "https://en.wikipedia.org/wiki/ITESO,_Universidad_Jesuita_de_Guadalajara"
+    },
+    {
+      "id": "Q24532857",
+      "label": "Museo Regional de la Cerámica",
+      "instanceOf": [
+        "museum"
+      ],
+      "coord": [
+        20.63907,
+        -103.3144
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Museo_Regional_de_la_Cer%C3%A1mica"
+    },
+    {
+      "id": "Q6072491",
+      "label": "Periférico Sur (estación del Tren Ligero de Guadalajara)",
+      "instanceOf": [
+        "railway station",
+        "tram stop"
+      ],
+      "coord": [
+        20.6066,
+        -103.401
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Perif%C3%A9rico_Sur"
+    },
+    {
+      "id": "Q155277",
+      "label": "Tlaquepaque",
+      "instanceOf": [
+        "city",
+        "metropolis",
+        "big city",
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.6369,
+        -103.3096
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tlaquepaque",
+      "enArticle": "https://en.wikipedia.org/wiki/Tlaquepaque"
+    },
+    {
+      "id": "Q7919450",
+      "label": "Velódromo Panamericano",
+      "instanceOf": [
+        "velodrome"
+      ],
+      "coord": [
+        20.64822778,
+        -103.32427778
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Vel%C3%B3dromo_Panamericano",
+      "enArticle": "https://en.wikipedia.org/wiki/Vel%C3%B3dromo_Panamericano"
+    }
+  ],
+  "tonala": [
+    {
+      "id": "Q134997110",
+      "label": "Colinas de Tonalá",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.614431666,
+        -103.202913333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Colinas_de_Tonal%C3%A1"
+    },
+    {
+      "id": "Q20129282",
+      "label": "Colonia Guadalupana",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.56667,
+        -103.21889
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Colonia_Guadalupana"
+    },
+    {
+      "id": "Q20276636",
+      "label": "Coyula",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.661666666,
+        -103.228888888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Coyula_(Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Coyula,_Tonal%C3%A1"
+    },
+    {
+      "id": "Q61243540",
+      "label": "El Moral",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.625374166,
+        -103.214861666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Moral_(Jalisco)"
+    },
+    {
+      "id": "Q61243537",
+      "label": "El Vado",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.60895,
+        -103.157547222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Vado_(Jalisco)"
+    },
+    {
+      "id": "Q61243504",
+      "label": "La Punta",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.569166666,
+        -103.209444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Punta_(Jalisco)"
+    },
+    {
+      "id": "Q27825543",
+      "label": "Mismaloya",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.60694,
+        -103.17139
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Mismaloya_(Tonal%C3%A1)"
+    },
+    {
+      "id": "Q2677554",
+      "label": "Municipio de Tonalá",
+      "instanceOf": [
+        "municipality of Mexico"
+      ],
+      "coord": [
+        20.616666666,
+        -103.216666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Municipio_de_Tonal%C3%A1_(Jalisco)"
+    },
+    {
+      "id": "Q20247524",
+      "label": "Paseo Puente Viejo",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.56917,
+        -103.19056
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Paseo_Puente_Viejo"
+    },
+    {
+      "id": "Q20293102",
+      "label": "Paseo de las Cañadas",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.62139,
+        -103.19778
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Paseo_de_las_Ca%C3%B1adas"
+    },
+    {
+      "id": "Q20297446",
+      "label": "Puente Grande",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.56977,
+        -103.15377
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Puente_Grande"
+    },
+    {
+      "id": "Q61243607",
+      "label": "Residencias el Prado",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.682151944,
+        -103.218411944
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Residencias_el_Prado"
+    },
+    {
+      "id": "Q61243622",
+      "label": "San Francisco de la Soledad",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.567222222,
+        -103.184166666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Francisco_de_la_Soledad"
+    },
+    {
+      "id": "Q1798559",
+      "label": "Tonalá",
+      "instanceOf": [
+        "city",
+        "metropolis",
+        "locality of Mexico",
+        "big city"
+      ],
+      "coord": [
+        20.623333333,
+        -103.245555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tonal%C3%A1_(Jalisco)",
+      "enArticle": "https://en.wikipedia.org/wiki/Tonal%C3%A1,_Jalisco"
+    }
+  ],
+  "tlajomulco": [
+    {
+      "id": "Q20135196",
+      "label": "Altus Bosques",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.56806,
+        -103.3725
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Altus_Bosques"
+    },
+    {
+      "id": "Q134986871",
+      "label": "Belcanto",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.557277777,
+        -103.389127777
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Belcanto"
+    },
+    {
+      "id": "Q61244206",
+      "label": "Bosque Real",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.567700277,
+        -103.493417222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bosque_Real"
+    },
+    {
+      "id": "Q61244209",
+      "label": "Bosques Santa Anita",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.573677777,
+        -103.488749444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Bosques_Santa_Anita"
+    },
+    {
+      "id": "Q49867698",
+      "label": "Buenavista",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.453335833,
+        -103.520771666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Buenavista_(Tlajomulco)"
+    },
+    {
+      "id": "Q20241361",
+      "label": "Cajititlán",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.43174,
+        -103.3094
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Cajititl%C3%A1n"
+    },
+    {
+      "id": "Q61244088",
+      "label": "Cima del Sol",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.472401111,
+        -103.41731
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Cima_del_Sol"
+    },
+    {
+      "id": "Q61242890",
+      "label": "Cofradía",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.471777777,
+        -103.558888888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Cofrad%C3%ADa_(Jalisco)"
+    },
+    {
+      "id": "Q20241322",
+      "label": "Colina Real",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.47556,
+        -103.40528
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Colina_Real"
+    },
+    {
+      "id": "Q20218631",
+      "label": "Colinas del Roble",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.50417,
+        -103.39833
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Colinas_del_Roble"
+    },
+    {
+      "id": "Q20138135",
+      "label": "Cuexcomatitlán",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.4281,
+        -103.36189
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Cuexcomatitl%C3%A1n"
+    },
+    {
+      "id": "Q61242805",
+      "label": "El Capulín",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.478611111,
+        -103.270555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Capul%C3%ADn_(Jalisco)"
+    },
+    {
+      "id": "Q20242170",
+      "label": "El Cortijo",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.46917,
+        -103.42194
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Cortijo_(Jalisco)"
+    },
+    {
+      "id": "Q61242795",
+      "label": "El Guaje",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.488361111,
+        -103.481111111
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Guaje"
+    },
+    {
+      "id": "Q20243721",
+      "label": "El Refugio",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.52694,
+        -103.28861
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/El_Refugio_(Tlajomulco)"
+    },
+    {
+      "id": "Q119290914",
+      "label": "Estación Centro Universitario",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.469392,
+        -103.414602
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_CUTLAJO"
+    },
+    {
+      "id": "Q137384804",
+      "label": "Estación Concepción del Valle",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.527139,
+        -103.384939
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Concepci%C3%B3n_del_Valle"
+    },
+    {
+      "id": "Q137384805",
+      "label": "Estación El Cuervo",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.507628,
+        -103.393408
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_El_Cuervo"
+    },
+    {
+      "id": "Q137384807",
+      "label": "Estación Lomas del Sur",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.485647,
+        -103.405039
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Lomas_del_Sur"
+    },
+    {
+      "id": "Q117289343",
+      "label": "Estación Real del Valle",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.559459,
+        -103.365539
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Real_del_Valle"
+    },
+    {
+      "id": "Q137384809",
+      "label": "Estación Tlajomulco Centro",
+      "instanceOf": [
+        "tram stop"
+      ],
+      "coord": [
+        20.468525,
+        -103.43659
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Tlajomulco_Centro"
+    },
+    {
+      "id": "Q20244216",
+      "label": "Galaxia la Noria",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.45722,
+        -103.41889
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Galaxia_la_Noria"
+    },
+    {
+      "id": "Q932025",
+      "label": "Guadalajara-M. Hidalgo y Costilla",
+      "instanceOf": [
+        "international airport",
+        "airport",
+        "commercial traffic aerodrome"
+      ],
+      "coord": [
+        20.521837,
+        -103.311145
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Guadalajara",
+      "enArticle": "https://en.wikipedia.org/wiki/Guadalajara_International_Airport"
+    },
+    {
+      "id": "Q134986874",
+      "label": "Hacienda San Miguel",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.533611111,
+        -103.404444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hacienda_San_Miguel_(Jalisco)"
+    },
+    {
+      "id": "Q18481888",
+      "label": "Hacienda Santa Fe",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.51806,
+        -103.38056
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hacienda_Santa_Fe",
+      "enArticle": "https://en.wikipedia.org/wiki/Hacienda_Santa_Fe"
+    },
+    {
+      "id": "Q20144293",
+      "label": "Hacienda los Fresnos",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.51944,
+        -103.39306
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Hacienda_los_Fresnos"
+    },
+    {
+      "id": "Q20244350",
+      "label": "Jardines de San Sebastián",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.51889,
+        -103.42222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Jardines_de_San_Sebasti%C3%A1n"
+    },
+    {
+      "id": "Q61244165",
+      "label": "Jardines de la Calera",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.452905555,
+        -103.262698333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Jardines_de_la_Calera"
+    },
+    {
+      "id": "Q20148700",
+      "label": "Jardines del Edén",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.5325,
+        -103.36278
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Jardines_del_Ed%C3%A9n"
+    },
+    {
+      "id": "Q20285556",
+      "label": "La Alameda",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.49528,
+        -103.24833
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Alameda_(Tlajomulco)"
+    },
+    {
+      "id": "Q20244444",
+      "label": "La Arbolada Plus",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.53694,
+        -103.36389
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Arbolada_Plus"
+    },
+    {
+      "id": "Q61242823",
+      "label": "La Calera",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.451166666,
+        -103.251083333
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Calera_(Tlajomulco)"
+    },
+    {
+      "id": "Q61244223",
+      "label": "La Fortuna",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.483158055,
+        -103.398215833
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Fortuna_(Jalisco)"
+    },
+    {
+      "id": "Q20245566",
+      "label": "La Nueva Esperanza II",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.50111,
+        -103.33917
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Nueva_Esperanza_II"
+    },
+    {
+      "id": "Q61244220",
+      "label": "La Purísima",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.486156111,
+        -103.246054722
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Pur%C3%ADsima_(Tlajomulco)"
+    },
+    {
+      "id": "Q20245773",
+      "label": "La Roca",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.51278,
+        -103.42639
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Roca_(Jalisco)"
+    },
+    {
+      "id": "Q20137211",
+      "label": "La Tijera",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.58167,
+        -103.44056
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Tijera"
+    },
+    {
+      "id": "Q61242642",
+      "label": "La Unión del Cuatro",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.530555555,
+        -103.371388888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_del_Cuatro"
+    },
+    {
+      "id": "Q20128947",
+      "label": "Lomas de San Agustín",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.5275,
+        -103.46778
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Lomas_de_San_Agust%C3%ADn_(Jalisco)"
+    },
+    {
+      "id": "Q20246549",
+      "label": "Lomas de Santa Anita",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.50083,
+        -103.49417
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Lomas_de_Santa_Anita"
+    },
+    {
+      "id": "Q61242605",
+      "label": "Lomas de Tejeda",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.464444444,
+        -103.401944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Lomas_de_Tejeda"
+    },
+    {
+      "id": "Q20283292",
+      "label": "Lomas del Sur",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.4925,
+        -103.4175
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Lomas_del_Sur"
+    },
+    {
+      "id": "Q134986873",
+      "label": "Los Abedules",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.519722222,
+        -103.453222222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Los_Abedules"
+    },
+    {
+      "id": "Q61242611",
+      "label": "Los Gavilanes",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.57,
+        -103.453055555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Los_Gavilanes_(Jalisco)"
+    },
+    {
+      "id": "Q20286056",
+      "label": "Los Ranchitos",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.46083,
+        -103.45083
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Los_Ranchitos"
+    },
+    {
+      "id": "Q20249211",
+      "label": "Municipio de Tlajomulco de Zúñiga",
+      "instanceOf": [
+        "municipality of Mexico"
+      ],
+      "coord": [
+        20.483333333,
+        -103.4
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Municipio_de_Tlajomulco_de_Z%C3%BA%C3%B1iga"
+    },
+    {
+      "id": "Q20292273",
+      "label": "Palomar",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.5925,
+        -103.460555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Palomar_(Jalisco)"
+    },
+    {
+      "id": "Q61244236",
+      "label": "Paseos del Valle",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.523544722,
+        -103.335771388
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Paseos_del_Valle_(Jalisco)"
+    },
+    {
+      "id": "Q61242875",
+      "label": "Quinta Jesu",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.492777777,
+        -103.394444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Quinta_Jesu"
+    },
+    {
+      "id": "Q61244241",
+      "label": "Rancho Alegre",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.473631111,
+        -103.257697222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Rancho_Alegre_(Jalisco)"
+    },
+    {
+      "id": "Q20284713",
+      "label": "Real del Valle",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.545555555,
+        -103.369722222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Real_del_Valle_(Jalisco)"
+    },
+    {
+      "id": "Q134986876",
+      "label": "Renaceres",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.441796944,
+        -103.4252475
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Renaceres"
+    },
+    {
+      "id": "Q61244247",
+      "label": "Rinconada Santa Anita",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.573600277,
+        -103.479821944
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Rinconada_Santa_Anita"
+    },
+    {
+      "id": "Q4407227",
+      "label": "San Agustín",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.546388888,
+        -103.466944444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Agust%C3%ADn_(Tlajomulco)"
+    },
+    {
+      "id": "Q61244149",
+      "label": "San Juan Evangelista",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.403527777,
+        -103.314444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Juan_Evangelista_(Jalisco)"
+    },
+    {
+      "id": "Q20024655",
+      "label": "San Lucas Evangelista",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.408055555,
+        -103.360555555
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Lucas_Evangelista_(Jalisco)"
+    },
+    {
+      "id": "Q20248637",
+      "label": "San Miguel Cuyutlán",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.41633,
+        -103.38987
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Miguel_Cuyutl%C3%A1n"
+    },
+    {
+      "id": "Q20295420",
+      "label": "San Sebastián el Grande",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.5338,
+        -103.426
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/San_Sebasti%C3%A1n_el_Grande"
+    },
+    {
+      "id": "Q61244154",
+      "label": "Santa Anita",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.567222222,
+        -103.471666666
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santa_Anita_(Tlajomulco)"
+    },
+    {
+      "id": "Q20296625",
+      "label": "Santa Cruz de la Loma",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.488305555,
+        -103.549722222
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santa_Cruz_de_la_Loma"
+    },
+    {
+      "id": "Q6120379",
+      "label": "Santa Cruz de las Flores",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.48056,
+        -103.50278
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santa_Cruz_de_las_Flores_(Tlajomulco_de_Z%C3%BA%C3%B1iga)",
+      "enArticle": "https://en.wikipedia.org/wiki/Santa_Cruz_de_las_Flores,_Tlajomulco_de_Z%C3%BA%C3%B1iga,_Jalisco"
+    },
+    {
+      "id": "Q20296665",
+      "label": "Santa Cruz del Valle",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.5475,
+        -103.333888888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Santa_Cruz_del_Valle_(Jalisco)"
+    },
+    {
+      "id": "Q20284813",
+      "label": "Sendero Real",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.52806,
+        -103.35167
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Sendero_Real"
+    },
+    {
+      "id": "Q20248965",
+      "label": "Senderos de Monte Verde",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.51167,
+        -103.49
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Senderos_de_Monte_Verde"
+    },
+    {
+      "id": "Q61244092",
+      "label": "Tierra de la Esperanza",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.454709444,
+        -103.414326944
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tierra_de_la_Esperanza"
+    },
+    {
+      "id": "Q1962285",
+      "label": "Tlajomulco de Zúñiga",
+      "instanceOf": [
+        "city",
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.466666666,
+        -103.439444444
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tlajomulco_de_Z%C3%BA%C3%B1iga",
+      "enArticle": "https://en.wikipedia.org/wiki/Tlajomulco_de_Z%C3%BA%C3%B1iga"
+    },
+    {
+      "id": "Q7844738",
+      "label": "Trióvalo Internacional de Cajititlán",
+      "instanceOf": [
+        "motorsport racing track"
+      ],
+      "coord": [
+        20.4461,
+        -103.269
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Tri%C3%B3valo_Internacional_de_Cajititl%C3%A1n",
+      "enArticle": "https://en.wikipedia.org/wiki/Tri%C3%B3valo_Internacional_de_Cajititl%C3%A1n"
+    },
+    {
+      "id": "Q20249297",
+      "label": "Valle Dorado Inn",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.52444,
+        -103.36194
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Valle_Dorado_Inn"
+    },
+    {
+      "id": "Q134986875",
+      "label": "Villalta",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.529247222,
+        -103.40335
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Villalta_(Jalisco)"
+    },
+    {
+      "id": "Q20292949",
+      "label": "Villas de la Hacienda",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.531244166,
+        -103.383088888
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Villas_de_la_Hacienda_(Jalisco)"
+    },
+    {
+      "id": "Q61242862",
+      "label": "Zapote del Valle",
+      "instanceOf": [
+        "locality of Mexico"
+      ],
+      "coord": [
+        20.505878611,
+        -103.2961325
+      ],
+      "esArticle": "https://es.wikipedia.org/wiki/Zapote_del_Valle"
+    }
+  ]
+}

@@ -26,6 +26,17 @@ pnpm typecheck    # tsc -b in each package
 # so the CLI spaces requests and retries; use --layer to fetch just one.
 pnpm --filter site fetch:historia
 pnpm --filter site fetch:historia -- --layer cities
+
+# Refresh the cached Guadalajara map data (src/data/guadalajara.json), same
+# rate-limit handling; use --city to refetch just one municipality.
+pnpm --filter site fetch:guadalajara
+pnpm --filter site fetch:guadalajara -- --city zapopan
+# Both Wikidata scripts send a User-Agent with the repo URL; set WDQS_CONTACT to add an
+# email per Wikimedia's User-Agent policy.
+
+# Refresh the cached census map data from INEGI (src/data/censo.json). No API
+# token needed; takes ~10s.
+pnpm --filter site fetch:censo
 ```
 
 ## Architecture
@@ -36,10 +47,13 @@ This is a pnpm monorepo managed by Nx with two packages:
 
 A React + Vite single-page app that renders an interactive map of the Guadalajara metropolitan area (Guadalajara, Zapopan, Tlaquepaque, Tonalá). Key pieces:
 
-- **`src/wikidata.ts`** — fetches place data from the Wikidata SPARQL endpoint. `queryAll()` takes a list of Wikidata city QIDs and returns a `Map<QID, Place>`. Each place has coordinates, label, `instanceOf` types, and optional Wikipedia article links in `es`/`en`. SPARQL results filter to only items that have at least one Wikipedia article.
+- **`src/guadalajara.ts`** — dependency-free types/helpers for the map: `CITIES` (metro-area municipality QIDs), the cached `PlaceData` shape, and `placesFromData()` which merges/de-dupes cities into a `Map<QID, Place>`. Places have coordinates, label, `instanceOf` types, and optional `es`/`en` Wikipedia links.
+- **`src/guadalajara.sparql.ts`** + **`scripts/fetch-guadalajara.ts`** — the offline-only query (items transitively located in each city with an en/es Wikipedia article) and the CLI that writes `src/data/guadalajara.json`. Shared WDQS retry/User-Agent logic is in `scripts/wdqs.ts`.
 - **`src/icons.tsx`** — defines the `markers` object which maps category names to Leaflet icons and Wikidata `instanceOf` label strings. `iconFor(instanceOf: Set<string>)` walks `markers` in order to find the first matching category. SVG icons are served as static assets from the `docs/` output directory.
 - **`src/App.tsx`** — the router (React Router `HashRouter`; hash routing is required for static GitHub Pages hosting). `/` redirects to `/guadalajara`.
-- **`src/routes/Guadalajara.tsx`** — the map view. Uses `react-leaflet` and `@mrkev/marked-subbable` for reactive state (`mSet`/`useLink`); the sidebar toggle panel drives which marker categories are visible via the `sel` set.
+- **`src/routes/Guadalajara.tsx`** — the map view. Lazy-loads `src/data/guadalajara.json` (dynamic `import()`, so it's a separate chunk) on mount; no live Wikidata calls. Uses `react-leaflet` and `@mrkev/marked-subbable` for reactive state (`mSet`/`useLink`); the sidebar toggle panel drives which marker categories are visible via the `sel` set.
+- **`src/routes/Censo.tsx`** — a choropleth of 2020 census indicators by AGEB (census tract). Lazy-loads `src/data/censo.json`; indicators, weighting and quantile classes are in the dependency-free **`src/censo.ts`**.
+- **`scripts/fetch-censo.ts`** — the CLI that joins INEGI's AGEB boundaries (Marco Geoestadístico API) to the 2020 census CSV on `cvegeo` and writes `src/data/censo.json`. Withheld census values (`*`) are cached as `null`, never 0. To add a variable, add its column to `COLUMNS` and an entry to `INDICATORS` in `src/censo.ts`, then refetch.
 - **`src/routes/Historia.tsx`** — a timeline of pre-Columbian peoples / nations / cities. It reads **only** the cached JSON in `src/data/*.json` (no live Wikidata calls); per-layer toggles colour and show/hide each layer.
 
 **Historia data pipeline** (Wikidata has no clean "is Mesoamerican" predicate, so each layer is a generic class + a country-in-region constraint):

@@ -13,49 +13,18 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LAYERS, LayerKey } from "../src/historia";
 import { entitiesFromSparql, sparqlUrl } from "../src/historia.sparql";
+import { fetchSparql, sleep } from "./wdqs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = resolve(HERE, "../src/data");
-
-// Wikidata asks non-browser clients to send a descriptive User-Agent with
-// contact info: https://meta.wikimedia.org/wiki/User-Agent_policy
-const USER_AGENT =
-  "mexico-historia/1.0 (https://github.com/mrkev/mexico; combuskev@gmail.com)";
-
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 const LAYER_KEYS = LAYERS.map((l) => l.key);
 
 async function fetchLayer(
   key: LayerKey,
-  { retries, retryDelayMs }: { retries: number; retryDelayMs: number }
+  opts: { retries: number; retryDelayMs: number }
 ) {
-  const url = sparqlUrl(key);
-  for (let attempt = 1; ; attempt++) {
-    let status: string;
-    try {
-      const res = await fetch(url, {
-        headers: {
-          "User-Agent": USER_AGENT,
-          Accept: "application/sparql-results+json",
-        },
-      });
-      if (res.ok) {
-        return entitiesFromSparql(await res.json());
-      }
-      // 429 (rate limit) and 504 (timeout) are the usual transient failures.
-      status = `HTTP ${res.status}`;
-    } catch (err) {
-      status = err instanceof Error ? err.message : String(err);
-    }
-    if (attempt > retries) {
-      throw new Error(`${key}: ${status} (gave up after ${retries} retries)`);
-    }
-    console.warn(
-      `  ${key}: ${status} — retry ${attempt}/${retries} in ${retryDelayMs / 1000}s`
-    );
-    await sleep(retryDelayMs);
-  }
+  return entitiesFromSparql(await fetchSparql(sparqlUrl(key), key, opts));
 }
 
 const program = new Command();

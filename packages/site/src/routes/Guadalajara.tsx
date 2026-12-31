@@ -3,20 +3,10 @@ import L, { LatLngTuple } from "leaflet";
 import { MinusIcon, PlusIcon } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
-import { Button } from "../components/ui/button";
 import { ButtonGroup } from "../components/ui/button-group";
 import { Toggle } from "../components/ui/toggle";
+import { Place, placesFromData, type GuadalajaraData } from "../guadalajara";
 import { iconFor, markers } from "../icons";
-import {
-  GUADALAJARA,
-  Place,
-  queryAll,
-  TLAJOMULCO,
-  TLAQUEPAQUE,
-  TONALA,
-  ZAPOPAN,
-  ZAPOPAN2,
-} from "../wikidata";
 
 const position: LatLngTuple = [20.6752, -103.3473];
 
@@ -26,6 +16,20 @@ export function Guadalajara() {
   const mapDivRef = useRef<HTMLDivElement | null>(null);
   const [places, setPlaces] = useState(() => new Map<string, Place>());
   const sel = useLink(state.selected);
+
+  // Cached by scripts/fetch-guadalajara.ts; lazy-loaded so it's its own chunk
+  // and only downloaded when the map is shown.
+  useEffect(() => {
+    let cancelled = false;
+    void import("../data/guadalajara.json").then(({ default: data }) => {
+      if (!cancelled) {
+        setPlaces(placesFromData(data as GuadalajaraData));
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     const mapDiv = mapDivRef.current;
@@ -94,22 +98,6 @@ export function Guadalajara() {
             <MinusIcon /> Show That
           </Toggle>
         </ButtonGroup>
-        <Button
-          onClick={async () => {
-            const result = await queryAll([
-              GUADALAJARA,
-              TLAQUEPAQUE,
-              ZAPOPAN,
-              ZAPOPAN2,
-              TONALA,
-              TLAJOMULCO,
-            ]);
-            setPlaces(new Map(result));
-            console.log("result", result);
-          }}
-        >
-          hello click
-        </Button>
       </div>
 
       <div className="grow" style={{ minWidth: 200 }}>

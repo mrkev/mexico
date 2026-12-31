@@ -9,6 +9,7 @@
     "build": "tsc -b && vite build -c vite.config.ts --emptyOutDir",
     "preview": "vite preview",
     "fetch:historia": "bun scripts/fetch-historia.ts",
+    "fetch:guadalajara": "bun scripts/fetch-guadalajara.ts",
     "fetch:censo": "bun scripts/fetch-censo.ts"
   },
   "dependencies": {
